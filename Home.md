@@ -1,5 +1,5 @@
 # Contents
-1. Features
+1. [Features](Features)
 2. Usage
 3. How To
 4. Troubleshooting
