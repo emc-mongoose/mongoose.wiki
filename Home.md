@@ -1,8 +1,7 @@
 # Contents
-1. [Features](Features)
-2. [Usage](Usage)
-3. How To
-4. Troubleshooting
-5. Support
-6. Releases
-7. Development
+1. [Usage](Usage)
+2. How To
+3. Troubleshooting
+4. Support
+5. Releases
+6. Development
