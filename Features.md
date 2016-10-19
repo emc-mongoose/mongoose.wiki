@@ -34,5 +34,6 @@ There are the features in addition to the v2's best features:
 
 1. Weighted load support
 2. User friendly CLI
+3. Multi-part upload support for S3 and Swift
 3. Non-blocking filesystem driver
-4. HTTP storage driver is implemented using Netty and Epoll transport instead of v2's Apache HTTP Core NIO
+4. HTTP storage driver is implemented using Netty and Epoll transport instead of Apache HTTP Core NIO used in v2
