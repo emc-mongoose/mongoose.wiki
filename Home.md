@@ -1,7 +1,5 @@
 Mongoose is a high-load storage performance testing automation tool.
-
-The Mongoose Load Engine is capable to work with:
-
+Mongoose is able to work with:
 * A million of concurrent connections
 * A million of operations per second
 * A million of items which may be processed multiple times in the circular load mode
