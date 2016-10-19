@@ -6,7 +6,7 @@
 
 # Documentation
 * v2.x
-    * Usage
+    * [[Usage|v2 - Usage]]
     * How To
     * Configuration
     * Troubleshooting
