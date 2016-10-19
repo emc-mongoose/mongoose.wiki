@@ -10,10 +10,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 # 3rd-party software
 
-Mongoose 1.0.0
-
-Third Party Software Read Me
-
 Copyright� 2015 EMC Corporation. All rights reserved
 
 EMC believes the information in this publication is accurate as of its publication date. The information is subject to change without notice.
@@ -22,59 +18,57 @@ The information in this publication is provided as is. EMC Corporation makes no 
 
 EMC2, EMC, the EMC Logo are registered trademarks or trademarks of EMC Corporation in the United States and other countries.
 
-Mongoose 1.0.0 Third Party Software Read Me
-
 This document provides a list of third party software for Mongoose 1.0.0. It contains the list of Third Party software included with Mongoose 1.0.0 and Open source licenses
 
 
 Open Source Software Title Open Source License
 
-requirejs-2.1.20 MIT license
-d3js 3.5.3 The BSD 3-Clause License
-jquery 2.1.4 MIT style license (per Jerry)
-slf4j-api 1.7.12 SLF4J  MIT license
-ant 1.6.5 Apache 2.0
-bootstrap 3.3.2-1 Apache 2.0
-commons-cli 1.2 Apache 2.0
-commons-codec 1.10 Apache 2.0
-commons-collections4 4.0 Apache 2.0
-commons-configuration 1.10 Apache 2.0
-commons-lang 2.6 Apache 2.0
-commons-logging 1.2 Apache 2.0
-disruptor 3.3.0 Apache 2.0
-ecj 3.5.1 Eclipse Public License 1.0
-httpcore 4.4.1 Apache 2.0
-httpcore-nio 4.4.1 Apache 2.0
-jackson-annotations 2.4.0 Apache 2.0
-jackson-core 2.4.1 Apache 2.0
-jackson-databind 2.4.1 Apache 2.0
-jansi 1.11 Apache 2.0
-javax.servlet-api 3.1.0 CDDL + GPL-2.0 with classpath exception
-jetty-http 9.3.0.M1 Apache 2.0 and EPL 1.0
-jetty-io 9.3.0.M1 Apache 2.0 and EPL 1.0
-jetty-security 9.3.0.M1 Apache 2.0 and EPL 1.0
-jetty-server 9.3.0.M1 Apache 2.0 and EPL 1.0
-jetty-servlet 9.3.0.M1 Apache 2.0 and EPL 1.0
-jetty-util 9.3.0.M1 Apache 2.0 and EPL 1.0
-jetty-webapp 9.3.0.M1 Apache 2.0 and EPL 1.0
-jetty-xml 9.3.0.M1 Apache 2.0 and EPL 1.0
-jsp-2.1-glassfish 2.1.v20100127 CDDL 1.0 1
-jsp-api-2.1-glassfish 2.1.v20100127 CDDL 1.0
-jstl 1.2 CDDL 1.0
-log4j-api 2.3 Apache 2.0
-log4j-core 2.3 Apache 2.0
-log4j-jcl 2.3 Apache 2.0
-log4j-jul 2.3 Apache 2.0
-log4j-slf4j-impl 2.3 Apache 2.0
-log4j-web 2.3 Apache 2.0
-log4j-iostreams 2.3 Apache 2.0
-metrics-core 3.1.2 Apache 2.0
-websocket-api 9.3.0.M1 Apache 2.0 and EPL 1.0
-websocket-client 9.3.0.M1 Apache 2.0 and EPL 1.0
-websocket-common 9.3.0.M1 Apache 2.0 and EPL 1.0
-websocket-core 9.0.0.M2 Apache 2.0 and EPL 1.0
-websocket-server 9.3.0.M1 Apache 2.0 and EPL 1.0
-websocket-servlet 9.3.0.M1 Apache 2.0 and EPL 1.0
+* requirejs-2.1.20 MIT license
+* d3js 3.5.3 The BSD 3-Clause License
+* jquery 2.1.4 MIT style license (per Jerry)
+* slf4j-api 1.7.12 SLF4J  MIT license
+* ant 1.6.5 Apache 2.0
+* bootstrap 3.3.2-1 Apache 2.0
+* commons-cli 1.2 Apache 2.0
+* commons-codec 1.10 Apache 2.0
+* commons-collections4 4.0 Apache 2.0
+* commons-configuration 1.10 Apache 2.0
+* commons-lang 2.6 Apache 2.0
+* commons-logging 1.2 Apache 2.0
+* disruptor 3.3.0 Apache 2.0
+* ecj 3.5.1 Eclipse Public License 1.0
+* httpcore 4.4.1 Apache 2.0
+* httpcore-nio 4.4.1 Apache 2.0
+* jackson-annotations 2.4.0 Apache 2.0
+* jackson-core 2.4.1 Apache 2.0
+* jackson-databind 2.4.1 Apache 2.0
+* jansi 1.11 Apache 2.0
+* javax.servlet-api 3.1.0 CDDL + GPL-2.0 with classpath exception
+* jetty-http 9.3.0.M1 Apache 2.0 and EPL 1.0
+* jetty-io 9.3.0.M1 Apache 2.0 and EPL 1.0
+* jetty-security 9.3.0.M1 Apache 2.0 and EPL 1.0
+* jetty-server 9.3.0.M1 Apache 2.0 and EPL 1.0
+* jetty-servlet 9.3.0.M1 Apache 2.0 and EPL 1.0
+* jetty-util 9.3.0.M1 Apache 2.0 and EPL 1.0
+* jetty-webapp 9.3.0.M1 Apache 2.0 and EPL 1.0
+* jetty-xml 9.3.0.M1 Apache 2.0 and EPL 1.0
+* jsp-2.1-glassfish 2.1.v20100127 CDDL 1.0 1
+* jsp-api-2.1-glassfish 2.1.v20100127 CDDL 1.0
+* jstl 1.2 CDDL 1.0
+* log4j-api 2.3 Apache 2.0
+* log4j-core 2.3 Apache 2.0
+* log4j-jcl 2.3 Apache 2.0
+* log4j-jul 2.3 Apache 2.0
+* log4j-slf4j-impl 2.3 Apache 2.0
+* log4j-web 2.3 Apache 2.0
+* log4j-iostreams 2.3 Apache 2.0
+* metrics-core 3.1.2 Apache 2.0
+* websocket-api 9.3.0.M1 Apache 2.0 and EPL 1.0
+* websocket-client 9.3.0.M1 Apache 2.0 and EPL 1.0
+* websocket-common 9.3.0.M1 Apache 2.0 and EPL 1.0
+* websocket-core 9.0.0.M2 Apache 2.0 and EPL 1.0
+* websocket-server 9.3.0.M1 Apache 2.0 and EPL 1.0
+* websocket-servlet 9.3.0.M1 Apache 2.0 and EPL 1.0
 
 
 Open source licenses in Mongoose 1.0.0
