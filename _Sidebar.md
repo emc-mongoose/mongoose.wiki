@@ -6,15 +6,15 @@
 
 # Documentation
 * v1.4.1
-    * [[Usage|v1 - Usage]]
-    * [[How To|v1 - How To]]
-    * [[Configuration|v1 - Configuration]]
-    * [[Troubleshooting|v1 - Troubleshooting]]
+    * [[Usage|v1.4.1 - Usage]]
+    * [[How To|v1.4.1 - How To]]
+    * [[Configuration|v1.4.1 - Configuration]]
+    * [[Troubleshooting|v1.4.1 - Troubleshooting]]
 * v2.5.3
-    * [[Usage|v2 - Usage]]
-    * [[How To|v2 - How To]]
-    * [[Configuration|v2 - Configuration]]
-    * [[Troubleshooting|v2 - Troubleshooting]]
+    * [[Usage|v2.5.3 - Usage]]
+    * [[How To|v2.5.3 - How To]]
+    * [[Configuration|v2.5.3 - Configuration]]
+    * [[Troubleshooting|v2.5.3 - Troubleshooting]]
 * v3.0.0
     * [[Usage|v3.0.0 - Usage]]
     * [[How To|v3.0.0 - How To]]
