@@ -1,8 +1,8 @@
 # About
-* Overview
-* Features
-* Roadmap
-* License
+* [[Overview|Home]]
+* [[Features|Features]]
+* [[Roadmap|Roadmap]]
+* [[License|License]]
 
 # Documentation
 * v2.x
