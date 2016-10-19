@@ -31,6 +31,7 @@
 
 # v3
 There are the features in addition to the v2's best features:
+
 1. Weighted load support
 2. User friendly CLI
 3. Non-blocking filesystem driver
