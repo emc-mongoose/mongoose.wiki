@@ -1,7 +1,12 @@
-# Contents
-1. [Usage](Usage)
-2. How To
-3. Troubleshooting
-4. Support
-5. Releases
-6. Development
+Mongoose is a high-load storage performance testing automation tool.
+
+The Mongoose Load Engine is capable to work with:
+
+* A million of concurrent connections
+* A million of operations per second
+* A million of items which may be processed multiple times in the circular load mode
+* A million of items which may be stored in the storage mock
+
+Basically, Mongoose may be started very simply:
+```bash
+java -jar mongoose.jar
