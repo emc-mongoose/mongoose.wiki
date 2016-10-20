@@ -10,7 +10,7 @@
     * [[How To|v1.4.1 - How To]]
     * [[Configuration|v1.4.1 - Configuration]]
     * [[Troubleshooting|v1.4.1 - Troubleshooting]]
-* [v2.5.3][http://emc-mongoose.github.io/mongoose]
+* [v2.5.3](http://emc-mongoose.github.io/mongoose)
 * v3.0.0
     * [[Usage|v3.0.0 - Usage]]
     * [[How To|v3.0.0 - How To]]
