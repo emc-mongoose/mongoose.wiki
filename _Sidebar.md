@@ -15,7 +15,7 @@
         * [[Architecture Overview|v3.0.0 - Architecture Overview]]
         * [[Components|v3.0.0 - Components]]
         * [[Dependencies|v3.0.0 - Dependencies]]
-        * [[I/O Path|v3.0.0 - I/O Path]]
+        * [[I/O Path|v3.0.0 IO Path]]
 * Development
     * [[Issue Reporting|Issue Reporting]]
     * [[Build|Build]]
