@@ -1,23 +1,28 @@
 # About
 * [[Overview|Home]]
 * [[Features|Features]]
-* [[Roadmap|Roadmap]]
 * [[License|License]]
 
 # Documentation
-* [v2.5.3](http://emc-mongoose.github.io/mongoose) - Latest Available Version
-* v3.0.0 - Under Development
+* [[v1.4.1|v1.4.1]]
+    * [[Overview|v1.4.1 Overview]]
+* [v2.5.3](http://emc-mongoose.github.io/mongoose) - Current Version
+* [[v3.0.0|v3.0.0]]
     * [[Usage|v3.0.0 Usage]]
     * [[How To|v3.0.0 How To]]
     * [[Configuration|v3.0.0 Configuration]]
     * [[Troubleshooting|v3.0.0 Troubleshooting]]
     * Design
-        * [[Architecture Overview|v3.0.0 Architecture Overview]]
         * [[Components|v3.0.0 Components]]
         * [[Dependencies|v3.0.0 Dependencies]]
         * [[I/O Path|v3.0.0 IO Path]]
+        * [[Multi-Part Upload|v3.0.0 Multi-Part Upload]]
 * Future
     * Design
+        * [[Web GUI|Future Web GUI]]
+        * [[Partial Read|Future Partial Read]]
+        * [[Query|Future Query]]
+        * [[Data Reentrancy|Future Data Reentrancy]]
 * Development
     * [[Issue Reporting|Issue Reporting]]
     * [[Build|Build]]
