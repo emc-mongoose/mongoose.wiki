@@ -5,7 +5,6 @@
 
 # Documentation
 * [[v1.4.1|v1.4.1]]
-    * [[Overview|v1.4.1 Overview]]
 * [v2.5.3](http://emc-mongoose.github.io/mongoose) - Current Version
 * [[v3.0.0|v3.0.0]]
     * [[Usage|v3.0.0 Usage]]
