@@ -15,6 +15,7 @@
     * Design
         * [[Components|v3.0.0 Components]]
         * [[Dependencies|v3.0.0 Dependencies]]
+        * [[Copy Mode|v3.0.0 Copy Mode]]
         * [[I/O Path|v3.0.0 IO Path]]
         * [[Multi-Part Upload|v3.0.0 Multi-Part Upload]]
 * Future
