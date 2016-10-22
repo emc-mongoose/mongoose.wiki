@@ -13,9 +13,12 @@
     * [[Configuration|v3.0.0 Configuration]]
     * [[Troubleshooting|v3.0.0 Troubleshooting]]
     * Design
+        * [[Architecture Overview||v3.0.0 Architecture Overview]]
         * [[Components|v3.0.0 Components]]
         * [[Dependencies|v3.0.0 Dependencies]]
+        * [[CLI|v3.0.0-CLI]]
         * [[Configuration|v3.0.0 Configuration]]
+        * [[NIO Storage Driver|v3.0.0-NIO-Storage-Driver.md]]
         * [[Copy Mode|v3.0.0 Copy Mode]]
         * [[I/O Path|v3.0.0 IO Path]]
         * [[Multi-Part Upload|v3.0.0 Multi-Part Upload]]
