@@ -13,7 +13,7 @@
     * [[Configuration|v3.0.0 Configuration]]
     * [[Troubleshooting|v3.0.0 Troubleshooting]]
     * Design
-        * [[Architecture Overview||v3.0.0 Architecture Overview]]
+        * [[Architecture Overview||v3.0.0-Architecture-Overview]]
         * [[Components|v3.0.0 Components]]
         * [[Dependencies|v3.0.0 Dependencies]]
         * [[CLI|v3.0.0-CLI]]
