@@ -4,16 +4,18 @@
 * [[License|License]]
 
 # Documentation
-* [[v1.x.x|v1.x.x]] - Discontinued
+* v1.x.x - Discontinued
+    * [[Overview|v1.x.x Overview]]
     * [[How To|v1.x.x How To]]
 * [v2.5.3](http://emc-mongoose.github.io/mongoose) - Current
-* [[v3.0.0|v3.0.0]] - Under Development
+* v3.0.0 - Under Development
+    * [[Overview|v3.0.0 Overview]] 
     * [[Usage|v3.0.0 Usage]]
     * [[How To|v3.0.0 How To]]
     * [[Configuration|v3.0.0 Configuration]]
     * [[Troubleshooting|v3.0.0 Troubleshooting]]
     * Design
-        * [[Architecture Overview|v3.0.0 Architecture Overview]]
+        * [[Architecture|v3.0.0 Architecture]]
         * [[Components|v3.0.0 Components]]
         * [[Dependencies|v3.0.0 Dependencies]]
         * [[CLI|v3.0.0-CLI]]
