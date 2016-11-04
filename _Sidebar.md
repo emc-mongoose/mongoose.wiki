@@ -24,6 +24,7 @@
         * [[NIO Storage Driver|v3.0.0-NIO-Storage-Driver.md]]
         * [[Copy Mode|v3.0.0 Copy Mode]]
         * [[I/O Path|v3.0.0 IO Path]]
+        * [[Mixed/Weighted Load|v3.0.0 Mixed and Weighted Load]] 
         * [[Multi-Part Upload|v3.0.0 Multi-Part Upload]]
 * Future
     * Design
