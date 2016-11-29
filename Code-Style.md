@@ -12,4 +12,5 @@ nextSubTask = new BasicPartialMutableDataIoTask<>(
 * Take care about the performance:
   * Avoid *frequent* objects instantiation
   * Avoid unnecessary *frequent* allocation
+  * Avoid I/O threads blocking
   * Use thread locals (encryption, string builders)
