@@ -8,7 +8,7 @@
 * v1.x.x - Discontinued
     * [[Overview|v1.x.x Overview]]
     * [[How To|v1.x.x How To]]
-* [v2.5.4](http://emc-mongoose.github.io/mongoose) - Current
+* [v2.5.5](http://emc-mongoose.github.io/mongoose) - Current
 * v3.0.0 - Under Development
     * [[Overview|v3.0.0 Overview]] 
     * [[Usage|v3.0.0 Usage]]
@@ -33,6 +33,7 @@
         * [[Partial Read|Future Partial Read]]
         * [[Query|Future Query]]
         * [[Data Reentrancy|Future Data Reentrancy]]
+        * [[Chain Operations|Chain Operations]]
 * Development
     * [[Issue Reporting|Issue Reporting]]
     * [[Build|Build]]
