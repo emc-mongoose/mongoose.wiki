@@ -27,9 +27,10 @@
         * [[I/O Path|v3.0.0 IO Path]]
         * [[Mixed/Weighted Load|v3.0.0 Mixed and Weighted Load]] 
         * [[Multi-Part Upload|v3.0.0 Multi-Part Upload]]
-        * [[Intermediate Statistics|v3.0.0 Intermediate Statistics]]
+        * [[Append Enhancements|v3.0.0 Append Enhancements]]
 * Future
     * Design
+        * [[Intermediate Statistics|v3.0.0 Intermediate Statistics]]
         * [[Web GUI|Future Web GUI]]
         * [[Partial Read|Future Partial Read]]
         * [[Query|Future Query]]
