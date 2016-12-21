@@ -27,7 +27,7 @@
         * [[I/O Path|v3.0.0 IO Path]]
         * [[Mixed/Weighted Load|v3.0.0 Mixed and Weighted Load]] 
         * [[Multi-Part Upload|v3.0.0 Multi-Part Upload]]
-        * [[Append Enhancements|v3.0.0 Append Enhancements]]
+        * [[Fixed Byte Ranges Update|v3.0.0 Fixed Byte Ranges Update]]
 * Future
     * Design
         * [[Intermediate Statistics|v3.0.0 Intermediate Statistics]]
