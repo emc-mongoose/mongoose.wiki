@@ -30,7 +30,7 @@
         * [[Fixed Byte Ranges Update|v3.0.0 Fixed Byte Ranges Update]]
 * Future
     * Design
-        * [[Intermediate Statistics|v3.0.0 Intermediate Statistics]]
+        * [[Intermediate Statistics|Future Intermediate Statistics]]
         * [[Web GUI|Future Web GUI]]
         * [[Partial Read|Future Partial Read]]
         * [[Query|Future Query]]
