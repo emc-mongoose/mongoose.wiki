@@ -8,8 +8,8 @@
 * v1.x.x - Discontinued
     * [[Overview|v1.x.x Overview]]
     * [[How To|v1.x.x How To]]
-* [v2.5.6](http://emc-mongoose.github.io/mongoose) - Current
-* v3.0.0 - Under Development
+* [v2.5.6](http://emc-mongoose.github.io/mongoose) - Discontinued
+* v3.0.0 - Current
     * [[Overview|v3.0.0 Overview]] 
     * [[Usage|v3.0.0 Usage]]
     * [[How To|v3.0.0 How To]]
