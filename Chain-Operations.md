@@ -15,10 +15,6 @@ There are a set of parameters which are shared and may not be set for a sub-jobs
 * load-job-name
 * load-limit-rate
 * load-limit-time
-* load-metrics-threshold
-* load-metrics-period
-* load-metrics-precondition
-* load-queue-size
 * storage-driver-remote
 
 The values for these parameters will be taken from the 1st "config" element from the list (if any).
