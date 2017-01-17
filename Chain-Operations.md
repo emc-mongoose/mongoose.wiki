@@ -38,7 +38,6 @@ The chain load job is supported on the scenario engine level. To define a sub jo
 This allows to configure the sub jobs separately.
 For example, 1st sub job creates the items on the one storage node and the 2nd tries to read them ***immediately*** from another storage node:
 ```json
-```json
 {
 	"type" : "chain",
 	"config" : [
