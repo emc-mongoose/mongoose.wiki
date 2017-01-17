@@ -22,7 +22,7 @@ The values for these parameters will be taken from the 1st "config" element from
 # Configuration
 
 ## Basic
-The chain load job is supported on the scenario engine level.
+The chain load job is supported on the scenario engine level. To define a sub job just add the node to the "config" section containing the list of the sub job nodes:
 ```json
 "type" : "chain",
 "config" : [
@@ -34,6 +34,38 @@ The chain load job is supported on the scenario engine level.
         ...
     }
 ]
+```
+This allows to configure the sub jobs separately.
+For example, 1st sub job creates the items on the one storage node and the 2nd tries to read them ***immediately*** from another storage node:
+```json
+```json
+{
+	"type" : "chain",
+	"config" : [
+		{
+			"item" : {
+				"output" : {
+					"path" : "/bucket1"
+				}
+			},
+			"storage" : {
+				"node" : {
+					"addrs" : "10.123.45.67"
+				}
+			}
+		},
+		{
+			"load" : {
+				"type" : "read"
+			},
+			"storage" : {
+				"node" : {
+					"addrs" : "10.123.45.68"
+				}
+			}
+		}
+	]
+}
 ```
 
 ## Delay
