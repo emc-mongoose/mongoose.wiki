@@ -24,18 +24,25 @@
         * [[Output|v3.0.0 Output]]
         * [[NIO Storage Driver|v3.0.0-NIO-Storage-Driver]]
         * [[Copy Mode|v3.0.0 Copy Mode]]
-        * [[I/O Path|v3.0.0 IO Path]]
-        * [[Mixed/Weighted Load|v3.0.0 Mixed and Weighted Load]] 
+        * [[I/O Path|v3.0.0 IO Path]] 
         * [[Multi-Part Upload|v3.0.0 Multi-Part Upload]]
         * [[Fixed Byte Ranges Update|v3.0.0 Fixed Byte Ranges Update]]
-* Future
+* Next - In Development
+    * [[Overview|v3.1.0 Overview]]
+    * [[Usage|v3.1.0 Usage]]
+    * [[Configuration|v3.1.0 Configuration]]
+    * [[Troubleshooting|v3.0.0 Troubleshooting]]
+        * Design
+            * [[Configuration|v3.1.0 Configuration]]
+            * [[Mixed/Weighted Load|v3.1.0 Mixed and Weighted Load]] 
+            * [[Intermediate Statistics|v3.1.0 Intermediate Statistics]]
+            * [[Chain Operations|v3.1.0 Chain Operations]]
+* Future - Event Horizon
     * Design
-        * [[Intermediate Statistics|Future Intermediate Statistics]]
         * [[Web GUI|Future Web GUI]]
         * [[Partial Read|Future Partial Read]]
         * [[Query|Future Query]]
         * [[Data Reentrancy|Future Data Reentrancy]]
-        * [[Chain Operations|Chain Operations]]
 * Development
     * [[Issue Reporting|Issue Reporting]]
     * [[Build|Build]]
