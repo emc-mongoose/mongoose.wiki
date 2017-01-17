@@ -21,6 +21,7 @@ The values for these parameters will be taken from the 1st "config" element from
 
 # Configuration
 
+## Basic
 The chain load job is supported on the scenario engine level.
 ```json
 "type" : "chain",
@@ -33,6 +34,32 @@ The chain load job is supported on the scenario engine level.
         ...
     }
 ]
+```
+
+## Delay
+It's possible to configure a delay for each item to be suspended before being processed by the next sub-job from the chain. The following example performs the writing the items. Each item will be read back **not earlier** than 1 minute after it is written.
+
+```json
+{
+	"type" : "chain",
+	"config" : [
+		{
+			"item" : {
+				"output" : {
+					"path" : "/bucket1"
+				}
+			}
+		},
+		{
+			"load" : {
+				"queue" : {
+					"delay" : "1m"
+				},
+				"type" : "read"
+			}
+		}
+	]
+}
 ```
 
 # Reporting
