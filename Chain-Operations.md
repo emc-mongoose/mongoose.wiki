@@ -93,8 +93,9 @@ It's possible to configure a delay for each item to be suspended before being pr
 }
 ```
 **Note**
-> * To use the delay configuration parameter "load-metrics-trace-reqTimeStart" should be set to true.
-> * In the distributed mode the clocks should be synchronized precisely.
+> * Minimum delay is 1 second, 0 value means no delay.
+> * In the distributed mode the system clocks should be synchronized precisely.
+> * To use the delay feature the configuration parameter "load-metrics-trace-reqTimeStart" should be set to true.
 
 # Reporting
 
