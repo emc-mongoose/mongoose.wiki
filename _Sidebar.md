@@ -9,36 +9,20 @@
     * [[Overview|v1.x.x Overview]]
     * [[How To|v1.x.x How To]]
 * [v2.x.x](http://emc-mongoose.github.io/mongoose) - Discontinued
-* v3.0.5 - Current
-    * [[Overview|v3.0.0 Overview]] 
-    * [[Usage|v3.0.0 Usage]]
-    * [[How To|v3.0.0 How To]]
-    * [[Configuration|v3.0.0 Configuration]]
-    * [[Troubleshooting|v3.0.0 Troubleshooting]]
-    * Design
-        * [[Architecture|v3.0.0 Architecture]]
-        * [[Components|v3.0.0 Components]]
-        * [[Dependencies|v3.0.0 Dependencies]]
-        * [[CLI|v3.0.0-CLI]]
-        * [[Configuration|v3.0.0 Configuration]]
-        * [[Output|v3.0.0 Output]]
-        * [[NIO Storage Driver|v3.0.0-NIO-Storage-Driver]]
-        * [[Copy Mode|v3.0.0 Copy Mode]]
-        * [[I/O Path|v3.0.0 IO Path]] 
-        * [[Multi-Part Upload|v3.0.0 Multi-Part Upload]]
-        * [[Fixed Byte Ranges Update|v3.0.0 Fixed Byte Ranges Update]]
-* Next - In Development
-    * [[Overview|v3.1.0 Overview]]
+* [[v3.0.5|v3.0.0 Overview]] - Current
+* [[v3.1.0|v3.1.0 Overview]] - In Development
     * [[Usage|v3.1.0 Usage]]
+    * [[How To|v3.1.0 How To]]
     * [[Configuration|v3.1.0 Configuration]]
-    * [[Troubleshooting|v3.0.0 Troubleshooting]]
+    * [[Troubleshooting|v3.1.0 Troubleshooting]]
         * Design
             * [[Configuration|v3.1.0 Configuration]]
-            * [[Mixed/Weighted Load|v3.1.0 Mixed and Weighted Load]] 
-            * [[Intermediate Statistics|v3.1.0 Intermediate Statistics]]
+            * [[Components|v3.1.0 Components]]
             * [[Chain Operations|v3.1.0 Chain Operations]]
 * Future - Event Horizon
     * Design
+        * [[Mixed/Weighted Load|v3.2.0 Mixed and Weighted Load]] 
+        * [[Intermediate Statistics|v3.2.0 Intermediate Statistics]]
         * [[Web GUI|Future Web GUI]]
         * [[Partial Read|Future Partial Read]]
         * [[Query|Future Query]]
