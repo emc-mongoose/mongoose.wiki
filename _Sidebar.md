@@ -18,6 +18,7 @@
         * Design
             * [[Configuration|v3.1.0 Configuration]]
             * [[Components|v3.1.0 Components]]
+            * [[I/O Path|v3.1.0 IO Path]]
             * [[Chain Operations|v3.1.0 Chain Operations]]
 * Future - Event Horizon
     * Design
