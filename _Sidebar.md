@@ -4,7 +4,7 @@
 * [[License|License]]
 
 # Documentation
-* [[v3.1.0|v3.1.0 Overview]] - In Development
+* [[v3.1.0|v3.1.0 Overview]] - Testing
     * [[Usage|v3.1.0 Usage]]
     * [[How To|v3.1.0 How To]]
     * [[Configuration|v3.1.0 Configuration]]
