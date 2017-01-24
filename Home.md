@@ -14,3 +14,6 @@ Basically, Mongoose may be started very simply:
 ```bash
 java -jar mongoose.jar
 ```
+
+## Further Reading
+**[[Mongoose 3.1.0|v3.1.0 Overview]]**
