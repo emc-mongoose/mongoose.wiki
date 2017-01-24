@@ -4,12 +4,6 @@
 * [[License|License]]
 
 # Documentation
-* v0.x.x - Discontinued
-* v1.x.x - Discontinued
-    * [[Overview|v1.x.x Overview]]
-    * [[How To|v1.x.x How To]]
-* [v2.x.x](http://emc-mongoose.github.io/mongoose) - Discontinued
-* [[v3.0.5|v3.0.0 Overview]] - Current
 * [[v3.1.0|v3.1.0 Overview]] - In Development
     * [[Usage|v3.1.0 Usage]]
     * [[How To|v3.1.0 How To]]
@@ -20,6 +14,12 @@
             * [[Components|v3.1.0 Components]]
             * [[I/O Path|v3.1.0 IO Path]]
             * [[Chain Operations|v3.1.0 Chain Operations]]
+* [[v3.0.5|v3.0.0 Overview]] - Current
+* [v2.x.x](http://emc-mongoose.github.io/mongoose) - Discontinued
+* v1.x.x - Discontinued
+    * [[Overview|v1.x.x Overview]]
+    * [[How To|v1.x.x How To]]
+* v0.x.x - Discontinued
 * Future - Event Horizon
     * Design
         * [[Mixed/Weighted Load|v3.2.0 Mixed and Weighted Load]] 
