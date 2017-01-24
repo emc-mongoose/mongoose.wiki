@@ -21,7 +21,7 @@ java -jar mongoose.jar
 
 [[Mongoose v3.0.5|v3.0.0 Overview]]
 
-[[Mongoose v2.x.x]](http://emc-mongoose.github.io/mongoose)
+[Mongoose v2.x.x](http://emc-mongoose.github.io/mongoose)
 
 [[Mongoose v1.x.x|v1.x.x Overview]]
 
