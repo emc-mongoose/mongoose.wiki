@@ -1,9 +1,9 @@
 # High Level Use Cases
 
-1. Configuration
-_1.1. Syntax
-_1.2. Aliasing
-_1.3. Pattern Values
+_1. Configuration
+__1.1. Syntax
+__1.2. Aliasing
+__1.3. Pattern Values
 
 ## 2. Items
 
