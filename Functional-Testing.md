@@ -1,6 +1,6 @@
 # High Level Use Cases
 
-_1. Configuration
+_1.  Configuration
 __1.1. Syntax
 __1.2. Aliasing
 __1.3. Pattern Values
