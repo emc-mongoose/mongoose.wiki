@@ -40,9 +40,7 @@
     * [[Build|Build]]
     * [[Code Style|Code Style]]
     * Testing
-        * Functional
-            * [[System|System Functional Testing]]
-            * [[Unit|Unit Functional Testing]]
+        * [[Functional|Functional Testing]]
         * [[Performance|Performance Testing]]
 
 # Links
