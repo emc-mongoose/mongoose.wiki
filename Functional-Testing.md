@@ -1,36 +1,32 @@
 # High Level Use Cases
 
-1. Configuration
-
-1.1. Syntax
-
-1.2. Aliasing
-
-1.3. Pattern Values
-
+## 1. Configuration
+### 1.1. Syntax
+### 1.2. Aliasing
+### 1.3. Pattern Values
 ## 2. Items
+### 2.1. Generation*
+#### 2.1.1. Random Item Ids
+#### 2.1.2. Ascending Item Ids
+#### 2.1.3. Descending Item Ids
+#### 2.1.4. Items Id Prefix
+#### 2.1.5. Items Id Radix
+#### 2.1.6. Items Id Offset
+#### 2.1.7. Items Id Length
+#### 2.1.9. Data Items
+##### 2.1.9.1. Fixed Size Data Items
+###### 2.1.9.1.1. Empty Data Items
+###### 2.1.9.1.2. Small Data Items (10KB)
+###### 2.1.9.1.3. Default Data Items (1MB)
+###### 2.1.9.1.4. Big Data Items (100MB)
+###### 2.1.9.1.5. Very Big Data Items (10GB)
+###### 2.1.9.1.6. Huge Data Items (1TB)
+###### 2.1.9.1.7. Ultimate Data Items (100TB)
+##### 2.1.9.2. Random Size Data Items
+##### 2.1.9.3. Biased Random Size Data Items
+#### 2.1.10. Path Items
+#### 2.1.11. Token Items
 
-1. **Generation**
-    1. Random Item Ids
-    2. Ascending Item Ids
-    3. Descending Item Ids
-    4. Items Id Prefix
-    5. Items Id Radix
-    6. Items Id Offset
-    7. Items Id Length
-    9. Data Items
-        1. Fixed Size Data Items
-            1. Empty Data Items
-            2. Small Data Items (10KB)
-            3. Default Data Items (1MB)
-            4. Big Data Items (100MB)
-            5. Very Big Data Items (10GB)
-            6. Huge Data Items (1TB)
-            7. Ultimate Data Items (100TB)
-        2. Random Size Data Items
-        3. Biased Random Size Data Items
-    10. Path Items
-    11. Token Items
 2. **Input**
     1. CSV File
     2. Path Listing
