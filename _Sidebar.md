@@ -39,7 +39,11 @@
     * [[Issue Reporting|Issue Reporting]]
     * [[Build|Build]]
     * [[Code Style|Code Style]]
-    * [[Performance|Performance]]
+    * Testing
+        * Functional
+            * [[System|System Functional Testing]]
+            * [[Unit|Unit Functional Testing]]
+        * [[Performance|Performance Testing]]
 
 # Links
 * [Downloads](https://github.com/emc-mongoose/mongoose/releases)
