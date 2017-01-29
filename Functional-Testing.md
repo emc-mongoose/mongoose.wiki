@@ -20,37 +20,37 @@
 ### 1.3. Pattern Values
 
 ## 2. Items
-### 2.1. Generation
-#### 2.1.1. Random Item Ids
-#### 2.1.2. Ascending Item Ids
-#### 2.1.3. Descending Item Ids
-#### 2.1.4. Items Id Prefix
-#### 2.1.5. Items Id Radix
-#### 2.1.6. Items Id Offset
-#### 2.1.7. Items Id Length
-### 2.2. Types
-#### 2.2.1. Data Items
-##### 2.2.1.1. Fixed Size Data Items
-###### 2.2.1.1.1. Empty Data Items
-###### 2.2.1.1.2. Small Data Items (10KB)
-###### 2.2.1.1.3. Default Data Items (1MB)
-###### 2.2.1.1.4. Big Data Items (100MB)
-###### 2.2.1.1.5. Very Big Data Items (10GB)
-###### 2.2.1.1.6. Huge Data Items (1TB)
-###### 2.2.1.1.7. Ultimate Data Items (100TB)
-##### 2.2.1.2. Random Size Data Items
-##### 2.2.1.3. Biased Random Size Data Items
-#### 2.2.2. Path Items
-#### 2.2.3. Token Items
-### 2.3. Input
-#### 2.3.1. CSV File
-#### 2.3.2. Path Listing
-### 2.4. Output
-#### 2.4.1. Delay
-#### 2.4.2. CSV File
-#### 2.4.3. Destination Path
-##### 2.4.3.1. Constant Destination Path
-##### 2.4.3.2. Pattern Destination Path  
+### 2.1. Types
+#### 2.1.1. Data Items
+##### 2.1.1.1. Fixed Size Data Items
+###### 2.1.1.1.1. Empty Data Items
+###### 2.1.1.1.2. Small Data Items (10KB)
+###### 2.1.1.1.3. Default Data Items (1MB)
+###### 2.1.1.1.4. Big Data Items (100MB)
+###### 2.1.1.1.5. Very Big Data Items (10GB)
+###### 2.1.1.1.6. Huge Data Items (1TB)
+###### 2.1.1.1.7. Ultimate Data Items (100TB)
+##### 2.1.1.2. Random Size Data Items
+##### 2.1.1.3. Biased Random Size Data Items
+#### 2.1.2. Path Items
+#### 2.1.3. Token Items
+### 2.2. Input
+#### 2.2.1. CSV File
+#### 2.2.2. Path Listing
+#### 2.2.3. New Items Input
+#### 2.2.3.1. Random Item Ids
+#### 2.2.3.2. Ascending Item Ids
+#### 2.2.3.3. Descending Item Ids
+#### 2.2.3.4. Items Id Prefix
+#### 2.2.3.5. Items Id Radix
+#### 2.2.3.6. Items Id Offset
+#### 2.2.3.7. Items Id Length
+### 2.3. Output
+#### 2.3.1. Delay
+#### 2.3.2. CSV File
+#### 2.3.3. Destination Path
+##### 2.3.3.1. Constant Destination Path
+##### 2.3.3.2. Pattern Destination Path  
 
 ## 3. Content
 ### 3.1. Uniform Noise
