@@ -15,12 +15,12 @@
 # Use Cases
 
 ## 1. Configuration
-### 1.1. Syntax
+### 1.1. Configuration Syntax
 ### 1.2. CLI Arguments Aliasing
-### 1.3. Pattern Values
+### 1.3. Configuration Pattern Values
 
 ## 2. Items
-### 2.1. Types
+### 2.1. Item Types
 #### 2.1.1. Data Items
 ##### 2.1.1.1. Fixed Size Data Items
 ###### 2.1.1.1.1. Empty Data Items
@@ -34,9 +34,9 @@
 ##### 2.1.1.3. Biased Random Size Data Items
 #### 2.1.2. Path Items
 #### 2.1.3. Token Items
-### 2.2. Input
-#### 2.2.1. CSV File
-#### 2.2.2. Path Listing
+### 2.2. Items Input
+#### 2.2.1. Items Input File
+#### 2.2.2. Items Path Listing Input
 #### 2.2.3. New Items Input
 #### 2.2.3.1. Random Item Ids
 #### 2.2.3.2. Ascending Item Ids
@@ -45,76 +45,76 @@
 #### 2.2.3.5. Items Id Radix
 #### 2.2.3.6. Items Id Offset
 #### 2.2.3.7. Items Id Length
-### 2.3. Output
-#### 2.3.1. Delay
-#### 2.3.2. CSV File
-#### 2.3.3. Destination Path
-##### 2.3.3.1. Constant Destination Path
-##### 2.3.3.2. Pattern Destination Path  
+### 2.3. Items Output
+#### 2.3.1. Items Output Delay
+#### 2.3.2. Items Output File
+#### 2.3.3. Items Destination Path
+##### 2.3.3.1. Constant Items Destination Path
+##### 2.3.3.2. Pattern Items Destination Path  
 
 ## 3. Content
-### 3.1. Uniform Noise
-### 3.2. External File
+### 3.1. Uniform Random Data Payload
+### 3.2. Payload From the External File
 
 ## 4. Concurrency
 ### 4.1. Default Concurrency Level (1)
 ### 4.2. Small Concurrency Level (10)
 ### 4.3. Medium Concurrency Level (100)
-### 4.4. Big Concurrency Level (1K)
-### 4.5. Very Big Concurrency Level (10K)
+### 4.4. High Concurrency Level (1K)
+### 4.5. Very High Concurrency Level (10K)
 ### 4.6. Huge Concurrency Level (100K)
 ### 4.7. Ultimate Concurrency Level (1M)
 
 ## 5. Circularity
 
 ## 6. Load Jobs
-### 6.1. Naming
-### 6.2. Limitation
-#### 6.2.1. Infinite by Default
-#### 6.2.2. By Count
-#### 6.2.3. By Rate
-#### 6.2.4. By Transferred Data Size
-#### 6.2.5. By Time
-#### 6.2.6. By End of Items Input
+### 6.1. Load Jobs Naming
+### 6.2. Load Jobs Limitation
+#### 6.2.1. Load Jobs Are Infinite by Default
+#### 6.2.2. Limit Load Job by Processed Item Count
+#### 6.2.3. Limit Load Job by Rate
+#### 6.2.4. Limit Load Job by Processed Data Size
+#### 6.2.5. Limit Load Job by Time
+#### 6.2.6. Limit Load Job by End of Items Input
 
-## 8. Metrics
-### 8.1. Periodic Reporting
-### 8.2. Suppress Reporting for the Precondition Jobs
-### 8.3. Reporting Triggered by Load Threshold
+## 8. Metrics Reporting
+### 8.1. Metrics Periodic Reporting
+### 8.2. Metrics Reporting is Suppressed for the Precondition Jobs
+### 8.3. Metrics Reporting Triggered by Load Threshold
 ### 8.4. I/O Traces Reporting
 
 ## 9. Load Types
 
 ### 9.1. Noop
 ### 9.2. Create
-#### 9.2.1. New Items
+#### 9.2.1. Create New Items
 #### 9.2.2. Copy Mode
 ### 9.3. Read
-#### 9.3.1. Disabled Validation
-#### 9.3.2. Enabled Validation
-#### 9.3.3. Partial
+#### 9.3.1. Read With Disabled Validation
+#### 9.3.2. Read With Enabled Validation
+#### 9.3.3. Partial Read
 ### 9.4. Update
-#### 9.4.1. Overwrite
+#### 9.4.1. Update by Overwrite
 #### 9.4.2. Random Ranges Update
 #### 9.4.3. Fixed Ranges Update
-##### 9.4.3.1. Partial Overwrite
+##### 9.4.3.1. Update by Partial Overwrite
 ##### 9.4.3.2. Append
 ### 9.5. Delete
 
 ## 10. Scenarios
 
-### 10.1. Syntax
+### 10.1. Scenarios Syntax
 ### 10.2. Default Scenario
 ### 10.3. Custom Scenario File
-### 10.4. Job Configuration
-#### 10.4.1. Override Defaults
+### 10.4. Job Configuration in the Scenario
+#### 10.4.1. Override Default Configuration in the Scenario
 #### 10.4.2. Job Configuration Inheritance
-#### 10.4.3. Reusing The Items
-#### 10.4.4. Environment Values Substitution
-### 10.5. Job Types
+#### 10.4.3. Reusing The Items in the Scenario
+#### 10.4.4. Environment Values Substitution in the Scenario
+### 10.5. Scenario Job Types
 #### 10.5.1. Shell Command Job
-##### 10.5.1.1. Blocking
-##### 10.5.1.2. Non-blocking
+##### 10.5.1.1. Blocking Shell Command Job
+##### 10.5.1.2. Non-blocking Shell Command Job
 #### 10.5.2. Load Job
 #### 10.5.3. Precondition Load Job
 #### 10.5.4. Parallel Job
@@ -125,38 +125,38 @@
 ##### 10.5.6.3. Loop by Sequence
 ##### 10.5.6.4. Infinite Loop
 #### 10.5.7. Mixed Job
-##### 10.5.7.1. Separate Configuration
+##### 10.5.7.1. Separate Configuration in the Mixed Job
 ##### 10.5.7.2. Weighted Job
 #### 10.5.8. Chain Job
-##### 10.5.8.1. Separate Configuration
-##### 10.5.8.1.2. Delay Between Operations
+##### 10.5.8.1. Separate Configuration in the Chain Job
+##### 10.5.8.1.2. Delay Between Operations in the Chain Job
 
-## 11. Socket
-### 11.1. Timeout
-### 11.2. I/O Buffer Size Adjustment for Optimal Performance
-
-## 12. Storage Driver
-### 12.1. Distributed
-#### 12.1.1. Single Local Separate Storage Driver Service
-#### 12.1.2. Two Local Separate Storage Driver Services (at different ports)
-#### 12.1.3. Single Remote Storage Driver Services
-#### 12.1.4. Two Remote Storage Driver Services
-#### 12.1.5. Large Count of Remote Storage Driver Services
-### 12.2. Preparing the Storage
-#### 12.2.1. Auth Token
-#### 12.2.2. Destination Path
-### 12.3. Filesystem Storage Driver
-### 12.4. HTTP Storage Driver
-#### 12.4.1. SSL  
-#### 12.4.2. Atmos
-##### 12.4.2.1. Authentication
-##### 12.4.2.2. Filesystem access
-#### 12.4.3. S3
-##### 12.4.3.1. Authentication
-##### 12.4.3.2. Filesystem access
-##### 12.4.3.3. Versioning
-##### 12.4.3.4. Multipart Upload
-#### 12.4.4. Swift
-##### 12.4.4.1. Authentication
-##### 12.4.4.2. Versioning
-##### 12.4.4.3. Create Dynamic Large Objects
+## 11. Storage Driver
+### 11.1. Distributed Storage Drivers
+#### 11.1.1. Single Local Separate Storage Driver Service
+#### 11.1.2. Two Local Separate Storage Driver Services (at different ports)
+#### 11.1.3. Single Remote Storage Driver Services
+#### 11.1.4. Two Remote Storage Driver Services
+#### 11.1.5. Large Count of Remote Storage Driver Services
+### 11.2. Preparing the Storage
+#### 11.2.1. Auth Token Precondition Hook
+#### 11.2.2. Destination Path Precondition Hook
+### 11.3. Filesystem Storage Driver
+### 11.4. Network Storage Driver
+#### 11.4.1. Node Balancing
+#### 11.4.2. SSL/TLS
+#### 11.4.3. Socket Timeout
+#### 11.4.4. I/O Buffer Size Adjustment for Optimal Performance
+#### 11.4.5. HTTP Storage Driver
+##### 11.4.5.2. Atmos
+###### 11.4.5.2.1. Authentication
+###### 11.4.5.2.2. Filesystem access
+##### 11.4.5.3. S3
+###### 11.4.5.3.1. Authentication
+###### 11.4.5.3.2. Filesystem access
+###### 11.4.5.3.3. Versioning
+###### 11.4.5.3.4. Multipart Upload
+##### 11.4.5.4. Swift
+###### 11.4.5.4.1. Authentication
+###### 11.4.5.4.2. Versioning
+##### 11.4.5.4.3. Create Dynamic Large Objects
