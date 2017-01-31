@@ -5,7 +5,7 @@
 
 # Documentation
 
-* [[v3.1.0|v3.1.0 Overview]] - Testing
+* [[v3.1.0|v3.1.0 Overview]] - Current
     * [[Usage|v3.1.0 Usage]]
     * [[How To|v3.1.0 How To]]
     * [[Configuration|v3.1.0 Configuration]]
@@ -21,7 +21,7 @@
         * [[Multipart Upload|v3.1.0 Multipart Upload]]
         * [[Fixed Byte Ranges Update|v3.1.0 Fixed Byte Ranges Update]]
         * [[Chain Operations|v3.1.0 Chain Operations]]
-* [[v3.0.5|v3.0.0 Overview]] - Current
+* [[v3.0.5|v3.0.0 Overview]] - Discontinued
 * [v2.x.x](http://emc-mongoose.github.io/mongoose) - Discontinued
 * v1.x.x - Discontinued
     * [[Overview|v1.x.x Overview]]
