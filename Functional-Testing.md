@@ -17,7 +17,7 @@
 ## 1. Configuration
 ### 1.1. Configuration Syntax
 ### 1.2. CLI Arguments Aliasing
-com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+  com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 ### 1.3. Configuration Pattern Values
 
 ## 2. Items
@@ -26,8 +26,8 @@ com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 ##### 2.1.1.1. Fixed Size Data Items
 ###### 2.1.1.1.1. Empty Data Items
 ###### 2.1.1.1.2. Small Data Items (1KB-100KB)
-com.emc.mongoose.tests.system.CreateByTimeTest
-com.emc.mongoose.tests.system.ReadBucketListingTest
+  com.emc.mongoose.tests.system.CreateByTimeTest
+  com.emc.mongoose.tests.system.ReadBucketListingTest
 ###### 2.1.1.1.3. Intermediate Size Data Items (100KB-10MB)
 com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
 ###### 2.1.1.1.4. Big Data Items (10MB-100MB)
