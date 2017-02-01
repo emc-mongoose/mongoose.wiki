@@ -27,6 +27,7 @@
 ###### 2.1.1.1.2. Small Data Items (10KB)
 ###### 2.1.1.1.3. Default Data Items (1MB)
 ###### 2.1.1.1.4. Big Data Items (100MB)
+       com.emc.mongoose.tests.system.CreateBigDataItemsTest
 ###### 2.1.1.1.5. Very Big Data Items (10GB)
 ###### 2.1.1.1.6. Huge Data Items (1TB)
 ###### 2.1.1.1.7. Ultimate Data Items (100TB)
@@ -39,6 +40,7 @@
 #### 2.2.2. Items Path Listing Input
 #### 2.2.3. New Items Input
 #### 2.2.3.1. Random Item Ids
+     com.emc.mongoose.tests.system.CreateBigDataItemsTest
 #### 2.2.3.2. Ascending Item Ids
 #### 2.2.3.3. Descending Item Ids
 #### 2.2.3.4. Items Id Prefix
@@ -59,6 +61,7 @@
 ## 4. Concurrency
 ### 4.1. Default Concurrency Level (1)
 ### 4.2. Small Concurrency Level (10)
+    com.emc.mongoose.tests.system.CreateBigDataItemsTest
 ### 4.3. Medium Concurrency Level (100)
 ### 4.4. High Concurrency Level (1K)
 ### 4.5. Very High Concurrency Level (10K)
@@ -69,67 +72,68 @@
 
 ## 6. Load Jobs
 ### 6.1. Load Jobs Naming
+    com.emc.mongoose.tests.system.CreateBigDataItemsTest
 ### 6.2. Load Jobs Limitation
 #### 6.2.1. Load Jobs Are Infinite by Default
 #### 6.2.2. Limit Load Job by Processed Item Count
+     com.emc.mongoose.tests.system.CreateBigDataItemsTest
 #### 6.2.3. Limit Load Job by Rate
 #### 6.2.4. Limit Load Job by Processed Data Size
 #### 6.2.5. Limit Load Job by Time
 #### 6.2.6. Limit Load Job by End of Items Input
 
-## 8. Metrics Reporting
-### 8.1. Metrics Periodic Reporting
-### 8.2. Metrics Reporting is Suppressed for the Precondition Jobs
-### 8.3. Metrics Reporting Triggered by Load Threshold
-### 8.4. I/O Traces Reporting
+## 7. Metrics Reporting
+### 7.1. Metrics Periodic Reporting
+### 7.2. Metrics Reporting is Suppressed for the Precondition Jobs
+### 7.3. Metrics Reporting Triggered by Load Threshold
+### 7.4. I/O Traces Reporting
 
-## 9. Load Types
+## 8. Load Types
 
-### 9.1. Noop
-### 9.2. Create
-#### 9.2.1. Create New Items
-#### 9.2.2. Copy Mode
-### 9.3. Read
-#### 9.3.1. Read With Disabled Validation
-#### 9.3.2. Read With Enabled Validation
-#### 9.3.3. Partial Read
-### 9.4. Update
-#### 9.4.1. Update by Overwrite
-#### 9.4.2. Random Ranges Update
-#### 9.4.3. Fixed Ranges Update
-##### 9.4.3.1. Update by Partial Overwrite
-##### 9.4.3.2. Append
-### 9.5. Delete
+### 8.1. Noop
+### 8.2. Create
+#### 8.2.1. Create New Items
+#### 8.2.2. Copy Mode
+### 8.3. Read
+#### 8.3.1. Read With Disabled Validation
+#### 8.3.2. Read With Enabled Validation
+#### 8.3.3. Partial Read
+### 8.4. Update
+#### 8.4.1. Update by Overwrite
+#### 8.4.2. Random Ranges Update
+#### 8.4.3. Fixed Ranges Update
+##### 8.4.3.1. Update by Partial Overwrite
+##### 8.4.3.2. Append
+### 8.5. Delete
 
-## 10. Scenarios
-
-### 10.1. Scenarios Syntax
-### 10.2. Default Scenario
-### 10.3. Custom Scenario File
-### 10.4. Job Configuration in the Scenario
-#### 10.4.1. Override Default Configuration in the Scenario
-#### 10.4.2. Job Configuration Inheritance
-#### 10.4.3. Reusing The Items in the Scenario
-#### 10.4.4. Environment Values Substitution in the Scenario
-### 10.5. Scenario Job Types
-#### 10.5.1. Shell Command Job
-##### 10.5.1.1. Blocking Shell Command Job
-##### 10.5.1.2. Non-blocking Shell Command Job
-#### 10.5.2. Load Job
-#### 10.5.3. Precondition Load Job
-#### 10.5.4. Parallel Job
-#### 10.5.5. Sequential Job
-#### 10.5.6. Loop Job
-##### 10.5.6.1. Loop by Count
-##### 10.5.6.2. Loop by Range
-##### 10.5.6.3. Loop by Sequence
-##### 10.5.6.4. Infinite Loop
-#### 10.5.7. Mixed Job
-##### 10.5.7.1. Separate Configuration in the Mixed Job
-##### 10.5.7.2. Weighted Job
-#### 10.5.8. Chain Job
-##### 10.5.8.1. Separate Configuration in the Chain Job
-##### 10.5.8.1.2. Delay Between Operations in the Chain Job
+## 9. Scenarios
+### 9.1. Scenarios Syntax
+### 9.2. Default Scenario
+### 9.3. Custom Scenario File
+### 9.4. Job Configuration in the Scenario
+#### 9.4.1. Override Default Configuration in the Scenario
+#### 9.4.2. Job Configuration Inheritance
+#### 9.4.3. Reusing The Items in the Scenario
+#### 9.4.4. Environment Values Substitution in the Scenario
+### 9.5. Scenario Job Types
+#### 9.5.1. Shell Command Job
+##### 9.5.1.1. Blocking Shell Command Job
+##### 9.5.1.2. Non-blocking Shell Command Job
+#### 9.5.2. Load Job
+#### 9.5.3. Precondition Load Job
+#### 9.5.4. Parallel Job
+#### 9.5.5. Sequential Job
+#### 9.5.6. Loop Job
+##### 9.5.6.1. Loop by Count
+##### 9.5.6.2. Loop by Range
+##### 9.5.6.3. Loop by Sequence
+##### 9.5.6.4. Infinite Loop
+#### 9.5.7. Mixed Job
+##### 9.5.7.1. Separate Configuration in the Mixed Job
+##### 9.5.7.2. Weighted Job
+#### 9.5.8. Chain Job
+##### 9.5.8.1. Separate Configuration in the Chain Job
+##### 9.5.8.1.2. Delay Between Operations in the Chain Job
 
 ## 11. Storage Driver
 ### 11.1. Distributed Storage Drivers
