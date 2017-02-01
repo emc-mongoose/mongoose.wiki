@@ -5,7 +5,7 @@
 
 # Documentation
 
-* [[v3.1.0|v3.1.0 Overview]] - Current
+* **[[v3.1.0|v3.1.0 Overview]]** - Current
     * [[Usage|v3.1.0 Usage]]
     * [[How To|v3.1.0 How To]]
     * [[Configuration|v3.1.0 Configuration]]
@@ -21,7 +21,21 @@
         * [[Multipart Upload|v3.1.0 Multipart Upload]]
         * [[Fixed Byte Ranges Update|v3.1.0 Fixed Byte Ranges Update]]
         * [[Chain Operations|v3.1.0 Chain Operations]]
-* [[v3.0.5|v3.0.0 Overview]] - Discontinued
+* [[v3.2.0|v3.2.0 Overview]] - Under Development
+    * [[Usage|v3.2.0 Usage]]
+    * [[How To|v3.2.0 How To]]
+    * [[Configuration|v3.2.0 Configuration]]
+    * [[Output|v3.2.0 Output]]
+    * [[Troubleshooting|v3.2.0 Troubleshooting]]
+    * Design
+        * [[CLI|v3.2.0 CLI]]
+        * [[Components|v3.2.0 Components]]
+        * [[Chain Operations|v3.2.0 Chain Operations]]
+        * [[Intermediate Statistics|v3.2.0 Intermediate Statistics]]
+        * [[Mixed and Weighted Load|v3.2.0 Mixed and Weighted Load]]
+        * [[Partial Read|v3.2.0 Partial Read]]
+        * [[Additional Item Types|v3.2.0 Additional Item Types]]
+* [[v3.0.5|v3.0.0 Overview]] - Archived
 * [v2.x.x](http://emc-mongoose.github.io/mongoose) - Discontinued
 * v1.x.x - Discontinued
     * [[Overview|v1.x.x Overview]]
@@ -30,9 +44,7 @@
 * Future - Event Horizon
     * Design
         * [[Mixed/Weighted Load|v3.2.0 Mixed and Weighted Load]] 
-        * [[Intermediate Statistics|v3.2.0 Intermediate Statistics]]
         * [[Web GUI|Future Web GUI]]
-        * [[Partial Read|Future Partial Read]]
         * [[Query|Future Query]]
         * [[Data Reentrancy|Future Data Reentrancy]]
 * Development
