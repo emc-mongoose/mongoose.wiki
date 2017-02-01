@@ -17,7 +17,7 @@
 ## 1. Configuration
 ### 1.1. Configuration Syntax
 ### 1.2. CLI Arguments Aliasing
-  com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 ### 1.3. Configuration Pattern Values
 
 ## 2. Items
@@ -26,8 +26,8 @@
 ##### 2.1.1.1. Fixed Size Data Items
 ###### 2.1.1.1.1. Empty Data Items
 ###### 2.1.1.1.2. Small Data Items (1KB-100KB)
-  com.emc.mongoose.tests.system.CreateByTimeTest
-  com.emc.mongoose.tests.system.ReadBucketListingTest
+com.emc.mongoose.tests.system.CreateByTimeTest
+com.emc.mongoose.tests.system.ReadBucketListingTest
 ###### 2.1.1.1.3. Intermediate Size Data Items (100KB-10MB)
 com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
 ###### 2.1.1.1.4. Big Data Items (10MB-100MB)
@@ -43,14 +43,14 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 #### 2.1.3. Token Items
 ### 2.2. Items Input
 #### 2.2.1. Items Input File
-            com.emc.mongoose.tests.system.ReadBigDataItemsTest
-            com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+     com.emc.mongoose.tests.system.ReadBigDataItemsTest
+     com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 #### 2.2.2. Items Path Listing Input
-            com.emc.mongoose.tests.system.ReadBucketListingTest
+     com.emc.mongoose.tests.system.ReadBucketListingTest
 #### 2.2.3. New Items Input
 #### 2.2.3.1. Random Item Ids
-              com.emc.mongoose.tests.system.CreateBigDataItemsTest
-              com.emc.mongoose.tests.system.CreateByTimeTest
+     com.emc.mongoose.tests.system.CreateBigDataItemsTest
+     com.emc.mongoose.tests.system.CreateByTimeTest
 #### 2.2.3.2. Ascending Item Ids
 #### 2.2.3.3. Descending Item Ids
 #### 2.2.3.4. Items Id Prefix
@@ -60,12 +60,12 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 ### 2.3. Items Output
 #### 2.3.1. Items Output Delay
 #### 2.3.2. Items Output File
-            com.emc.mongoose.tests.system.CreateByTimeTest
-            com.emc.mongoose.tests.system.ReadBigDataItemsTest
-            com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+     com.emc.mongoose.tests.system.CreateByTimeTest
+     com.emc.mongoose.tests.system.ReadBigDataItemsTest
+     com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 #### 2.3.3. Items Destination Path
 ##### 2.3.3.1. Constant Items Destination Path
-               com.emc.mongoose.tests.system.ReadBucketListingTest
+      com.emc.mongoose.tests.system.ReadBucketListingTest
 ##### 2.3.3.2. Pattern Items Destination Path  
 
 ## 3. Content
@@ -100,43 +100,43 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
             com.emc.mongoose.tests.system.CreateBigDataItemsTest
 #### 6.2.3. Limit Load Job by Rate
 #### 6.2.4. Limit Load Job by Processed Data Size
-            com.emc.mongoose.tests.system.ReadBigDataItemsTest
+     com.emc.mongoose.tests.system.ReadBigDataItemsTest
 #### 6.2.5. Limit Load Job by Time
-            com.emc.mongoose.tests.system.CreateByTimeTest
+     com.emc.mongoose.tests.system.CreateByTimeTest
 #### 6.2.6. Limit Load Job by End of Items Input
-            com.emc.mongoose.tests.system.ReadBigDataItemsTest
+     com.emc.mongoose.tests.system.ReadBigDataItemsTest
 
 ## 7. Metrics Reporting
 ### 7.1. Metrics Periodic Reporting
-         com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
-         com.emc.mongoose.tests.system.CreateBigDataItemsTest
-         com.emc.mongoose.tests.system.CreateByTimeTest
-         com.emc.mongoose.tests.system.ReadBigDataItemsTest
-         com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+    com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
+    com.emc.mongoose.tests.system.CreateBigDataItemsTest
+    com.emc.mongoose.tests.system.CreateByTimeTest
+    com.emc.mongoose.tests.system.ReadBigDataItemsTest
+    com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 ### 7.2. Metrics Reporting is Suppressed for the Precondition Jobs
 ### 7.3. Metrics Reporting Triggered by Load Threshold
-         com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
-         com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+    com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
+    com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 ### 7.4. I/O Traces Reporting
-         com.emc.mongoose.tests.system.CreateByTimeTest
-         com.emc.mongoose.tests.system.ReadBigDataItemsTest
+    com.emc.mongoose.tests.system.CreateByTimeTest
+    com.emc.mongoose.tests.system.ReadBigDataItemsTest
 
 ## 8. Load Types
 
 ### 8.1. Noop
 ### 8.2. Create
 #### 8.2.1. Create New Items
-            com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
-            com.emc.mongoose.tests.system.CreateBigDataItemsTest
-            com.emc.mongoose.tests.system.CreateByTimeTest
-            com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+     com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
+     com.emc.mongoose.tests.system.CreateBigDataItemsTest
+     com.emc.mongoose.tests.system.CreateByTimeTest
+     com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 #### 8.2.2. Copy Mode
 ### 8.3. Read
 #### 8.3.1. Read With Disabled Validation
-            com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+     com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 #### 8.3.2. Read With Enabled Validation
-            com.emc.mongoose.tests.system.ReadBigDataItemsTest
-            com.emc.mongoose.tests.system.ReadBucketListingTest
+     com.emc.mongoose.tests.system.ReadBigDataItemsTest
+     com.emc.mongoose.tests.system.ReadBucketListingTest
 #### 8.3.3. Partial Read
 ### 8.4. Update
 #### 8.4.1. Update by Overwrite
@@ -149,13 +149,13 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 ## 9. Scenarios
 ### 9.1. Scenarios Syntax
 ### 9.2. Default Scenario
-         com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
-         com.emc.mongoose.tests.system.CreateBigDataItemsTest
-         com.emc.mongoose.tests.system.CreateByTimeTest
-         com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
-         com.emc.mongoose.tests.system.ReadBigDataItemsTest
-         com.emc.mongoose.tests.system.ReadBucketListingTest
-         com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+    com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
+    com.emc.mongoose.tests.system.CreateBigDataItemsTest
+    com.emc.mongoose.tests.system.CreateByTimeTest
+    com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
+    com.emc.mongoose.tests.system.ReadBigDataItemsTest
+    com.emc.mongoose.tests.system.ReadBucketListingTest
+    com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 ### 9.3. Custom Scenario File
 ### 9.4. Job Configuration in the Scenario
 #### 9.4.1. Override Default Configuration in the Scenario
@@ -167,11 +167,11 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 ##### 9.5.1.1. Blocking Shell Command Job
 ##### 9.5.1.2. Non-blocking Shell Command Job
 #### 9.5.2. Load Job
-            com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
-            com.emc.mongoose.tests.system.CreateBigDataItemsTest
-            com.emc.mongoose.tests.system.CreateByTimeTest
-            com.emc.mongoose.tests.system.ReadBucketListingTest
-            com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+     com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
+     com.emc.mongoose.tests.system.CreateBigDataItemsTest
+     com.emc.mongoose.tests.system.CreateByTimeTest
+     com.emc.mongoose.tests.system.ReadBucketListingTest
+     com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 #### 9.5.3. Precondition Load Job
 #### 9.5.4. Parallel Job
 #### 9.5.5. Sequential Job
@@ -191,30 +191,30 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 ### 10.1. Distributed Storage Drivers
 #### 10.1.1. Single Local Separate Storage Driver Service
 #### 10.1.2. Two Local Separate Storage Driver Services (at different ports)
-             com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
-             com.emc.mongoose.tests.system.CreateBigDataItemsTest
-             com.emc.mongoose.tests.system.CreateByTimeTest
-             com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
-             com.emc.mongoose.tests.system.ReadBigDataItemsTest
-             com.emc.mongoose.tests.system.ReadBucketListingTest
-             com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+     com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
+     com.emc.mongoose.tests.system.CreateBigDataItemsTest
+     com.emc.mongoose.tests.system.CreateByTimeTest
+     com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
+     com.emc.mongoose.tests.system.ReadBigDataItemsTest
+     com.emc.mongoose.tests.system.ReadBucketListingTest
+     com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 #### 10.1.3. Single Remote Storage Driver Service
 #### 10.1.4. Two Remote Storage Driver Services
 #### 10.1.5. Large Count of Remote Storage Driver Services
 ### 10.2. Preparing the Storage
 #### 10.2.1. Auth Token Precondition Hook
 #### 10.2.2. Destination Path Precondition Hook
-             com.emc.mongoose.tests.system.ReadBucketListingTest
+     com.emc.mongoose.tests.system.ReadBucketListingTest
 ### 10.3. Filesystem Storage Driver
 ### 10.4. Network Storage Driver
 #### 10.4.1. Node Balancing
 #### 10.4.2. SSL/TLS
 #### 10.4.3. Socket Timeout
 #### 10.4.4. I/O Buffer Size Adjustment for Optimal Performance
-             com.emc.mongoose.tests.system.CreateBigDataItemsTest
-             com.emc.mongoose.tests.system.CreateByTimeTest
-             com.emc.mongoose.tests.system.ReadBigDataItemsTest
-             com.emc.mongoose.tests.system.ReadBucketListingTest
+     com.emc.mongoose.tests.system.CreateBigDataItemsTest
+     com.emc.mongoose.tests.system.CreateByTimeTest
+     com.emc.mongoose.tests.system.ReadBigDataItemsTest
+     com.emc.mongoose.tests.system.ReadBucketListingTest
 #### 10.4.5. HTTP Storage Driver
 ##### 10.4.5.2. Atmos
 ###### 10.4.5.2.1. Authentication
