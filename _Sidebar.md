@@ -33,7 +33,7 @@
         * [[Chain Operations|v3.2.0 Chain Operations]]
         * [[Intermediate Statistics|v3.2.0 Intermediate Statistics]]
         * [[Mixed and Weighted Load|v3.2.0 Mixed and Weighted Load]]
-        * [[Partial Read|v3.2.0 Partial Read]]
+        * [[Byte Ranges Read and Update|v3.2.0 Byte Ranges Read and Update]]
         * [[Additional Item Types|v3.2.0 Additional Item Types]]
 * [[v3.0.5|v3.0.0 Overview]] - Archived
 * [v2.x.x](http://emc-mongoose.github.io/mongoose) - Discontinued
