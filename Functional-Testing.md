@@ -28,8 +28,11 @@ com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 ###### 2.1.1.1.2. Small Data Items (1KB-100KB)
 com.emc.mongoose.tests.system.CreateByTimeTest
 com.emc.mongoose.tests.system.ReadBucketListingTest
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
 ###### 2.1.1.1.3. Intermediate Size Data Items (100KB-10MB)
 com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 ###### 2.1.1.1.4. Big Data Items (10MB-100MB)
 com.emc.mongoose.tests.system.CreateBigDataItemsTest
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
@@ -45,6 +48,9 @@ com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
 #### 2.2.1. Items Input File
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 2.2.2. Items Path Listing Input
 com.emc.mongoose.tests.system.ReadBucketListingTest
 #### 2.2.3. New Items Input
@@ -63,6 +69,8 @@ com.emc.mongoose.tests.system.CreateByTimeTest
 com.emc.mongoose.tests.system.CreateByTimeTest
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 2.3.3. Items Destination Path
 ##### 2.3.3.1. Constant Items Destination Path
 com.emc.mongoose.tests.system.ReadBucketListingTest
@@ -77,6 +85,9 @@ com.emc.mongoose.tests.system.ReadBucketListingTest
 ### 4.2. Small Concurrency Level (2-10)
 com.emc.mongoose.tests.system.CreateBigDataItemsTest
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 ### 4.3. Medium Concurrency Level (11-100)
 com.emc.mongoose.tests.system.CreateByTimeTest
 ### 4.4. High Concurrency Level (101-1K)
@@ -87,6 +98,9 @@ com.emc.mongoose.tests.system.ReadBucketListingTest
 ### 4.7. Ultimate Concurrency Level (100K-1M)
 
 ## 5. Circularity
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 
 ## 6. Load Jobs
 ### 6.1. Load Jobs Naming
@@ -98,11 +112,16 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
 #### 6.2.2. Limit Load Job by Processed Item Count
 com.emc.mongoose.tests.system.CreateBigDataItemsTest
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 6.2.3. Limit Load Job by Rate
 #### 6.2.4. Limit Load Job by Processed Data Size
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
 #### 6.2.5. Limit Load Job by Time
 com.emc.mongoose.tests.system.CreateByTimeTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 6.2.6. Limit Load Job by End of Items Input
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
 
@@ -130,6 +149,9 @@ com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
 com.emc.mongoose.tests.system.CreateBigDataItemsTest
 com.emc.mongoose.tests.system.CreateByTimeTest
 com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 8.2.2. Copy Mode
 ### 8.3. Read
 #### 8.3.1. Read With Disabled Validation
@@ -137,13 +159,17 @@ com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 #### 8.3.2. Read With Enabled Validation
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.ReadBucketListingTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 8.3.3. Partial Read
 ### 8.4. Update
 #### 8.4.1. Update by Overwrite
 #### 8.4.2. Random Ranges Update
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 8.4.3. Fixed Ranges Update
 ##### 8.4.3.1. Update by Partial Overwrite
 ##### 8.4.3.2. Append
+com.emc.mongoose.tests.system.CircularAppendTest
 ### 8.5. Delete
 
 ## 9. Scenarios
@@ -157,8 +183,14 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.ReadBucketListingTest
 com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 ### 9.3. Custom Scenario File
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 ### 9.4. Job Configuration in the Scenario
 #### 9.4.1. Override Default Configuration in the Scenario
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 9.4.2. Job Configuration Inheritance
 #### 9.4.3. Reusing The Items in the Scenario
 #### 9.4.4. Environment Values Substitution in the Scenario
@@ -175,6 +207,9 @@ com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 #### 9.5.3. Precondition Load Job
 #### 9.5.4. Parallel Job
 #### 9.5.5. Sequential Job
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 9.5.6. Loop Job
 ##### 9.5.6.1. Loop by Count
 ##### 9.5.6.2. Loop by Range
@@ -198,6 +233,9 @@ com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.ReadBucketListingTest
 com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+com.emc.mongoose.tests.system.CircularAppendTest
+com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 10.1.3. Single Remote Storage Driver Service
 #### 10.1.4. Two Remote Storage Driver Services
 #### 10.1.5. Large Count of Remote Storage Driver Services
