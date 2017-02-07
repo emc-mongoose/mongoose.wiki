@@ -161,15 +161,28 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.ReadBucketListingTest
 com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 #### 8.3.3. Partial Read
+##### 8.3.3.1. Random Byte Ranges Read
+###### 8.3.3.1.1. Single Random Byte Range Read
+###### 8.3.3.1.2. Multiple Random Byte Ranges Read
+##### 8.3.3.2. Fixed Byte Ranges Read
+###### 8.3.3.2.1. Read First N bytes
+###### 8.3.3.2.2. Read Last N bytes
+###### 8.3.3.2.3. Read Bytes from N1 to N2
+###### 8.3.3.2.4. Read Multiple Fixed Ranges
 ### 8.4. Update
 #### 8.4.1. Update by Overwrite
 #### 8.4.2. Random Ranges Update
-com.emc.mongoose.tests.system.CircularUpdateTest
+##### 8.4.2.1. Single Random Range Update
 com.emc.mongoose.tests.system.ReadCircularUpdatedTest
+##### 8.4.2.2. Multiple Random Ranges Update
+com.emc.mongoose.tests.system.CircularUpdateTest
 #### 8.4.3. Fixed Ranges Update
-##### 8.4.3.1. Update by Partial Overwrite
-##### 8.4.3.2. Append
+##### 8.4.3.1. Overwrite First N bytes
+##### 8.4.3.2. Overwrite Last N bytes
+##### 8.4.3.3. Overwrite Bytes from N1 to N2
+##### 8.4.3.4. Append
 com.emc.mongoose.tests.system.CircularAppendTest
+##### 8.4.3.5. Multiple Fixed Ranges Update
 ### 8.5. Delete
 
 ## 9. Scenarios
