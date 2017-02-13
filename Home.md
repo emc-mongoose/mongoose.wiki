@@ -17,6 +17,8 @@ java -jar mongoose.jar
 
 ## Further Reading
 
+*[[Mongoose v3.2.0|v3.2.0 Overview]]*
+
 **[[Mongoose v3.1.0|v3.1.0 Overview]]**
 
 [[Mongoose v3.0.5|v3.0.0 Overview]]
