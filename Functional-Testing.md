@@ -32,10 +32,15 @@ com.emc.mongoose.tests.system.CircularAppendTest
 com.emc.mongoose.tests.system.CircularUpdateTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 ###### 2.1.1.1.3. Intermediate Size Data Items (100KB-10MB)
 com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
 com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 ###### 2.1.1.1.4. Big Data Items (10MB-100MB)
 com.emc.mongoose.tests.system.CreateBigDataItemsTest
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
@@ -57,6 +62,11 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 2.2.2. Items Path Listing Input
 com.emc.mongoose.tests.system.ReadBucketListingTest
 #### 2.2.3. New Items Input
@@ -80,12 +90,22 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 2.3.3. Items Destination Path
 ##### 2.3.3.1. Constant Items Destination Path
 com.emc.mongoose.tests.system.ReadBucketListingTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 ##### 2.3.3.2. Pattern Items Destination Path  
 
 ## 3. Content
@@ -97,6 +117,11 @@ com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 ### 4.2. Small Concurrency Level (2-10)
 com.emc.mongoose.tests.system.CreateBigDataItemsTest
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
@@ -125,6 +150,11 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 ### 6.2. Load Jobs Limitation
 #### 6.2.1. Load Jobs Are Infinite by Default
 com.emc.mongoose.tests.system.CreateNoLimitHighConcurrencyTest
@@ -136,6 +166,11 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 6.2.3. Limit Load Job by Rate
 #### 6.2.4. Limit Load Job by Processed Data Size
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
@@ -176,6 +211,11 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 8.2.2. Copy Mode
 ### 8.3. Read
 #### 8.3.1. Read With Disabled Validation
@@ -187,18 +227,28 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 8.3.3. Partial Read
 ##### 8.3.3.1. Random Byte Ranges Read
 ###### 8.3.3.1.1. Single Random Byte Range Read
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 ###### 8.3.3.1.2. Multiple Random Byte Ranges Read
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 ##### 8.3.3.2. Fixed Byte Ranges Read
 ###### 8.3.3.2.1. Read First N bytes
 ###### 8.3.3.2.2. Read Last N bytes
 ###### 8.3.3.2.3. Read Bytes from N1 to N2
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 ###### 8.3.3.2.4. Read Multiple Fixed Ranges
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 ### 8.4. Update
 #### 8.4.1. Update by Overwrite
 #### 8.4.2. Random Ranges Update
@@ -206,6 +256,8 @@ com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
 com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 ##### 8.4.2.2. Multiple Random Ranges Update
 com.emc.mongoose.tests.system.CircularUpdateTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 8.4.3. Fixed Ranges Update
 ##### 8.4.3.1. Overwrite First N bytes
 ##### 8.4.3.2. Overwrite Last N bytes
@@ -232,6 +284,11 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 ### 9.4. Job Configuration in the Scenario
 #### 9.4.1. Override Default Configuration in the Scenario
 com.emc.mongoose.tests.system.CircularAppendTest
@@ -242,6 +299,9 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 #### 9.4.4. Environment Values Substitution in the Scenario
 ### 9.5. Scenario Job Types
 #### 9.5.1. Shell Command Job
@@ -256,6 +316,11 @@ com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 9.5.3. Precondition Load Job
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
@@ -268,6 +333,11 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 9.5.6. Loop Job
 ##### 9.5.6.1. Loop by Count
 ##### 9.5.6.2. Loop by Range
@@ -297,6 +367,11 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
+com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 10.1.3. Single Remote Storage Driver Service
 #### 10.1.4. Two Remote Storage Driver Services
 #### 10.1.5. Large Count of Remote Storage Driver Services
