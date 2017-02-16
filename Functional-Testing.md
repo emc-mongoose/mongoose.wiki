@@ -16,6 +16,7 @@
 
 ## 1. Configuration
 ### 1.1. Configuration Syntax
+com.emc.mongoose.tests.unit.ValidateConfigTest
 ### 1.2. CLI Arguments Aliasing
 com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
 ### 1.3. Configuration Pattern Values
@@ -69,6 +70,7 @@ com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 2.2.2. Items Path Listing Input
 com.emc.mongoose.tests.system.ReadBucketListingTest
+com.emc.mongoose.tests.unit.BufferingInputBaseTest
 #### 2.2.3. New Items Input
 #### 2.2.3.1. Random Item Ids
 com.emc.mongoose.tests.system.CreateBigDataItemsTest
@@ -172,6 +174,7 @@ com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 6.2.3. Limit Load Job by Rate
+com.emc.mongoose.tests.unit.RateThrottleTest
 #### 6.2.4. Limit Load Job by Processed Data Size
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
 #### 6.2.5. Limit Load Job by Time
@@ -269,6 +272,7 @@ com.emc.mongoose.tests.system.CircularAppendTest
 
 ## 9. Scenarios
 ### 9.1. Scenarios Syntax
+com.emc.mongoose.tests.unit.ValidateScenariosTest
 ### 9.2. Default Scenario
 com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
 com.emc.mongoose.tests.system.CreateBigDataItemsTest
@@ -346,6 +350,7 @@ com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 #### 9.5.7. Mixed Job
 ##### 9.5.7.1. Separate Configuration in the Mixed Job
 ##### 9.5.7.2. Weighted Job
+com.emc.mongoose.tests.unit.WeightThrottleTest
 #### 9.5.8. Chain Job
 ##### 9.5.8.1. Separate Configuration in the Chain Job
 ##### 9.5.8.1.2. Delay Between Operations in the Chain Job
