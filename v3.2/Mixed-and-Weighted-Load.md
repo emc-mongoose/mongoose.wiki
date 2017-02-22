@@ -1,6 +1,6 @@
 # Overview
 
-TODO
+Mongoose is able to account the metrics for the configured load job. Load job is defined by an I/O type (Create/Read/Update/Delete/...) and other essential parameters. It's may be neccessary to account the performance metrics while performing a load job consisting of other load jobs (sub-jobs). For example create and read the objects/files simultaneously and account the aggregated metrics.
 
 # Limitations
 
