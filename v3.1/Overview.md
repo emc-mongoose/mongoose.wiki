@@ -8,7 +8,7 @@ https://github.com/emc-mongoose/mongoose/releases/download/3.1.0/mongoose-3.1.0.
 
 ### Functional
 
-1. **[[Chain Operations|v3.1.0 Chain Operations]]**
+1. **[[Chain Operations|v3.1/Chain Operations]]**
 
   The "chain" feature is designed for zone replication testing.
   It allows to write the objects and read them from other zone.
@@ -34,18 +34,18 @@ https://github.com/emc-mongoose/mongoose/releases/download/3.1.0/mongoose-3.1.0.
 
 # Documentation
 
-* [[Usage|v3.1.0 Usage]]
-* [[How To|v3.1.0 How To]]
-* [[Configuration|v3.1.0 Configuration]]
-* [[Output|v3.1.0 Output]]
-* [[Troubleshooting|v3.1.0 Troubleshooting]]
+* [[Usage|v3.1/Usage]]
+* [[How To|v3.1/How To]]
+* [[Configuration|v3.1/Configuration]]
+* [[Output|v3.1/Output]]
+* [[Troubleshooting|v3.1/Troubleshooting]]
 * Design
-    * [[Architecture|v3.1.0 Architecture]]
-    * [[CLI|v3.1.0 CLI]]
-    * [[Configuration|v3.1.0 Configuration]]
-    * [[Components|v3.1.0 Components]]
-    * [[I/O Path|v3.1.0 IO Path]]
-    * [[Copy Mode|v3.1.0 Copy Mode]]
-    * [[Multipart Upload|v3.1.0 Multipart Upload]]
-    * [[Fixed Byte Ranges Update|v3.1.0 Fixed Byte Ranges Update]]
-    * [[Chain Operations|v3.1.0 Chain Operations]]
+    * [[Architecture|v3.1/Architecture]]
+    * [[CLI|v3.1/CLI]]
+    * [[Configuration|v3.1/Configuration]]
+    * [[Components|v3.1/Components]]
+    * [[I/O Path|v3.1/IO Path]]
+    * [[Copy Mode|v3.1/Copy Mode]]
+    * [[Multipart Upload|v3.1/Multipart Upload]]
+    * [[Fixed Byte Ranges Update|v3.1/Fixed Byte Ranges Update]]
+    * [[Chain Operations|v3.1/Chain Operations]]

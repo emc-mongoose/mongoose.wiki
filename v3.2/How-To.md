@@ -728,7 +728,7 @@ An user may automatically validate the scenarios using this schema. This should 
 
 ## Read the files/objects immediately after they are created
 
-For details see [[chain operations|v3.1.0 Chain Operations]]
+For details see [[chain operations|v3.1/Chain Operations]]
 
 ```json
 {
@@ -752,7 +752,7 @@ For details see [[chain operations|v3.1.0 Chain Operations]]
 
 ## Read the files/objects after they are created with some delay
 
-For details see [[chain operations|v3.1.0 Chain Operations]]
+For details see [[chain operations|v3.1/Chain Operations]]
 
 The delay in the example below is 1 minute. Minimum configurable delay is 1 second.
 
@@ -788,7 +788,7 @@ The delay in the example below is 1 minute. Minimum configurable delay is 1 seco
 
 ## Create the files/objects on one cluster and read them from other
 
-For details see [[chain operations|v3.1.0 Chain Operations]]
+For details see [[chain operations|v3.1/Chain Operations]]
 
 ```json
 {

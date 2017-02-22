@@ -124,7 +124,7 @@ The tool saves rich logging information about the events and performance metrics
 
 * 3rdparty.log
 
-   Third party libraries logging goes here
+    Third party libraries logging goes here
 
 * config.log
 

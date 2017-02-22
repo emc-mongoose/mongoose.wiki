@@ -85,7 +85,7 @@ Note:
 
 # Results Analysis
 
-See [[Mongoose Output|v3.1.0 Output]] section for details.
+See [[Mongoose Output|v3.1/Output]] section for details.
 
 ## Items List Files
 

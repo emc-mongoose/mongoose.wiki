@@ -1,8 +1,8 @@
 # Major Improvements
 
-* [[New Architecture|v3.0.0 Architecture]]
+* [[New Architecture|v3.0/Architecture]]
 
-* [[Non-blocking filesystem storage driver|v3.0.0 NIO Storage Driver]]
+* [[Non-blocking filesystem storage driver|v3.0/NIO Storage Driver]]
 
 * Netty-based storage driver for the HTTP
 
@@ -13,9 +13,9 @@
 
 # New Features
 
-* [[Multi-Part Upload|v3.0.0 Multi Part Upload]]
-* [[Mixed/Weighted Load Support|v3.0.0 Mixed and Weighted Load]]
-* [[Fixed Byte Ranges Update|v3.0.0 Fixed Byte Ranges Update]]
+* [[Multi-Part Upload|v3.0/Multi Part Upload]]
+* [[Mixed/Weighted Load Support|v3.0/Mixed and Weighted Load]]
+* [[Fixed Byte Ranges Update|v3.0/Fixed Byte Ranges Update]]
 
 # Essential Differences from 2.x.x
 
@@ -33,20 +33,20 @@
 
 # Documentation
 
-1. [[Usage|v3.0.0 Usage]]
-2. [[How To|v3.0.0 How To]]
-3. [[Configuration|v3.0.0 Configuration]]
-4. [[Troubleshooting|v3.0.0 Troubleshooting]]
+1. [[Usage|v3.0/Usage]]
+2. [[How To|v3.0/How To]]
+3. [[Configuration|v3.0/Configuration]]
+4. [[Troubleshooting|v3.0/Troubleshooting]]
 5. Design
-    1. [[Architecture|v3.0.0 Architecture]]
-    2. [[Components|v3.0.0 Components]]
-    3. [[Dependencies||v3.0.0 Dependencies]]
-    4. [[CLI|v3.0.0 CLI]]
-    5. [[Configuration|v3.0.0 Configuration]]
-    6. [[Output|v3.0.0 Output]]
-    7. [[NIO Storage Driver|v3.0.0 NIO Storage Driver]]
-    8. [[Copy Mode|v3.0.0 Copy Mode]]
-    9. [[I/O Path|v3.0.0 IO Path]]
-    10. [[Multipart Upload|v3.0.0 Multi Part Upload]]
-    11. [[Fixed Byte Ranges Update|v3.0.0 Fixed Byte Ranges Update]]
+    1. [[Architecture|v3.0/Architecture]]
+    2. [[Components|v3.0/Components]]
+    3. [[Dependencies||v3.0/Dependencies]]
+    4. [[CLI|v3.0/CLI]]
+    5. [[Configuration|v3.0/Configuration]]
+    6. [[Output|v3.0/Output]]
+    7. [[NIO Storage Driver|v3.0/NIO Storage Driver]]
+    8. [[Copy Mode|v3.0/Copy Mode]]
+    9. [[I/O Path|v3.0/IO Path]]
+    10. [[Multipart Upload|v3.0/Multi Part Upload]]
+    11. [[Fixed Byte Ranges Update|v3.0/Fixed Byte Ranges Update]]
     

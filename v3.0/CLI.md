@@ -12,4 +12,4 @@ java -jar mongoose-3.0.0/mongoose.jar --read --item-input-file=items.csv --load-
 ```
 
 Note:
-To find all available CLI options please refer to [[Configuration|v3.0.0 Configuration]] section.
+To find all available CLI options please refer to [[Configuration|v3.0/Configuration]] section.
