@@ -28,13 +28,15 @@
     * [[Output|v3.2/Output]]
     * [[Troubleshooting|v3.2/Troubleshooting]]
     * Design
+        * [[Architecture|v3.2/Architecture]]
         * [[CLI|v3.2/CLI]]
         * [[Components|v3.2/Components]]
+        * [[Copy Mode|v3.2/Copy Mode]]
+        * [[Multipart Upload|v3.2/Multipart Upload]]
+        * [[Byte Ranges Read and Update|v3.2/Byte Ranges Read and Update]]
         * [[Chain Operations|v3.2/Chain Operations]]
         * [[Intermediate Statistics|v3.2/Intermediate Statistics]]
         * [[Mixed and Weighted Load|v3.2/Mixed and Weighted Load]]
-        * [[Byte Ranges Read and Update|v3.2/Byte Ranges Read and Update]]
-        * [[Additional Item Types|v3.2/Additional Item Types]]
 * [[v3.0|v3.0/Overview]] - Archived
 * [v2.x](http://emc-mongoose.github.io/mongoose) - Discontinued
 * v1.x - Discontinued
