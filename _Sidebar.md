@@ -22,11 +22,12 @@
         * [[Fixed Byte Ranges Update|v3.1/Fixed Byte Ranges Update]]
         * [[Chain Operations|v3.1/Chain Operations]]
 * [[v3.2|v3.2/Overview]] - Under Development
-    * [[Usage|v3.2/Usage]]
-    * [[How To|v3.2/How To]]
-    * [[Configuration|v3.2/Configuration]]
-    * [[Output|v3.2/Output]]
+    * [[Getting Started|v3.2/Getting Started]]
+    * [[User Guide|v3.2/User Guide]]
     * [[Troubleshooting|v3.2/Troubleshooting]]
+    * Reference
+        * [[Configuration|v3.2/Configuration]]
+        * [[Output|v3.2/Output]]
     * Design
         * [[Architecture|v3.2/Architecture]]
         * [[CLI|v3.2/CLI]]
