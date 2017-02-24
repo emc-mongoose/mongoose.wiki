@@ -49,12 +49,12 @@
         * [[Query|Future/Query]]
         * [[Data Reentrancy|Future/Data Reentrancy]]
 * Development
-    * [[Issue Reporting|Development/Issue Reporting]]
-    * [[Build|Development/Build]]
-    * [[Code Style|Development/Code Style]]
+    * [[Issue Reporting|Issue Reporting]]
+    * [[Build|Build]]
+    * [[Code Style|Code Style]]
     * Testing
-        * [[Functional|Development/Functional Testing]]
-        * [[Performance|Development/Performance Testing]]
+        * [[Functional|Functional Testing]]
+        * [[Performance|Performance Testing]]
 
 # Links
 * [Downloads](https://github.com/emc-mongoose/mongoose/releases)
