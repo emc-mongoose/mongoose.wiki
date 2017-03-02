@@ -1,7 +1,7 @@
 # Common Steps
 
-* Put the file into the ```resources/META-INF/services``` with name
-    ```com.emc.mongoose.storage.driver.StorageDriver```. There should be at least one line in the
+* Put the file into the `resources/META-INF/services` with name
+    `com.emc.mongoose.storage.driver.StorageDriver`. There should be at least one line in the
     file. Each line should contain only the fully qualified storage driver implementation class
     name.
 * Implement the custom storage driver by coding the abstract methods.
@@ -12,33 +12,25 @@
 
 * Reference implementations:
 
-    com.emc.mongoose.storage.driver.nio.fs.BasicFileStorageDriver
+    `com.emc.mongoose.storage.driver.nio.fs.BasicFileStorageDriver`
     
 * Extend class:
 
-    com.emc.mongoose.storage.driver.nio.base.NioStorageDriverBase
+    `com.emc.mongoose.storage.driver.nio.base.NioStorageDriverBase`
     
 * Implementation class full name pattern:
     
-    \[<ANY_PREFIX>.\]mongoose.storage.driver.nio.&lt;STORAGE_TYPE&gt;.&lt;CUSTOM_CLASS_NAME&gt;
+    `[<ANY_PREFIX>.\]mongoose.storage.driver.nio.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>;`
     
 * Methods to implement:
     
-    ```java
-    protected abstract void invokeNio(final O ioTask);
-    
-    boolean createPath(final String path)
-    throws RemoteException;
-    
-    List<I> list(
-    		final ItemFactory<I> itemFactory, final String path, final String prefix, final int idRadix,
-    		final I lastPrevItem, final int count
-    ) throws IOException;
-    
-    void adjustIoBuffers(
-    		final SizeInBytes avgDataItemSize, final IoType ioType
-    ) throws RemoteException;
-    ```
+    1. `void invokeNio(O ioTask)`
+    2. `boolean createPath(String path)`
+    3. `List<I> list(
+            ItemFactory<I> itemFactory, String path, String prefix, int idRadix, I lastPrevItem,
+            int count
+        )`
+    4. `void adjustIoBuffers(SizeInBytes avgDataItemSize, IoType ioType)`
 
 # Netty-Based Storage Driver Implementation
 
@@ -52,7 +44,7 @@
     
 * Implementation class full name pattern:
     
-    \[<ANY_PREFIX>.\]mongoose.storage.driver.net.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>
+    `[<ANY_PREFIX>.]mongoose.storage.driver.net.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>`
 
 ## HTTP Storage Driver Implementation
 
@@ -66,4 +58,4 @@
     
 * Implementation class full name pattern:
     
-    \[<ANY_PREFIX>.\]mongoose.storage.driver.nio.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>
+    `[<ANY_PREFIX>.]mongoose.storage.driver.nio.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>`
