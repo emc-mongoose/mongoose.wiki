@@ -1,6 +1,5 @@
 # About
 * [[Overview|Home]]
-* [[Features|Features]]
 * [[License|License]]
 
 # Documentation
