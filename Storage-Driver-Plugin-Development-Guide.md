@@ -1,6 +1,6 @@
 # Common Steps
 
-* Please have a look at [Storage Driver Inheritance Hierarchy|v3.2-Components#storage-drivers-inheritance]
+* Please have a look at [[Storage Driver Inheritance Hierarchy|v3.2-Components#storage-drivers-inheritance]]
 * Put the file into the `resources/META-INF/services` with name
     `com.emc.mongoose.storage.driver.StorageDriver`. There should be at least one line in the
     file. Each line should contain only the fully qualified storage driver implementation class
