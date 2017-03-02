@@ -50,17 +50,27 @@ java -jar mongoose.jar
 
 5. **[[Circularity|v3.2 User Guide#5-circularity]]**
 
-    The so called *circularity* feature allows to use the limited amount of *items* unlimited 
+    The so called *circularity* feature allows to use the limited amount of *items* for an unlimited 
     test run/load job by reusing these items again and again (circularly).
 
 6. **[[Load Jobs|v3.2 User Guide#6-load-jobs]]**
 
-    A *load job* is an unit of a test run with its own configuration and metrics accounting. An 
+    A *load job* is an unit of a test run with its own configuration and metrics reporting. An 
     user may consider a load job as a test step.
 
 7. **[[Metrics Reporting|v3.2 User Guide#7-metrics-reporting]]**
 
-
+    The metrics reported by Mongoose are designed to be most useful for performance analysis.
+    The following metrics are accounted:
+    * Counts: items, bytes, elapsed and effective times.
+    * Rates: items per second and bytes per second.
+    * Timing distributions for operation durations and network latencies.
+    
+    There are the metrics outputs performed periodically while a load job is running and
+    total ones when a load job is finished.
+    
+    Also, it's possible to
+    [[obtain the highest-precision metrics (for each operation)|v3.2-User-Guide#74-io-traces-reporting]].  
 
 8. **[[Load Types|v3.2 User Guide#8-load-types]]**
 
