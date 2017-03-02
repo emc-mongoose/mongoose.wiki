@@ -20,7 +20,7 @@
     
 * Implementation class full name pattern:
     
-    [<ANY_PREFIX>.]mongoose.storage.driver.nio.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>
+    \[<ANY_PREFIX>.\]mongoose.storage.driver.nio.&lt;STORAGE_TYPE&gt;.&lt;CUSTOM_CLASS_NAME&gt;
     
 * Methods to implement:
     
