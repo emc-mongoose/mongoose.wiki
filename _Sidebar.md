@@ -22,7 +22,7 @@
         * [[Fixed Byte Ranges Update|v3.1/Fixed Byte Ranges Update]]
         * [[Chain Operations|v3.1/Chain Operations]]
 * [[v3.2|v3.2/Overview]] - Under Development
-    * [[Getting Started|v3.2/Getting Started]]
+    * [[Quickstart|v3.2/Quickstart]]
     * [[User Guide|v3.2/User Guide]]
     * [[Troubleshooting|v3.2/Troubleshooting]]
     * Reference
