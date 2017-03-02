@@ -14,9 +14,13 @@
 
     `com.emc.mongoose.storage.driver.nio.fs.BasicFileStorageDriver`
     
-* Extend class:
+* Extend the class:
 
     `com.emc.mongoose.storage.driver.nio.base.NioStorageDriverBase`
+    
+* Implement interface:
+
+    `com.emc.mongoose.model.storage.StorageDriver`
     
 * Implementation class full name pattern:
     
@@ -26,10 +30,7 @@
     
     1. `void invokeNio(O ioTask)`
     2. `boolean createPath(String path)`
-    3. `List<I> list(
-            ItemFactory<I> itemFactory, String path, String prefix, int idRadix, I lastPrevItem,
-            int count
-        )`
+    3. `List<I> list(ItemFactory<I> itemFactory, String path, String prefix, int idRadix, I lastPrevItem, int count)`
     4. `void adjustIoBuffers(SizeInBytes avgDataItemSize, IoType ioType)`
 
 # Netty-Based Storage Driver Implementation
@@ -38,24 +39,50 @@
 
     N/A
     
-* Extend class:
+* Extend the class:
 
-    com.emc.mongoose.storage.driver.net.base.NetStorageDriverBase
+    `com.emc.mongoose.storage.driver.net.base.NetStorageDriverBase`
+    
+* Implement the interface:
+
+    `com.emc.mongoose.storage.driver.net.base.NetStorageDriver`
     
 * Implementation class full name pattern:
     
     `[<ANY_PREFIX>.]mongoose.storage.driver.net.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>`
+    
+* Methods to implement:
+
+    1. `boolean createPath(String path)`
+    2. `List<I> list(ItemFactory<I> itemFactory, String path, String prefix, int idRadix, I lastPrevItem, int count)`
+    3. `ChannelFuture sendRequest(Channel channel, O ioTask)`
 
 ## HTTP Storage Driver Implementation
 
 * Reference implementations:
 
-    com.emc.mongoose.storage.driver.nio.fs.BasicFileStorageDriver
+    `com.emc.mongoose.storage.driver.nio.fs.BasicFileStorageDriver`
     
-* Extend class:
+* Extend the class:
 
-    com.emc.mongoose.storage.driver.nio.base.NioStorageDriverBase
+    `com.emc.mongoose.storage.driver.nio.base.NioStorageDriverBase`
+    
+* Implement the interface:
+
+    `com.emc.mongoose.storage.driver.net.http.base.HttpStorageDriver`
     
 * Implementation class full name pattern:
     
     `[<ANY_PREFIX>.]mongoose.storage.driver.nio.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>`
+    
+* Methods to implement:
+
+    1. `boolean createPath(String path)`
+    2. `List<I> list(ItemFactory<I> itemFactory, String path, String prefix, int idRadix, I lastPrevItem, int count)`
+    3. `HttpMethod getTokenHttpMethod(IoType ioType)`
+    4. `HttpMethod getPathHttpMethod(IoType ioType)`
+    5. `String getTokenUriPath(I item, String srcPath, String dstPath, IoType ioType)`
+    6. `String getPathUriPath(I item, String srcPath, String dstPath, IoType ioType)`
+    7. `void applyMetaDataHeaders(final HttpHeaders httpHeaders)`
+    8. `void applyAuthHeaders(HttpMethod httpMethod, String dstUriPath, HttpHeaders httpHeaders)`
+    9. `void applyCopyHeaders(HttpHeaders httpHeaders, String srcPath)`
