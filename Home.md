@@ -21,20 +21,31 @@ java -jar mongoose.jar
 
 1. **[[Configuration|v3.2 User Guide#1-configuration]]**
 
-    Mongoose has rich configuration subsystem.  
+    Mongoose has rich configuration subsystem. It supports mapping to provide a backward
+    compatibility and the values generated using the pattern.
 
 2. **[[Items|v3.2 User Guide#2-items]]**
 
     Item is the unit of the load progress and metrics accounting. An item may be a file,
-    cloud storage data object, some kind of token or something else.   
+    cloud storage data object, some kind of token or something else. The
+    [[*data* items|v3.2 User Guide#211-data-items]] describe the data to use to perform a load 
+    operation (some fixed or random size, content source, etc).
+    
+    Mongoose may persist the items used in a run/job info to a specified
+    [[output|v3.2 User Guide#23-items-output]] which later may be used as 
+    [[items input|v3.2 User Guide#22-items-input]] for another run/job.
 
 3. **[[Content|v3.2 User Guide#3-content]]**
 
-    
+    Different data may be used to perform a load on a storage. By default Mongoose uses random,
+    uncompressible data. An user may supply
+    [[custom data source|v3.2 User Guide#32-payload-from-the-external file]] instead. 
 
 4. **[[Concurrency|v3.2 User Guide#4-concurrency]]**
 
-
+    In contradiction to all other comparable performance testing software, Mongoose doesn't use the 
+    threads to set up a specified concurrency level. This allows to use very high concurrency (up to
+    **1 million** of simultaneous connections/open files) easily.
 
 5. **[[Circularity|v3.2 User Guide#5-circularity]]**
 
