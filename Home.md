@@ -19,43 +19,44 @@ java -jar mongoose.jar
 
 ### Core Functionality
 
-1. **[Configuration](v3.2 User Guide#1-configuration)**
+1. **[[Configuration|v3.2 User Guide#1-configuration]]**
+
+    Mongoose has rich configuration subsystem.  
+
+2. **[[Items|v3.2 User Guide#2-items]]**
+
+    Item is the unit of the load progress and metrics accounting. An item may be a file,
+    cloud storage data object, some kind of token or something else.   
+
+3. **[[Content|v3.2 User Guide#3-content]]**
 
     
 
-2. **[Items](#2-items)**
+4. **[[Concurrency|v3.2 User Guide#4-concurrency]]**
 
 
 
-3. **[Content](#3-content)**
+5. **[[Circularity|v3.2 User Guide#5-circularity]]**
 
 
 
-4. **[Concurrency](#4-concurrency)**
+6. **[[Load Jobs|v3.2 User Guide#6-load-jobs]]**
 
 
 
-5. **[Circularity](#5-circularity)**
+7. **[[Metrics Reporting|v3.2 User Guide#7-metrics-reporting]]**
 
 
 
-6. **[Load Jobs](#6-load-jobs)**
+8. **[[Load Types|v3.2 User Guide#8-load-types]]**
 
 
 
-7. **[Metrics Reporting](#7-metrics-reporting)**
+9. **[[Scenarios|v3.2 User Guide#9-scenarios]]**
 
 
 
-8. **[Load Types](#8-load-types)**
-
-
-
-9. **[Scenarios](#9-scenarios)**
-
-
-
-10. **[Storage Driver](#10-storage-driver)**
+10. **[[Storage Driver|v3.2 User Guide#10-storage-driver]]**
 
     Mongoose supports different storage types: a filesystem or a cloud storage. Currently, the 
     following cloud storage APIs are supported: Amazon S3, EMC Atmos and OpenStack Swift. 
