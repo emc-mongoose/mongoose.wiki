@@ -1,5 +1,6 @@
 # Common Steps
 
+* Please have a look at [Storage Driver Inheritance Hierarchy|v3.2-Components#storage-drivers-inheritance]
 * Put the file into the `resources/META-INF/services` with name
     `com.emc.mongoose.storage.driver.StorageDriver`. There should be at least one line in the
     file. Each line should contain only the fully qualified storage driver implementation class
@@ -35,13 +36,17 @@
 
 # Netty-Based Storage Driver Implementation
 
+This implementation is intended to work with distributed storage with multiple endpoint nodes 
+accessible via the network. Provides high-performance connection pool, simple endpoint node 
+balancing, SSL/TLS functionality.  
+
 * Reference implementations:
 
     N/A
     
-* Extend the class:
+* Extend the class `com.emc.mongoose.storage.driver.net.base.NetStorageDriverBase`
 
-    `com.emc.mongoose.storage.driver.net.base.NetStorageDriverBase`
+* Extend the class `com.emc.mongoose.storage.driver.net.base.ResponseHandlerBase`
     
 * Implement the interface:
 
@@ -61,11 +66,13 @@
 
 * Reference implementations:
 
-    `com.emc.mongoose.storage.driver.nio.fs.BasicFileStorageDriver`
+    1. `com.emc.mongoose.storage.driver.net.http.atmos.AtmosStorageDriver`
+    2. `com.emc.mongoose.storage.driver.net.http.s3.S3StorageDriver`
+    3. `com.emc.mongoose.storage.driver.net.http.swift.SwiftStorageDriver`
     
 * Extend the class:
 
-    `com.emc.mongoose.storage.driver.nio.base.NioStorageDriverBase`
+    `com.emc.mongoose.storage.driver.net.http.base.HttpStorageDriverBase`
     
 * Implement the interface:
 
@@ -73,7 +80,7 @@
     
 * Implementation class full name pattern:
     
-    `[<ANY_PREFIX>.]mongoose.storage.driver.nio.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>`
+    `[<ANY_PREFIX>.]mongoose.storage.driver.net.http.<CUSTOM_API_NAME>.<CUSTOM_CLASS_NAME>`
     
 * Methods to implement:
 
