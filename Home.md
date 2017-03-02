@@ -57,6 +57,9 @@ java -jar mongoose.jar
 
     A *load job* is an unit of a test run with its own configuration and metrics reporting. An 
     user may consider a load job as a test step.
+    
+    An user is able to [[*name* a load job|v3.2-User-Guide#61-load-jobs-naming]] and
+    [[limit it using one of available constraints|v3.2-User-Guide#62-load-jobs-limitation.
 
 7. **[[Metrics Reporting|v3.2 User Guide#7-metrics-reporting]]**
 
@@ -74,11 +77,27 @@ java -jar mongoose.jar
 
 8. **[[Load Types|v3.2 User Guide#8-load-types]]**
 
-
+    The CRUD notation is used to describe the load operations. However there are extensions:
+    * Create may act as [[*copying*|v3.2-User-Guide#822-copy-mode]] the items from the source to the destination
+    * Read may [[validate the data on the fly|v3.2-User-Guide#832-read-with-enabled-verification]] 
+    * Read may be [[partial|v3.2-User-Guide#833-partial-read]]
+    * Update may act as [[*append*|v3.2-User-Guide#8434-append]]
+    
+    One of the most interesting things is a *data reentrancy*. This allows to validate the data 
+    read back from the storage successfully even after the data items have been randomly updated 
+    multiple times before.
 
 9. **[[Scenarios|v3.2 User Guide#9-scenarios]]**
 
-
+    Mongoose is able to run the tests described with scenario files in the JSON format. Scenario
+    syntax allow to:
+    * [[Inherit the jobs configuration|v3.2-User-Guide#942-job-configuration-inheritance]]
+    * [[Substitute the values using the environment variables|v3.2-User-Guide#944-environment-values-substitution-in-the-scenario]]. 
+    * [[Execute the external commands|v3.2-User-Guide#951-shell-command-job]]
+    * Execute the jobs [[sequentially|v3.2-User-Guide#955-sequential-job]] or in [[parallel|v3.2-User-Guide#954-parallel-job]]
+    * [[Execute the jobs in a loop|v3.2-User-Guide#956-loop-job]]
+    * Execute the so called [[*weighted load jobs*|v3.2-User-Guide#9572-weighted-load-job]]
+    * Execute the so called [[*chain load jobs*|v3.2-User-Guide#958-chain-load-job]]
 
 10. **[[Storage Driver|v3.2 User Guide#10-storage-driver]]**
 
