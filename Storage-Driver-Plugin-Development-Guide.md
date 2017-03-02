@@ -24,8 +24,15 @@
     
 * Methods to implement:
     
-    * ```java protected abstract void invokeNio(final O ioTask);```
-    * ```java boolean createPath(final String path) throws RemoteException;```
+    *
+    ```java
+    protected abstract void invokeNio(final O ioTask);
+    ```
+    
+    *
+    ```java
+    boolean createPath(final String path) throws RemoteException;
+    ```
 
 # Netty-Based Storage Driver Implementation
 
