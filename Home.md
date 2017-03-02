@@ -58,7 +58,7 @@ java -jar mongoose.jar
     A *load job* is an unit of a test run with its own configuration and metrics reporting. An 
     user may consider a load job as a test step.
     
-    An user is able to [[*name* a load job|v3.2-User-Guide#61-load-jobs-naming]] and
+    An user is able to [["name" a load job|v3.2-User-Guide#61-load-jobs-naming]] and
     [[limit it using one of available constraints|v3.2-User-Guide#62-load-jobs-limitation.
 
 7. **[[Metrics Reporting|v3.2 User Guide#7-metrics-reporting]]**
@@ -77,7 +77,7 @@ java -jar mongoose.jar
 
 8. **[[Load Types|v3.2 User Guide#8-load-types]]**
 
-    The CRUD notation is used to describe the load operations. However there are extensions:
+    The CRUD notation is used to describe the load operations. However, there are some extensions:
     * Create may act as *[[copying|v3.2-User-Guide#822-copy-mode]]* the items from the source to the destination
     * Read may [[validate the data on the fly|v3.2-User-Guide#832-read-with-enabled-verification]] 
     * Read may be [[partial|v3.2-User-Guide#833-partial-read]]
