@@ -20,7 +20,7 @@
         * [[Multipart Upload|v3.1/Multipart Upload]]
         * [[Fixed Byte Ranges Update|v3.1/Fixed Byte Ranges Update]]
         * [[Chain Operations|v3.1/Chain Operations]]
-* [[v3.2|v3.2/Overview]] - Under Development
+* [[v3.2|v3.2/Overview]] - Beta Testing
     * [[Quickstart|v3.2/Quickstart]]
     * [[User Guide|v3.2/User Guide]]
     * [[Troubleshooting|v3.2/Troubleshooting]]
@@ -52,6 +52,9 @@
     * [[Issue Reporting|Issue Reporting]]
     * [[Build|Build]]
     * [[Code Style|Code Style]]
+    * Plugin Development Guides
+        * [[Storage Driver|Storage Driver Plugin Development Guide]]
+        * [[Scenario Job|Scenario Job Plugin Development Guide]]
     * Testing
         * [[Functional|Functional Testing]]
         * [[Performance|Performance Testing]]
