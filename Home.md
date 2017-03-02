@@ -119,7 +119,7 @@ java -jar mongoose.jar
 2. [[Storage Mock|v3.2-Quickstart#hello-world]]
 3. [[Web GUI|v3.2-Quickstart#web-gui]]
 
-## Further Reading
+## Documentation
 
 *[[Mongoose v3.2.0|v3.2/Overview]]*
 
