@@ -22,7 +22,8 @@ java -jar mongoose.jar
 1. **[[Configuration|v3.2 User Guide#1-configuration]]**
 
     Mongoose has rich configuration subsystem. It supports mapping to provide a backward
-    compatibility and the values generated using the pattern.
+    compatibility and the 
+    [[values generated using the pattern|v3.2 User Guide#13-configuration-pattern-values]].
 
 2. **[[Items|v3.2 User Guide#2-items]]**
 
@@ -49,11 +50,13 @@ java -jar mongoose.jar
 
 5. **[[Circularity|v3.2 User Guide#5-circularity]]**
 
-
+    The so called *circularity* feature allows to use the limited amount of *items* unlimited 
+    test run/load job by reusing these items again and again (circularly).
 
 6. **[[Load Jobs|v3.2 User Guide#6-load-jobs]]**
 
-
+    A *load job* is an unit of a test run with its own configuration and metrics accounting. An 
+    user may consider a load job as a test step.
 
 7. **[[Metrics Reporting|v3.2 User Guide#7-metrics-reporting]]**
 
