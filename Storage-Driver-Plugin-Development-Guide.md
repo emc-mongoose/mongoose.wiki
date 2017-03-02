@@ -12,8 +12,8 @@
     3. storage config instance (`com.emc.mongoose.ui.config.Config.StorageConfig`)
     4. verify data on read flag (`boolean`)
 * Build the storage driver implementation jar file.
-* Unzip the `mongoose-storage-driver-builder.jar` and add the classpath to your jar into its *MANIFEST* file, then zip it back to the jar file.
-* Unzip the `mongoose-storage-driver-service.jar` and add the classpath to your jar into its *MANIFEST* file, then zip it back to the jar file.
+* Unzip the `mongoose-storage-driver-builder.jar` and add the path to your jar into its *MANIFEST* file's classpath, then zip it back to the jar file.
+* Unzip the `mongoose-storage-driver-service.jar` and add the path to your jar into its *MANIFEST* file's classpath, then zip it back to the jar file.
 
 # NIO Storage Driver Implementation
 
