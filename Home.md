@@ -78,10 +78,10 @@ java -jar mongoose.jar
 8. **[[Load Types|v3.2 User Guide#8-load-types]]**
 
     The CRUD notation is used to describe the load operations. However there are extensions:
-    * Create may act as [[*copying*|v3.2-User-Guide#822-copy-mode]] the items from the source to the destination
+    * Create may act as *[[copying|v3.2-User-Guide#822-copy-mode]]* the items from the source to the destination
     * Read may [[validate the data on the fly|v3.2-User-Guide#832-read-with-enabled-verification]] 
     * Read may be [[partial|v3.2-User-Guide#833-partial-read]]
-    * Update may act as [[*append*|v3.2-User-Guide#8434-append]]
+    * Update may act as *[[append|v3.2-User-Guide#8434-append]]*
     
     One of the most interesting things is a *data reentrancy*. This allows to validate the data 
     read back from the storage successfully even after the data items have been randomly updated 
@@ -96,15 +96,28 @@ java -jar mongoose.jar
     * [[Execute the external commands|v3.2-User-Guide#951-shell-command-job]]
     * Execute the jobs [[sequentially|v3.2-User-Guide#955-sequential-job]] or in [[parallel|v3.2-User-Guide#954-parallel-job]]
     * [[Execute the jobs in a loop|v3.2-User-Guide#956-loop-job]]
-    * Execute the so called [[*weighted load jobs*|v3.2-User-Guide#9572-weighted-load-job]]
-    * Execute the so called [[*chain load jobs*|v3.2-User-Guide#958-chain-load-job]]
+    * Execute the so called *[[weighted load jobs|v3.2-User-Guide#9572-weighted-load-job]]*
+    * Execute the so called *[[chain load jobs|v3.2-User-Guide#958-chain-load-job]]*
 
 10. **[[Storage Driver|v3.2 User Guide#10-storage-driver]]**
 
-    Mongoose supports different storage types: a filesystem or a cloud storage. Currently, the 
-    following cloud storage APIs are supported: Amazon S3, EMC Atmos and OpenStack Swift. 
+    Mongoose is able to work in the distributed mode what allows to scale out the load
+    performed on a storage. In the distributed mode there's a controller which aggregates the
+    results from the several remote storage drivers. Storage drivers perform the actual
+    load on the storage.
+
+    Mongoose supports different storage types: a 
+    [[filesystem|v3.2-User-Guide#103-filesystem-storage-driver]] or a cloud storage.
+    Currently, the following cloud storage APIs are supported:
+    * [[Amazon S3|v3.2-User-Guide#10452-atmos]]
+    * [[EMC Atmos|v3.2-User-Guide#10453-s3]]
+    * [[OpenStack Swift|v3.2-User-Guide#10454-swift]]. 
 
 ### Other
+
+1. [[Deployment using Docker|v3.2-Quickstart#docker]]
+2. [[Storage Mock|v3.2-Quickstart#hello-world]]
+3. [[Web GUI|v3.2-Quickstart#web-gui]]
 
 ## Further Reading
 
