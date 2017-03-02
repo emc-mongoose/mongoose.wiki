@@ -46,7 +46,15 @@ balancing, SSL/TLS functionality.
     
 * Extend the class `com.emc.mongoose.storage.driver.net.base.NetStorageDriverBase`
 
+    Methods to implement:
+    1. `boolean createPath(String path)`
+    2. `List<I> list(ItemFactory<I> itemFactory, String path, String prefix, int idRadix, I lastPrevItem, int count)`
+    3. `ChannelFuture sendRequest(Channel channel, O ioTask)`
+
 * Extend the class `com.emc.mongoose.storage.driver.net.base.ResponseHandlerBase`
+
+    Methods to implement:
+    1. `void handle(Channel channel, O ioTask, N msg)`
     
 * Implement the interface:
 
@@ -55,12 +63,6 @@ balancing, SSL/TLS functionality.
 * Implementation class full name pattern:
     
     `[<ANY_PREFIX>.]mongoose.storage.driver.net.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>`
-    
-* Methods to implement:
-
-    1. `boolean createPath(String path)`
-    2. `List<I> list(ItemFactory<I> itemFactory, String path, String prefix, int idRadix, I lastPrevItem, int count)`
-    3. `ChannelFuture sendRequest(Channel channel, O ioTask)`
 
 ## HTTP Storage Driver Implementation
 
@@ -70,20 +72,9 @@ balancing, SSL/TLS functionality.
     2. `com.emc.mongoose.storage.driver.net.http.s3.S3StorageDriver`
     3. `com.emc.mongoose.storage.driver.net.http.swift.SwiftStorageDriver`
     
-* Extend the class:
+* Extend the class `com.emc.mongoose.storage.driver.net.http.base.HttpStorageDriverBase`
 
-    `com.emc.mongoose.storage.driver.net.http.base.HttpStorageDriverBase`
-    
-* Implement the interface:
-
-    `com.emc.mongoose.storage.driver.net.http.base.HttpStorageDriver`
-    
-* Implementation class full name pattern:
-    
-    `[<ANY_PREFIX>.]mongoose.storage.driver.net.http.<CUSTOM_API_NAME>.<CUSTOM_CLASS_NAME>`
-    
-* Methods to implement:
-
+    Methods to implement:
     1. `boolean createPath(String path)`
     2. `List<I> list(ItemFactory<I> itemFactory, String path, String prefix, int idRadix, I lastPrevItem, int count)`
     3. `HttpMethod getTokenHttpMethod(IoType ioType)`
@@ -93,3 +84,16 @@ balancing, SSL/TLS functionality.
     7. `void applyMetaDataHeaders(final HttpHeaders httpHeaders)`
     8. `void applyAuthHeaders(HttpMethod httpMethod, String dstUriPath, HttpHeaders httpHeaders)`
     9. `void applyCopyHeaders(HttpHeaders httpHeaders, String srcPath)`
+    
+* Extend class `com.emc.mongoose.storage.driver.net.http.base.HttpResponseHandlerBase`
+   
+   Methods to implement:
+   1. `void handleResponseHeaders(O ioTask, HttpHeaders responseHeaders)`
+
+* Implement the interface:
+
+    `com.emc.mongoose.storage.driver.net.http.base.HttpStorageDriver`
+    
+* Implementation class full name pattern:
+    
+    `[<ANY_PREFIX>.]mongoose.storage.driver.net.http.<CUSTOM_API_NAME>.<CUSTOM_CLASS_NAME>`
