@@ -24,14 +24,20 @@
     
 * Methods to implement:
     
-    *
     ```java
     protected abstract void invokeNio(final O ioTask);
-    ```
     
-    *
-    ```java
-    boolean createPath(final String path) throws RemoteException;
+    boolean createPath(final String path)
+    throws RemoteException;
+    
+    List<I> list(
+    		final ItemFactory<I> itemFactory, final String path, final String prefix, final int idRadix,
+    		final I lastPrevItem, final int count
+    ) throws IOException;
+    
+    void adjustIoBuffers(
+    		final SizeInBytes avgDataItemSize, final IoType ioType
+    ) throws RemoteException;
     ```
 
 # Netty-Based Storage Driver Implementation
