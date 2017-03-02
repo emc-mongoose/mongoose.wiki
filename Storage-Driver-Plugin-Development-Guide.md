@@ -6,6 +6,11 @@
     file. Each line should contain only the fully qualified storage driver implementation class
     name.
 * Implement the custom storage driver by coding the abstract methods.
+* Any storage driver implementation should have the constructor with the following arguments:
+    1. load job name (`java.lang.String`)
+    2. load config instance (`com.emc.mongoose.ui.config.Config.LoadConfig`)
+    3. storage config instance (`com.emc.mongoose.ui.config.Config.StorageConfig`)
+    4. verify data on read flag (`boolean`)
 * Build the storage driver implementation jar file.
 * Put the storage driver implementation jar file into the Mongoose's classpath.
 
