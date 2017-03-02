@@ -19,7 +19,7 @@ java -jar mongoose.jar
 
 ### Core Functionality
 
-1. **[Configuration](v3.2 Usage#1-configuration)**
+1. **[Configuration](v3.2 User Guide#1-configuration)**
 
     
 
