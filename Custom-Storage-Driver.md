@@ -1,6 +1,6 @@
 # Common Steps
 
-1. Please review the [Storage Driver Inheritance Hierarchy|v3.2-Components#storage-drivers-inheritance]
+1. Please review the [[Storage Driver Inheritance Hierarchy|v3.2-Components#storage-drivers-inheritance]]
 
 2. Implement the custom storage driver by coding the abstract methods (see details below).
 
