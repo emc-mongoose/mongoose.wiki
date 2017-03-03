@@ -52,9 +52,9 @@
     * [[Issue Reporting|Issue Reporting]]
     * [[Build|Build]]
     * [[Code Style|Code Style]]
-    * Plugin Development Guides
-        * [[Storage Driver|Storage Driver Plugin Development Guide]]
-        * [[Scenario Job|Scenario Job Plugin Development Guide]]
+    * Plugins
+        * [[Custom Storage Driver|Custom Storage Driver]]
+        * [[Custom Scenario Job|Custom Scenario Job]]
     * Testing
         * [[Functional|Functional Testing]]
         * [[Performance|Performance Testing]]

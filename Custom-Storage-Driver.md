@@ -1,13 +1,27 @@
 # Common Steps
 
-* Please have a look at [Storage Driver Inheritance Hierarchy|v3.2-Components#storage-drivers-inheritance]
-* Put the file into the `resources/META-INF/services` with name
-    `com.emc.mongoose.storage.driver.StorageDriver`. There should be at least one line in the
-    file. Each line should contain only the fully qualified storage driver implementation class
-    name.
-* Implement the custom storage driver by coding the abstract methods.
-* Build the storage driver implementation jar file.
-* Put the storage driver implementation jar file into the Mongoose's classpath.
+1. Please review the [Storage Driver Inheritance Hierarchy|v3.2-Components#storage-drivers-inheritance]
+
+2. Implement the custom storage driver by coding the abstract methods (see details below).
+
+3. Build the storage driver implementation jar file.
+
+4. Put the storage driver implementation jar file into the Mongoose's directory among with other 
+ Mongoose jar files.
+    
+5. Modify the `config/defaults.json` file by adding the implementation info.
+    
+    To do this, find the section `storage->driver->impl`. This is a list of nodes.
+    Each node reflects the particular storage driver implementation metainfo and contains the 
+    following required fields:
+    * type: the identifier of the storage driver implementation
+    * file: the path to a jar file containing the storage driver implementation
+    * fqcn: storage driver implementation FQCN (fully qualified class name)
+    
+    Append the node describing the custom storage driver implementation to the list.
+     
+6. Run Mongoose with an argument `--storage-driver-type=X` where X is the custom storage driver
+ identifier.
 
 # NIO Storage Driver Implementation
 
@@ -15,24 +29,15 @@
 
     `com.emc.mongoose.storage.driver.nio.fs.BasicFileStorageDriver`
     
-* Extend the class:
+* Extend the class `com.emc.mongoose.storage.driver.nio.base.NioStorageDriverBase`
 
-    `com.emc.mongoose.storage.driver.nio.base.NioStorageDriverBase`
-    
-* Implement interface:
-
-    `com.emc.mongoose.model.storage.StorageDriver`
-    
-* Implementation class full name pattern:
-    
-    `[<ANY_PREFIX>.\]mongoose.storage.driver.nio.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>;`
-    
-* Methods to implement:
-    
+    Methods to implement:
     1. `void invokeNio(O ioTask)`
     2. `boolean createPath(String path)`
     3. `List<I> list(ItemFactory<I> itemFactory, String path, String prefix, int idRadix, I lastPrevItem, int count)`
     4. `void adjustIoBuffers(SizeInBytes avgDataItemSize, IoType ioType)`
+    
+* Implement interface `com.emc.mongoose.model.storage.StorageDriver`
 
 # Netty-Based Storage Driver Implementation
 
@@ -59,10 +64,6 @@ balancing, SSL/TLS functionality.
 * Implement the interface:
 
     `com.emc.mongoose.storage.driver.net.base.NetStorageDriver`
-    
-* Implementation class full name pattern:
-    
-    `[<ANY_PREFIX>.]mongoose.storage.driver.net.<STORAGE_TYPE>.<CUSTOM_CLASS_NAME>`
 
 ## HTTP Storage Driver Implementation
 
@@ -93,7 +94,3 @@ balancing, SSL/TLS functionality.
 * Implement the interface:
 
     `com.emc.mongoose.storage.driver.net.http.base.HttpStorageDriver`
-    
-* Implementation class full name pattern:
-    
-    `[<ANY_PREFIX>.]mongoose.storage.driver.net.http.<CUSTOM_API_NAME>.<CUSTOM_CLASS_NAME>`
