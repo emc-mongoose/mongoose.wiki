@@ -37,6 +37,25 @@
         * [[Chain Operations|v3.2/Chain Operations]]
         * [[Intermediate Statistics|v3.2/Intermediate Statistics]]
         * [[Mixed and Weighted Load|v3.2/Mixed and Weighted Load]]
+* [[v3.3|v3.3 Overview]] - In Development
+    * [[Quickstart|v3.3 Quickstart]]
+    * [[User Guide|v3.3/User Guide]]
+        * [[Troubleshooting|v3.3/Troubleshooting]]
+        * Reference
+            * [[Configuration|v3.3/Configuration]]
+            * [[Output|v3.3/Output]]
+            * **[[Custom Storage Driver Plugin|Custom Storage Driver]]**
+        * Design
+            * [[Architecture|v3.3/Architecture]]
+            * [[CLI|v3.3/CLI]]
+            * [[Components|v3.3/Components]]
+            * [[Copy Mode|v3.3/Copy Mode]]
+            * [[Multipart Upload|v3.3/Multipart Upload]]
+            * [[Byte Ranges Read and Update|v3.3/Byte Ranges Read and Update]]
+            * [[Chain Operations|v3.3/Chain Operations]]
+            * [[Intermediate Statistics|v3.3/Intermediate Statistics]]
+            * [[Mixed and Weighted Load|v3.3/Mixed and Weighted Load]]
+            * **[[Multiuser Load|v3.3 Multiuser Load]]**
 * [[v3.0|v3.0/Overview]] - Archived
 * [v2.x](http://emc-mongoose.github.io/mongoose) - Discontinued
 * v1.x - Discontinued
@@ -53,7 +72,7 @@
     * [[Build|Build]]
     * [[Code Style|Code Style]]
     * Plugins
-        * [[Custom Storage Driver|Custom Storage Driver]]
+        * [[Custom Storage Driver|v3.3 Custom Storage Driver]]
         * [[Custom Scenario Job|Custom Scenario Job]]
     * Testing
         * [[Functional|Functional Testing]]
