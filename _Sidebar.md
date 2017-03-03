@@ -33,10 +33,10 @@
         * [[Components|v3.2/Components]]
         * [[Copy Mode|v3.2/Copy Mode]]
         * [[Multipart Upload|v3.2/Multipart Upload]]
-        * [[Byte Ranges Read and Update|v3.2/Byte Ranges Read and Update]]
+        * **[[Byte Ranges Read and Update|v3.2/Byte Ranges Read and Update]]**
         * [[Chain Operations|v3.2/Chain Operations]]
-        * [[Intermediate Statistics|v3.2/Intermediate Statistics]]
-        * [[Mixed and Weighted Load|v3.2/Mixed and Weighted Load]]
+        * **[[Intermediate Statistics|v3.2/Intermediate Statistics]]**
+        * **[[Mixed and Weighted Load|v3.2/Mixed and Weighted Load]]**
 * [[v3.3|v3.3 Overview]] - In Development
     * [[Quickstart|v3.3 Quickstart]]
     * [[User Guide|v3.3/User Guide]]
