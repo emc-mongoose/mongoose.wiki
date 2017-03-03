@@ -19,6 +19,10 @@
     * fqcn: storage driver implementation FQCN (fully qualified class name)
     
     Append the node describing the custom storage driver implementation to the list.
+    
+    *Note*:
+    > When using in the distributed mode, the custom storage driver configuration and implementation
+    > jar file are required to be located on the storage driver server host.
      
 6. Run Mongoose with an argument `--storage-driver-type=X` where X is the custom storage driver
  identifier.
