@@ -44,7 +44,7 @@
         * Reference
             * [[Configuration|v3.3/Configuration]]
             * [[Output|v3.3/Output]]
-            * **[[Custom Storage Driver Plugin|Custom Storage Driver]]**
+            * **[[Custom Storage Driver Plugin|v3.3 Custom Storage Driver]]**
         * Design
             * [[Architecture|v3.3/Architecture]]
             * [[CLI|v3.3/CLI]]
