@@ -206,6 +206,8 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 ##### 2.1.1.1.5. Very Big Data Items (100MB-10GB)
 
 com.emc.mongoose.tests.system.CreateBigDataItemsMetricsThresholdTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ##### 2.1.1.1.6. Huge Data Items (10GB-1TB)
 
@@ -361,6 +363,8 @@ com.emc.mongoose.tests.system.CircularUpdateTest
 com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ## 4.3. Medium Concurrency Level (11-100)
 
@@ -406,6 +410,8 @@ com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ## 6.2. Load Jobs Limitation
 
@@ -429,6 +435,8 @@ com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ### 6.2.3. Limit Load Job by Rate
 
@@ -459,6 +467,8 @@ com.emc.mongoose.tests.system.CreateBigDataItemsTest
 com.emc.mongoose.tests.system.CreateByTimeTest
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.ReadSmallDataItemsMetricsThresholdTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ## 7.2. Metrics Reporting is Suppressed for the Precondition Jobs
 
@@ -501,6 +511,8 @@ com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ### 8.2.2. Copy Mode
 
@@ -603,6 +615,8 @@ TODO
 
 ## 8.5. Delete
 
+TODO
+
 # 9. Scenarios
 
 ## 9.1. Scenarios Syntax
@@ -634,6 +648,8 @@ com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ## 9.4. Job Configuration in the Scenario
 
@@ -644,6 +660,8 @@ com.emc.mongoose.tests.system.CircularUpdateTest
 com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ### 9.4.2. Job Configuration Inheritance
 
@@ -694,6 +712,8 @@ com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ### 9.5.3. Precondition Load Job
 
@@ -793,6 +813,8 @@ com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ### 10.1.3. Single Remote Storage Driver Service
 
@@ -817,6 +839,8 @@ TODO
 com.emc.mongoose.tests.system.ReadBucketListingTest
 com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ## 10.3. Filesystem Storage Driver
 
@@ -846,6 +870,8 @@ com.emc.mongoose.tests.system.CreateBigDataItemsTest
 com.emc.mongoose.tests.system.CreateByTimeTest
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.ReadBucketListingTest
+com.emc.mongoose.tests.system.S3MpuTest
+com.emc.mongoose.tests.system.SwiftCreateDloTest
 
 ### 10.4.5. HTTP Storage Driver
 
@@ -875,7 +901,7 @@ TODO
 
 ##### 10.4.5.3.4. Multipart Upload
 
-TODO
+com.emc.mongoose.tests.system.S3MpuTest
 
 #### 10.4.5.4. Swift
 
@@ -889,4 +915,5 @@ TODO
 
 ##### 10.4.5.4.3. Create Dynamic Large Objects
 
-TODO
+com.emc.mongoose.tests.system.SwiftCreateDloTest
+
