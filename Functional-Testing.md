@@ -185,6 +185,8 @@ com.emc.mongoose.tests.system.CircularUpdateTest
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ##### 2.1.1.1.3. Intermediate Size Data Items (100KB-10MB)
 
@@ -246,11 +248,13 @@ com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 2.2.2. Items Path Listing Input
 
 com.emc.mongoose.tests.system.ReadBucketListingTest
 com.emc.mongoose.tests.unit.BufferingInputBaseTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
 
 ### 2.2.3. New Items Input
 
@@ -318,6 +322,8 @@ com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 #### 2.3.3.2. Pattern Items Destination Path
 
@@ -353,6 +359,8 @@ com.emc.mongoose.tests.system.ReadBigDataItemsTest
 com.emc.mongoose.tests.system.CircularAppendTest
 com.emc.mongoose.tests.system.CircularUpdateTest
 com.emc.mongoose.tests.system.ReadCircularUpdatedTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ## 4.3. Medium Concurrency Level (11-100)
 
@@ -396,6 +404,8 @@ com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ## 6.2. Load Jobs Limitation
 
@@ -417,6 +427,8 @@ com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 6.2.3. Limit Load Job by Rate
 
@@ -435,6 +447,8 @@ com.emc.mongoose.tests.system.ReadCircularUpdatedTest
 ### 6.2.6. Limit Load Job by End of Items Input
 
 com.emc.mongoose.tests.system.ReadBigDataItemsTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 # 7. Metrics Reporting
 
@@ -485,10 +499,13 @@ com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 8.2.2. Copy Mode
 
-TODO
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ## 8.3. Read
 
@@ -615,6 +632,8 @@ com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ## 9.4. Job Configuration in the Scenario
 
@@ -623,10 +642,13 @@ com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
 com.emc.mongoose.tests.system.CircularAppendTest
 com.emc.mongoose.tests.system.CircularUpdateTest
 com.emc.mongoose.tests.system.ReadCircularUpdatedTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 9.4.2. Job Configuration Inheritance
 
-TODO
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 9.4.3. Reusing The Items in the Scenario
 
@@ -636,6 +658,8 @@ com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 9.4.4. Environment Values Substitution in the Scenario
 
@@ -670,12 +694,16 @@ com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 9.5.3. Precondition Load Job
 
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 9.5.4. Parallel Job
 
@@ -694,6 +722,8 @@ com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 9.5.6. Loop Job
 
@@ -763,6 +793,8 @@ com.emc.mongoose.tests.system.ReadMultipleRandomRangesTest
 com.emc.mongoose.tests.system.ReadSingleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleFixedRangesTest
 com.emc.mongoose.tests.system.ReadUpdatedMultipleRandomRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 10.1.3. Single Remote Storage Driver Service
 
@@ -785,12 +817,16 @@ TODO
 ### 10.2.2. Destination Path Precondition Hook
 
 com.emc.mongoose.tests.system.ReadBucketListingTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ## 10.3. Filesystem Storage Driver
 
 com.emc.mongoose.tests.system.ReadSingleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleRandomFileRangesTest
 com.emc.mongoose.tests.system.ReadMultipleFixedFileRangesTest
+com.emc.mongoose.tests.system.CopyFilesUsingDirectoryListingItemsInputTest
+com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ## 10.4. Network Storage Driver
 
