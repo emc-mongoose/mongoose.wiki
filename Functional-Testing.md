@@ -663,8 +663,6 @@ com.emc.mongoose.tests.system.CopyFilesUsingItemsInputFileTest
 
 ### 9.4.4. Environment Values Substitution in the Scenario
 
-**Tests coverage**:
-
 TODO
 
 ## 9.5. Scenario Job Types
