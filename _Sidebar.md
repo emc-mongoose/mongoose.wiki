@@ -4,23 +4,7 @@
 
 # Documentation
 
-* **[[v3.1|v3.1/Overview]]** - Current
-    * [[Usage|v3.1/Usage]]
-    * [[How To|v3.1/How To]]
-    * [[Configuration|v3.1/Configuration]]
-    * [[Output|v3.1/Output]]
-    * [[Troubleshooting|v3.1/Troubleshooting]]
-    * Design
-        * [[Architecture|v3.1/Architecture]]
-        * [[CLI|v3.1/CLI]]
-        * [[Configuration|v3.1/Configuration]]
-        * [[Components|v3.1/Components]]
-        * [[I/O Path|v3.1/IO Path]]
-        * [[Copy Mode|v3.1/Copy Mode]]
-        * [[Multipart Upload|v3.1/Multipart Upload]]
-        * [[Fixed Byte Ranges Update|v3.1/Fixed Byte Ranges Update]]
-        * [[Chain Operations|v3.1/Chain Operations]]
-* [[v3.2|v3.2/Overview]] - Beta Testing
+* [[v3.2|v3.2/Overview]] - Current
     * [[Quickstart|v3.2/Quickstart]]
     * [[User Guide|v3.2/User Guide]]
     * [[Troubleshooting|v3.2/Troubleshooting]]
@@ -57,6 +41,7 @@
             * [[Mixed and Weighted Load|v3.3/Mixed and Weighted Load]]
             * **[[Parameterizing Configuration|v3.3 Parameterizing Configuration]]**
             * **[[Multiuser Load|v3.3 Multiuser Load]]**
+* [[v3.1|v3.1/Overview]] - Archived
 * [[v3.0|v3.0/Overview]] - Archived
 * [v2.x](http://emc-mongoose.github.io/mongoose) - Discontinued
 * v1.x - Discontinued
