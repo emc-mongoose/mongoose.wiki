@@ -55,6 +55,7 @@
             * [[Chain Operations|v3.3/Chain Operations]]
             * [[Intermediate Statistics|v3.3/Intermediate Statistics]]
             * [[Mixed and Weighted Load|v3.3/Mixed and Weighted Load]]
+            * **[[Parameterizing Configuration|v3.3 Parameterizing Configuration]]**
             * **[[Multiuser Load|v3.3 Multiuser Load]]**
 * [[v3.0|v3.0/Overview]] - Archived
 * [v2.x](http://emc-mongoose.github.io/mongoose) - Discontinued
