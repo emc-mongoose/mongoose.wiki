@@ -15,6 +15,7 @@
         * [[Architecture|v3.2/Architecture]]
         * [[CLI|v3.2/CLI]]
         * [[Components|v3.2/Components]]
+        * [[I/O Path|v3.2 IO Path]]
         * [[Copy Mode|v3.2/Copy Mode]]
         * [[Multipart Upload|v3.2/Multipart Upload]]
         * **[[Byte Ranges Read and Update|v3.2/Byte Ranges Read and Update]]**
