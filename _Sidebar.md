@@ -51,9 +51,10 @@
 * v0.x - Discontinued
 * Future - Event Horizon
     * Design
-        * [[Web GUI|Future/Web GUI]]
-        * [[Query|Future/Query]]
-        * [[Data Reentrancy|Future/Data Reentrancy]]
+        * [[Web GUI|Future Web GUI]]
+        * [[Query|Future Query]]
+        * [[Data Reentrancy|Future Data Reentrancy]]
+        * [[Distributed Mode|Future Distributed Mode]]
 * Development
     * [[Issue Reporting|Issue Reporting]]
     * [[Build|Build]]
