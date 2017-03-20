@@ -15,6 +15,7 @@
         * [[Architecture|v3.2/Architecture]]
         * [[CLI|v3.2/CLI]]
         * [[Components|v3.2/Components]]
+        * [[I/O Path|v3.2 IO Path]]
         * [[Copy Mode|v3.2/Copy Mode]]
         * [[Multipart Upload|v3.2/Multipart Upload]]
         * **[[Byte Ranges Read and Update|v3.2/Byte Ranges Read and Update]]**
@@ -50,9 +51,10 @@
 * v0.x - Discontinued
 * Future - Event Horizon
     * Design
-        * [[Web GUI|Future/Web GUI]]
-        * [[Query|Future/Query]]
-        * [[Data Reentrancy|Future/Data Reentrancy]]
+        * [[Web GUI|Future Web GUI]]
+        * [[Query|Future Query]]
+        * [[Data Reentrancy|Future Data Reentrancy]]
+        * [[Distributed Mode|Future Distributed Mode]]
 * Development
     * [[Issue Reporting|Issue Reporting]]
     * [[Build|Build]]
