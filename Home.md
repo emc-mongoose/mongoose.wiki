@@ -121,13 +121,13 @@ java -jar mongoose.jar
 
 ## Documentation
 
-*[[Mongoose v3.3.0|v3.3 Overview]]*
+[[Mongoose v3.3.0|v3.3 Overview]]
 
-*[[Mongoose v3.2.0|v3.2/Overview]]*
+**[[Mongoose v3.2.0|v3.2/Overview]]**
 
-**[[Mongoose v3.1.0|v3.1/Overview]]**
+*[[Mongoose v3.1.0|v3.1/Overview]]*
 
-[[Mongoose v3.0.5|v3.0/Overview]]
+*[[Mongoose v3.0.5|v3.0/Overview]]*
 
 [Mongoose v2.x.x](http://emc-mongoose.github.io/mongoose)
 
