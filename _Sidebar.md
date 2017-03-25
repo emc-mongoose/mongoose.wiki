@@ -25,23 +25,23 @@
 * [[v3.3|v3.3 Overview]] - In Development
     * [[Quickstart|v3.3 Quickstart]]
     * [[User Guide|v3.3/User Guide]]
-        * [[Troubleshooting|v3.3/Troubleshooting]]
-        * Reference
-            * [[Configuration|v3.3/Configuration]]
-            * [[Output|v3.3/Output]]
-            * **[[Custom Storage Driver Plugin|v3.3 Custom Storage Driver]]**
-        * Design
-            * [[Architecture|v3.3/Architecture]]
-            * [[CLI|v3.3/CLI]]
-            * [[Components|v3.3/Components]]
-            * [[Copy Mode|v3.3/Copy Mode]]
-            * [[Multipart Upload|v3.3/Multipart Upload]]
-            * [[Byte Ranges Read and Update|v3.3/Byte Ranges Read and Update]]
-            * [[Chain Operations|v3.3/Chain Operations]]
-            * [[Intermediate Statistics|v3.3/Intermediate Statistics]]
-            * [[Mixed and Weighted Load|v3.3/Mixed and Weighted Load]]
-            * **[[Parameterizing Configuration|v3.3 Parameterizing Configuration]]**
-            * **[[Multiuser Load|v3.3 Multiuser Load]]**
+    * [[Troubleshooting|v3.3/Troubleshooting]]
+    * Reference
+        * [[Configuration|v3.3/Configuration]]
+        * [[Output|v3.3/Output]]
+        * **[[Custom Storage Driver Plugin|v3.3 Custom Storage Driver]]**
+    * Design
+        * [[Architecture|v3.3/Architecture]]
+        * [[CLI|v3.3/CLI]]
+        * [[Components|v3.3/Components]]
+        * [[Copy Mode|v3.3/Copy Mode]]
+        * [[Multipart Upload|v3.3/Multipart Upload]]
+        * [[Byte Ranges Read and Update|v3.3/Byte Ranges Read and Update]]
+        * [[Chain Operations|v3.3/Chain Operations]]
+        * [[Intermediate Statistics|v3.3/Intermediate Statistics]]
+        * [[Mixed and Weighted Load|v3.3/Mixed and Weighted Load]]
+        * **[[Parameterizing Configuration|v3.3 Parameterizing Configuration]]**
+        * **[[Multiuser Load|v3.3 Multiuser Load]]**
 * [[v3.1|v3.1/Overview]] - Archived
 * [[v3.0|v3.0/Overview]] - Archived
 * [v2.x](http://emc-mongoose.github.io/mongoose) - Discontinued
