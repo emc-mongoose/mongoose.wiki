@@ -27,7 +27,7 @@
     * [[User Guide|v3.3/User Guide]]
     * [[Troubleshooting|v3.3/Troubleshooting]]
     * Reference
-        * [[Configuration|v3.3/Configuration]]
+        * **[[Configuration|v3.3/Configuration]]**
         * [[Output|v3.3/Output]]
         * **[[Custom Storage Driver Plugin|v3.3 Custom Storage Driver]]**
     * Design
@@ -40,8 +40,7 @@
         * [[Chain Operations|v3.3/Chain Operations]]
         * [[Intermediate Statistics|v3.3/Intermediate Statistics]]
         * [[Mixed and Weighted Load|v3.3/Mixed and Weighted Load]]
-        * **[[Parameterizing Configuration|v3.3 Parameterizing Configuration]]**
-        * **[[Multiuser Load|v3.3 Multiuser Load]]**
+        * **[[Multiuser Load Case|v3.3 Multiuser Load Case]]**
 * [[v3.1|v3.1/Overview]] - Archived
 * [[v3.0|v3.0/Overview]] - Archived
 * [v2.x](http://emc-mongoose.github.io/mongoose) - Discontinued
