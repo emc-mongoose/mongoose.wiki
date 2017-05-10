@@ -22,7 +22,7 @@ java -jar mongoose.jar
 1. **[[Configuration|v3.4 User Guide#1-configuration]]**
 
     Mongoose has rich configuration subsystem. It supports mapping to provide a backward
-    compatibility and the [[parametrization|v3.4 User Guide#13-configuration-pattern-values]].
+    compatibility and the [[parametrization|v3.4 User Guide#v3.4-User-Guide#13-parameterized-configuration]].
 
 2. **[[Items|v3.4 User Guide#2-items]]**
 
@@ -52,11 +52,11 @@ java -jar mongoose.jar
     The so called *circularity* feature allows to use the limited amount of *items* for an unlimited 
     test run/load job by reusing these items again and again (circularly).
 
-6. **[[Test Steps|v3.4 User Guide#6-load-jobs]]**
+6. **[[Test Steps|v3.4 User Guide#6-test-steps]]**
 
     A *test step* is an unit of a test run with its own configuration and metrics reporting.
     
-    An user is able to [["name" a test step|v3.4-User-Guide#61-load-jobs-naming]] and
+    An user is able to [["name" a test step|v3.4-User-Guide#61-test-steps-naming]] and
     [[limit it using one of available constraints|v3.4-User-Guide#62-load-jobs-limitation.
 
 7. **[[Metrics Reporting|v3.4 User Guide#7-metrics-reporting]]**
@@ -90,13 +90,13 @@ java -jar mongoose.jar
 
     Mongoose is able to run the tests described with scenario files in the JSON format. Scenario
     syntax allow to:
-    * [[Inherit the jobs configuration|v3.4-User-Guide#942-job-configuration-inheritance]]
+    * [[Inherit the jobs configuration|v3.4-User-Guide#942-step-configuration-inheritance]]
     * [[Substitute the values using the environment variables|v3.4-User-Guide#944-environment-values-substitution-in-the-scenario]]. 
-    * [[Execute the external commands|v3.4-User-Guide#951-shell-command-job]]
-    * Execute the jobs [[sequentially|v3.4-User-Guide#955-sequential-job]] or in [[parallel|v3.4-User-Guide#954-parallel-job]]
-    * [[Execute the jobs in a loop|v3.4-User-Guide#956-loop-job]]
-    * Execute the so called *[[weighted load jobs|v3.4-User-Guide#9572-weighted-load-job]]*
-    * Execute the so called *[[chain load jobs|v3.4-User-Guide#958-chain-load-job]]*
+    * [[Execute the external commands|v3.4-User-Guide#951-shell-command-step]]
+    * Execute the steps [[sequentially|v3.4-User-Guide#955-sequential-step]] or in [[parallel|v3.4-User-Guide#954-parallel-step]]
+    * [[Execute the steps in a loop|v3.4-User-Guide#956-loop-step]]
+    * Execute the so called *[[weighted load|v3.4-User-Guide#9572-weighted-load-step]]*
+    * Execute the so called *[[chain load|v3.4-User-Guide#958-chain-load-step]]*
 
 10. **[[Storage Driver|v3.4 User Guide#10-storage-driver]]**
 
@@ -110,7 +110,9 @@ java -jar mongoose.jar
     Currently, the following cloud storage APIs are supported:
     * [[Amazon S3|v3.4-User-Guide#10452-atmos]]
     * [[EMC Atmos|v3.4-User-Guide#10453-s3]]
-    * [[OpenStack Swift|v3.4-User-Guide#10454-swift]]. 
+    * [[OpenStack Swift|v3.4-User-Guide#10454-swift]].
+    
+    It's possible to implement a [[custom storage driver|v3.4 Custom Storage Driver]] to extend the storages support. 
 
 ### Other
 
