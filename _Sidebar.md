@@ -4,7 +4,7 @@
 
 # Documentation
 
-* [[v3.4|v3.4 Overview]] - In Development
+* [[v3.4|v3.4 Overview]] - Testing
     * [[Quickstart|v3.4 Quickstart]]
     * [[User Guide|v3.4 User Guide]]
     * [[Troubleshooting|v3.4 Troubleshooting]]
