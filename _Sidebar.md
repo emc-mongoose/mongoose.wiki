@@ -17,9 +17,10 @@
         * **[[Architecture|v3.4 Architecture]]**
         * [[CLI|v3.4 CLI]]
         * [[Components|v3.4 Components]]
+        * [[Data Reentrancy|v3.4 Data Reentrancy]]
+        * [[Byte Ranges Read and Update|v3.4 Byte Ranges Read and Update]]
         * [[Copy Mode|v3.4 Copy Mode]]
         * **[[Multipart Upload|v3.4 Multipart Upload]]**
-        * [[Byte Ranges Read and Update|v3.4 Byte Ranges Read and Update]]
         * [[Chain Operations|v3.4 Chain Operations]]
         * **[[Intermediate Statistics|v3.4 Intermediate Statistics]]**
         * [[Mixed and Weighted Load|v3.4 Mixed and Weighted Load]]
@@ -73,7 +74,6 @@
     * Design
         * [[Web GUI|Future Web GUI]]
         * [[Query|Future Query]]
-        * [[Data Reentrancy|Future Data Reentrancy]]
         * [[Distributed Mode|Future Distributed Mode]]
 * Development
     * [[Issue Reporting|Issue Reporting]]
