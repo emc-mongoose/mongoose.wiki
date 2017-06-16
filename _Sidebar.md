@@ -4,25 +4,25 @@
 
 # Documentation
 
-* [[v3.4|v3.4 Overview]] - In Development
+* [[v3.4|v3.4 Overview]] - Testing
     * [[Quickstart|v3.4 Quickstart]]
-    * [[User Guide|v3.4/User Guide]]
-    * [[Troubleshooting|v3.4/Troubleshooting]]
+    * [[User Guide|v3.4 User Guide]]
+    * [[Troubleshooting|v3.4 Troubleshooting]]
     * Reference
-        * **[[Configuration|v3.4/Configuration]]**
-        * [[Output|v3.4/Output]]
+        * **[[Configuration|v3.4 Configuration]]**
+        * **[[Output|v3.4 Output]]**
         * [[Custom Storage Driver Plugin|v3.4 Custom Storage Driver]]
         * [[Dependencies|v3.4 Dependencies]]
     * Design
-        * **[[Architecture|v3.4/Architecture]]**
-        * [[CLI|v3.4/CLI]]
-        * [[Components|v3.4/Components]]
-        * [[Copy Mode|v3.4/Copy Mode]]
-        * **[[Multipart Upload|v3.4/Multipart Upload]]**
-        * [[Byte Ranges Read and Update|v3.4/Byte Ranges Read and Update]]
-        * [[Chain Operations|v3.4/Chain Operations]]
-        * [[Intermediate Statistics|v3.4/Intermediate Statistics]]
-        * [[Mixed and Weighted Load|v3.4/Mixed and Weighted Load]]
+        * **[[Architecture|v3.4 Architecture]]**
+        * [[CLI|v3.4 CLI]]
+        * [[Components|v3.4 Components]]
+        * [[Copy Mode|v3.4 Copy Mode]]
+        * **[[Multipart Upload|v3.4 Multipart Upload]]**
+        * [[Byte Ranges Read and Update|v3.4 Byte Ranges Read and Update]]
+        * [[Chain Operations|v3.4 Chain Operations]]
+        * **[[Intermediate Statistics|v3.4 Intermediate Statistics]]**
+        * [[Mixed and Weighted Load|v3.4 Mixed and Weighted Load]]
         * [[Multiuser Load Case|v3.4 Multiuser Load Case]]
 * [[v3.3|v3.3 Overview]] - Testing
     * [[Quickstart|v3.3 Quickstart]]
