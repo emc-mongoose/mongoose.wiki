@@ -1,7 +1,22 @@
 # Bugs Reporting
 
 When reporting a bug make sure the ticket contains the following info:
-TODO
+
+1. Specific conditions.
+   1. The mongoose version used.
+   2. The scenario file used.
+
+      *The default scenario is used implicitly. Please indicate if the default scenario is used.*
+
+   3. The particular CLI command.
+2. Expected behavior.
+   
+   *Specifying the reference to the particular documentation part describing the expected behavior would be great.*
+
+3. Observed behavior.
+
+   *Error message, errors.log output file, etc*
+
 
 # New Feature Implementation Lifecycle
 
