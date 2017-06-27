@@ -46,7 +46,7 @@
         * **[[Intermediate Statistics|v3.4 Intermediate Statistics]]**
         * [[Mixed and Weighted Load|v3.4 Mixed and Weighted Load]]
         * [[Multiuser Load Case|v3.4 Multiuser Load Case]]
-* [[v3.3|v3.3 Overview]] - Testing
+* [[v3.3|v3.3 Overview]] - Current
     * [[Quickstart|v3.3 Quickstart]]
     * [[User Guide|v3.3/User Guide]]
     * [[Troubleshooting|v3.3/Troubleshooting]]
