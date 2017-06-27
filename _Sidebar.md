@@ -11,10 +11,11 @@
     * Reference
         * **[[Configuration|v3.5 Configuration]]**
         * **[[Output|v3.5 Output]]**
+        * **[[Monitoring|v3.5 Monitoring]]**
         * [[Custom Storage Driver Plugin|v3.5 Custom Storage Driver]]
         * [[Dependencies|v3.5 Dependencies]]
     * Design
-        * **[[Architecture|v3.5 Architecture]]**
+        * [[Architecture|v3.5 Architecture]]
         * [[CLI|v3.5 CLI]]
         * [[Components|v3.5 Components]]
         * [[Data Reentrancy|v3.5 Data Reentrancy]]
