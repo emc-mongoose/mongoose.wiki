@@ -10,7 +10,7 @@
     * [[Troubleshooting|v3.5 Troubleshooting]]
     * Reference
         * **[[Configuration|v3.5 Configuration]]**
-        * **[[Output|v3.5 Output]]
+        * **[[Output|v3.5 Output]]**
         * [[Custom Storage Driver Plugin|v3.5 Custom Storage Driver]]
         * [[Dependencies|v3.5 Dependencies]]
     * Design
@@ -20,9 +20,9 @@
         * [[Data Reentrancy|v3.5 Data Reentrancy]]
         * [[Byte Ranges Read and Update|v3.5 Byte Ranges Read and Update]]
         * [[Copy Mode|v3.5 Copy Mode]]
-        * **[[Multipart Upload|v3.5 Multipart Upload]]**
+        * [[Multipart Upload|v3.5 Multipart Upload]]
         * [[Chain Operations|v3.5 Chain Operations]]
-        * **[[Intermediate Statistics|v3.5 Intermediate Statistics]]**
+        * [[Intermediate Statistics|v3.5 Intermediate Statistics]]
         * [[Mixed and Weighted Load|v3.5 Mixed and Weighted Load]]
         * [[Multiuser Load Case|v3.5 Multiuser Load Case]]
 * [[v3.4|v3.4 Overview]] - Testing
