@@ -11,7 +11,8 @@
     * Reference
         * **[[Configuration|v3.5 Configuration]]**
         * **[[Output|v3.5 Output]]**
-        * **[[Monitoring|v3.5 Monitoring]]**
+        * **[[Management API|v3.5 Management API]]**
+        * **[[Monitoring API|v3.5 Monitoring API]]**
         * [[Custom Storage Driver Plugin|v3.5 Custom Storage Driver]]
         * [[Dependencies|v3.5 Dependencies]]
     * Design
