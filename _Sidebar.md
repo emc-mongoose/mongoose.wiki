@@ -27,14 +27,14 @@
         * [[Intermediate Statistics|v3.5 Intermediate Statistics]]
         * [[Mixed and Weighted Load|v3.5 Mixed and Weighted Load]]
         * [[Multiuser Load Case|v3.5 Multiuser Load Case]]
-* [[v3.4|v3.4 Overview]] - Testing
+* [[v3.4|v3.4 Overview]] - Current
     * [[Quickstart|v3.4 Quickstart]]
     * [[User Guide|v3.4 User Guide]]
     * [[Troubleshooting|v3.4 Troubleshooting]]
     * Reference
         * **[[Configuration|v3.4 Configuration]]**
         * **[[Output|v3.4 Output]]**
-        * [[Custom Storage Driver Plugin|v3.4 Custom Storage Driver]]
+        * **[[Custom Storage Driver Plugin|v3.4 Custom Storage Driver]]**
         * [[Dependencies|v3.4 Dependencies]]
     * Design
         * **[[Architecture|v3.4 Architecture]]**
@@ -47,45 +47,9 @@
         * [[Chain Operations|v3.4 Chain Operations]]
         * **[[Intermediate Statistics|v3.4 Intermediate Statistics]]**
         * [[Mixed and Weighted Load|v3.4 Mixed and Weighted Load]]
-        * [[Multiuser Load Case|v3.4 Multiuser Load Case]]
-* [[v3.3|v3.3 Overview]] - Current
-    * [[Quickstart|v3.3 Quickstart]]
-    * [[User Guide|v3.3/User Guide]]
-    * [[Troubleshooting|v3.3/Troubleshooting]]
-    * Reference
-        * **[[Configuration|v3.3/Configuration]]**
-        * [[Output|v3.3/Output]]
-        * **[[Custom Storage Driver Plugin|v3.3 Custom Storage Driver]]**
-        * [[Dependencies|v3.3 Dependencies]]
-    * Design
-        * [[Architecture|v3.3/Architecture]]
-        * [[CLI|v3.3/CLI]]
-        * [[Components|v3.3/Components]]
-        * [[Copy Mode|v3.3/Copy Mode]]
-        * [[Multipart Upload|v3.3/Multipart Upload]]
-        * [[Byte Ranges Read and Update|v3.3/Byte Ranges Read and Update]]
-        * [[Chain Operations|v3.3/Chain Operations]]
-        * [[Intermediate Statistics|v3.3/Intermediate Statistics]]
-        * [[Mixed and Weighted Load|v3.3/Mixed and Weighted Load]]
-        * **[[Multiuser Load Case|v3.3 Multiuser Load Case]]**
-* [[v3.2|v3.2/Overview]] - Current
-    * [[Quickstart|v3.2/Quickstart]]
-    * [[User Guide|v3.2/User Guide]]
-    * [[Troubleshooting|v3.2/Troubleshooting]]
-    * Reference
-        * [[Configuration|v3.2/Configuration]]
-        * [[Output|v3.2/Output]]
-    * Design
-        * [[Architecture|v3.2/Architecture]]
-        * [[CLI|v3.2/CLI]]
-        * [[Components|v3.2/Components]]
-        * [[I/O Path|v3.2 IO Path]]
-        * [[Copy Mode|v3.2/Copy Mode]]
-        * [[Multipart Upload|v3.2/Multipart Upload]]
-        * **[[Byte Ranges Read and Update|v3.2/Byte Ranges Read and Update]]**
-        * [[Chain Operations|v3.2/Chain Operations]]
-        * **[[Intermediate Statistics|v3.2/Intermediate Statistics]]**
-        * **[[Mixed and Weighted Load|v3.2/Mixed and Weighted Load]]**
+        * **[[Multiuser Load Case|v3.4 Multiuser Load Case]]**
+* [[v3.3|v3.3 Overview]] - Cancelled
+* [[v3.2|v3.2/Overview]] - Archived
 * [[v3.1|v3.1/Overview]] - Archived
 * [[v3.0|v3.0/Overview]] - Archived
 * [v2.x](http://emc-mongoose.github.io/mongoose) - Discontinued
