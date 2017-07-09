@@ -6,7 +6,7 @@
 
 * [[v3.5|v3.5 Overview]] - Development
     * [[Quickstart|v3.5 Quickstart]]
-    * [[User Guide|v3.5 User Guide]]
+    * **[[User Guide|v3.5 User Guide]]**
     * [[Troubleshooting|v3.5 Troubleshooting]]
     * Reference
         * **[[Configuration|v3.5 Configuration]]**
