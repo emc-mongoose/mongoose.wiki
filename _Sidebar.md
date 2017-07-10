@@ -10,6 +10,7 @@
     * [[Troubleshooting|v3.5 Troubleshooting]]
     * Reference
         * **[[Configuration|v3.5 Configuration]]**
+        * **[[Scenarios|v3.5 Scenarios]]**
         * **[[Output|v3.5 Output]]**
         * **[[Management API|v3.5 Management API]]**
         * **[[Monitoring API|v3.5 Monitoring API]]**
