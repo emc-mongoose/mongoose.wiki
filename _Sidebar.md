@@ -24,10 +24,7 @@
         * [[Byte Ranges Read and Update|v3.5 Byte Ranges Read and Update]]
         * [[Copy Mode|v3.5 Copy Mode]]
         * [[Multipart Upload|v3.5 Multipart Upload]]
-        * [[Chain Operations|v3.5 Chain Operations]]
         * [[Intermediate Statistics|v3.5 Intermediate Statistics]]
-        * [[Mixed and Weighted Load|v3.5 Mixed and Weighted Load]]
-        * [[Multiuser Load Case|v3.5 Multiuser Load Case]]
 * [[v3.4|v3.4 Overview]] - Current
     * [[Quickstart|v3.4 Quickstart]]
     * [[User Guide|v3.4 User Guide]]
