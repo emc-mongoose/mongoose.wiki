@@ -45,6 +45,10 @@
 * **[[User Guide|v3.5 User Guide]]**
 * [[Troubleshooting|v3.5 Troubleshooting]]
 * Reference
+    * API
+        * [[Custom Storage Driver|v3.5 Custom Storage Driver]]
+        * [[Management|v3.5 Management API]]
+        * [[Monitoring|v3.5 Monitoring API]]
     * Input
         * [[CLI|v3.5 CLI]]
         * **[[Configuration|v3.5 Configuration]]**
@@ -52,10 +56,8 @@
     * Output
         * [[General|v3.5 General Output]]
         * [[Metrics|v3.5 Metrics Output]]
-    * **[[Management API|v3.5 Management API]]**
     * [[Components|v3.5 Components]]
     * [[Dependencies|v3.5 Dependencies]]
-    * [[Custom Storage Driver Plugin|v3.5 Custom Storage Driver]]
     * **[[Docker|v3.5 Docker]]**
 * Design
     * [[Architecture|v3.5 Architecture]]
@@ -64,7 +66,7 @@
     * [[Copy Mode|v3.5 Copy Mode]]
     * [[Multipart Upload|v3.5 Multipart Upload]]
     
-### Future - Event Horizon
+### Future
 * Design
     * [[Web GUI|Future Web GUI]]
     * [[Query|Future Query]]
