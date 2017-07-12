@@ -17,17 +17,17 @@
             * [[General|v3.5 General Output]]
             * [[Metrics|v3.5 Metrics Output]]
         * **[[Management API|v3.5 Management API]]**
-        * **[[Monitoring API|v3.5 Monitoring API]]**
-        * [[Custom Storage Driver Plugin|v3.5 Custom Storage Driver]]
+        * [[Components|v3.5 Components]]
         * [[Dependencies|v3.5 Dependencies]]
+        * [[Custom Storage Driver Plugin|v3.5 Custom Storage Driver]]
         * **[[Docker|v3.5 Docker]]**
     * Design
         * [[Architecture|v3.5 Architecture]]
-        * [[Components|v3.5 Components]]
         * [[Data Reentrancy|v3.5 Data Reentrancy]]
         * [[Byte Ranges Read and Update|v3.5 Byte Ranges Read and Update]]
         * [[Copy Mode|v3.5 Copy Mode]]
         * [[Multipart Upload|v3.5 Multipart Upload]]
+
 * [[v3.4|v3.4 Overview]] - Current
     * [[Quickstart|v3.4 Quickstart]]
     * [[User Guide|v3.4 User Guide]]
@@ -49,6 +49,7 @@
         * **[[Intermediate Statistics|v3.4 Intermediate Statistics]]**
         * [[Mixed and Weighted Load|v3.4 Mixed and Weighted Load]]
         * **[[Multiuser Load Case|v3.4 Multiuser Load Case]]**
+
 * [[v3.3|v3.3 Overview]] - Cancelled
 * [[v3.2|v3.2/Overview]] - Archived
 * [[v3.1|v3.1/Overview]] - Archived
