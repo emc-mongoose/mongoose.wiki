@@ -3,7 +3,7 @@
 * [[License|License]]
 
 # Documentation
-[[v3.4|v3.4 Overview]] - Current
+* [[Overview|v3.4 Overview]] 
 * [[Quickstart|v3.4 Quickstart]]
 * [[User Guide|v3.4 User Guide]]
 * [[Troubleshooting|v3.4 Troubleshooting]]
