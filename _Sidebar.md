@@ -9,22 +9,25 @@
     * **[[User Guide|v3.5 User Guide]]**
     * [[Troubleshooting|v3.5 Troubleshooting]]
     * Reference
-        * **[[Configuration|v3.5 Configuration]]**
-        * **[[Scenarios|v3.5 Scenarios]]**
-        * **[[Output|v3.5 Output]]**
+        * Input
+            * [[CLI|v3.5 CLI]]
+            * **[[Configuration|v3.5 Configuration]]**
+            * **[[Scenarios|v3.5 Scenarios]]**
+        * Output
+            * [[General|v3.5 General Output]]
+            * [[Metrics|v3.5 Metrics Output]]
         * **[[Management API|v3.5 Management API]]**
         * **[[Monitoring API|v3.5 Monitoring API]]**
         * [[Custom Storage Driver Plugin|v3.5 Custom Storage Driver]]
         * [[Dependencies|v3.5 Dependencies]]
+        * **[[Docker|v3.5 Docker]]**
     * Design
         * [[Architecture|v3.5 Architecture]]
-        * [[CLI|v3.5 CLI]]
         * [[Components|v3.5 Components]]
         * [[Data Reentrancy|v3.5 Data Reentrancy]]
         * [[Byte Ranges Read and Update|v3.5 Byte Ranges Read and Update]]
         * [[Copy Mode|v3.5 Copy Mode]]
         * [[Multipart Upload|v3.5 Multipart Upload]]
-        * [[Intermediate Statistics|v3.5 Intermediate Statistics]]
 * [[v3.4|v3.4 Overview]] - Current
     * [[Quickstart|v3.4 Quickstart]]
     * [[User Guide|v3.4 User Guide]]
