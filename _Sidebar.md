@@ -86,4 +86,4 @@
 # Links
 * [Downloads](https://github.com/emc-mongoose/mongoose/releases)
 * [Travis CI](https://travis-ci.org/emc-mongoose/mongoose)
-* [Docker Hub](https://hub.docker.com/r/akurilov/mongoose)
+* [Docker Hub](https://hub.docker.com/r/emcmongoose/mongoose)
