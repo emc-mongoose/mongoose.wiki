@@ -40,21 +40,21 @@ go to its source file and find the code block like below:
 public class ChainLoadStepTest
 extends EnvConfiguredScenarioTestBase {
 
-	...
+    ...
 
-	static {
-		EXCLUDE_PARAMS.put(KEY_ENV_STORAGE_DRIVER_CONCURRENCY, Arrays.asList(1, 1000));
-		EXCLUDE_PARAMS.put(
-			KEY_ENV_ITEM_DATA_SIZE,
-			Arrays.asList(
-				new SizeInBytes(0), new SizeInBytes("1MB"), new SizeInBytes("100MB"),
-				new SizeInBytes("10GB")
-			)
-		);
-		...
-	}
+    static {
+        EXCLUDE_PARAMS.put(KEY_ENV_STORAGE_DRIVER_CONCURRENCY, Arrays.asList(1, 1000));
+        EXCLUDE_PARAMS.put(
+            KEY_ENV_ITEM_DATA_SIZE,
+            Arrays.asList(
+                new SizeInBytes(0), new SizeInBytes("1MB"), new SizeInBytes("100MB"),
+                new SizeInBytes("10GB")
+            )
+        );
+        ...
+    }
 
-	...
+    ...
 ```
 
 The system test `ChainLoadStepTest` is excluded for the concurrency
