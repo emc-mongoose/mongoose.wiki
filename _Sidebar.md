@@ -29,8 +29,6 @@
 
 ## Notes 
 * [[Issue Reporting|Issue Reporting]]
-* [[Build|Build]]
-* [[Debug|Debug]]
 * [[Code Branches|Code Branches]]
 * [[Code Style|Code Style]]
 * [[Testing|Testing]]
