@@ -33,9 +33,7 @@
 * [[Debug|Debug]]
 * [[Code Branches|Code Branches]]
 * [[Code Style|Code Style]]
-* Testing
-    * [[Functional|Functional Testing]]
-    * [[Performance|Performance Testing]]
+* [[Testing|Testing]]
 
 ## Versions
 

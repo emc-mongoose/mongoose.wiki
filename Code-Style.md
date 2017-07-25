@@ -8,8 +8,7 @@ nextSubTask = new BasicPartialMutableDataIoTask<>(
 ```
 
 * If something may be declared as *final* it should be declared as *final*
-* The sole class implementing the interface X usually has a name BasicX
-* Take care about the performance:
+* Take care about the performance in the critical places:
   * Avoid *frequent* objects instantiation
   * Avoid unnecessary *frequent* allocation
   * Avoid *frequent* method calls if possible
