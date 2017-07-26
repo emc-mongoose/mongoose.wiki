@@ -29,13 +29,9 @@
 
 ## Notes 
 * [[Issue Reporting|Issue Reporting]]
-* [[Build|Build]]
-* [[Debug|Debug]]
 * [[Code Branches|Code Branches]]
 * [[Code Style|Code Style]]
-* Testing
-    * [[Functional|Functional Testing]]
-    * [[Performance|Performance Testing]]
+* [[Testing|Testing]]
 
 ## Versions
 
@@ -62,6 +58,7 @@
 * Design
     * [[Architecture|v3.5 Architecture]]
     * **[[Concurrency Model|v3.5 Concurrency Model]]**
+    * **[[Recycle Mode|v3.5 Recycle Mode]]**
     * [[Data Reentrancy|v3.5 Data Reentrancy]]
     * [[Byte Ranges Read and Update|v3.5 Byte Ranges Read and Update]]
     * [[Copy Mode|v3.5 Copy Mode]]

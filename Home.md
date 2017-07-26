@@ -1,14 +1,18 @@
 # Mongoose
 
 ## Description
-Mongoose is a high-load storage performance testing automation tool.
 
-The Mongoose Load Engine is capable to work with:
+Mongoose is a storage performance testing tool.
 
-* A million of concurrent connections
-* A million of operations per second
-* A million of items which may be processed multiple times in the circular load mode
-* A million of items which may be stored in the storage mock
+It is designed to be used for:
+* [Load Testing](https://en.wikipedia.org/wiki/Load_testing)
+* [Stress Testing](https://en.wikipedia.org/wiki/Stress_testing)
+* [Soak/Longevity/Endurance Testing](https://en.wikipedia.org/wiki/Soak_testing)
+* [Volume Testing](https://en.wikipedia.org/wiki/Volume_testing)
+* [Smoke](https://en.wikipedia.org/wiki/Smoke_testing_(software))/[Sanity](https://en.wikipedia.org/wiki/Sanity_check) Testing]
+
+Mongoose is able to sustain millions of concurrent connections and
+millions of operations per second.
 
 Basically, Mongoose may be started very simply:
 ```bash
@@ -21,8 +25,8 @@ java -jar mongoose.jar
 
 1. **[[Configuration|v3.4 User Guide#1-configuration]]**
 
-    Mongoose has rich configuration subsystem. It supports mapping to provide a backward
-    compatibility and the [[parametrization|v3.4 User Guide#v3.4-User-Guide#13-parameterized-configuration]].
+    Mongoose has rich configuration subsystem supporting the
+    [[parametrization|v3.4 User Guide#v3.4-User-Guide#13-parameterized-configuration]].
 
 2. **[[Items|v3.4 User Guide#2-items]]**
 
@@ -39,25 +43,24 @@ java -jar mongoose.jar
 
     Different data may be used to perform a load on a storage. By default Mongoose uses random,
     uncompressible data. An user may supply
-    [[custom data source|v3.4 User Guide#32-payload-from-the-external file]] instead. 
+    [[custom data input|v3.4 User Guide#32-payload-from-the-external file]] instead.
 
 4. **[[Concurrency|v3.4 User Guide#4-concurrency]]**
 
     In contradiction to all other comparable performance testing software, Mongoose doesn't use the 
-    threads to set up a specified concurrency level. This allows to use very high concurrency (up to
-    **1 million** of simultaneous connections/open files) easily.
+    threads to set up a specified concurrency level. This allows to use unlimited concurrency levels easily.
 
-5. **[[Circularity|v3.4 User Guide#5-circularity]]**
+5. **[[Recycle Mode|v3.4 User Guide#5-circularity]]**
 
-    The so called *circularity* feature allows to use the limited amount of *items* for an unlimited 
+    The so called *recycling* feature allows to use the limited amount of *items* for an unlimited
     test run/load job by reusing these items again and again (circularly).
 
 6. **[[Test Steps|v3.4 User Guide#6-test-steps]]**
 
     A *test step* is an unit of a test run with its own configuration and metrics reporting.
     
-    An user is able to [["name" a test step|v3.4-User-Guide#61-test-steps-naming]] and
-    [[limit it using one of available constraints|v3.4-User-Guide#62-load-jobs-limitation.
+    An user is able to configure and [[identify a test step|v3.4-User-Guide#61-test-steps-naming]] and
+    [[limit it using one of available constraints|v3.4-User-Guide#62-test-steps-limitation.
 
 7. **[[Metrics Reporting|v3.4 User Guide#7-metrics-reporting]]**
 
