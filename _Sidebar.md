@@ -36,23 +36,22 @@
 ## Versions
 
 ### Next
-* [[Overview|v3.5 Overview]]
 * [[Quickstart|v3.5 Quickstart]]
 * **[[User Guide|v3.5 User Guide]]**
 * [[Troubleshooting|v3.5 Troubleshooting]]
 * Reference
     * API
         * [[Custom Storage Driver|v3.5 Custom Storage Driver]]
-        * [[Management|v3.5 Management API]]
-        * [[Monitoring|v3.5 Monitoring API]]
+        * **[[Management|v3.5 Management API]]**
+        * **[[Monitoring|v3.5 Monitoring API]]**
     * Input
         * [[CLI|v3.5 CLI]]
         * **[[Configuration|v3.5 Configuration]]**
         * **[[Scenarios|v3.5 Scenarios]]**
     * Output
         * [[General|v3.5 General Output]]
-        * [[Metrics|v3.5 Metrics Output]]
-    * [[Components|v3.5 Components]]
+        * **[[Metrics|v3.5 Metrics Output]]**
+    * **[[Components|v3.5 Components]]**
     * [[Dependencies|v3.5 Dependencies]]
     * **[[Docker|v3.5 Docker]]**
 * Design
@@ -63,7 +62,7 @@
     * [[Byte Ranges Read and Update|v3.5 Byte Ranges Read and Update]]
     * [[Copy Mode|v3.5 Copy Mode]]
     * [[Multipart Upload|v3.5 Multipart Upload]]
-    
+
 ### Future
 * Design
     * [[Web GUI|Future Web GUI]]
