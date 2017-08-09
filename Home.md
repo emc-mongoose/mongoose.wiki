@@ -9,7 +9,7 @@ It is designed to be used for:
 * [Stress Testing](https://en.wikipedia.org/wiki/Stress_testing)
 * [Soak/Longevity/Endurance Testing](https://en.wikipedia.org/wiki/Soak_testing)
 * [Volume Testing](https://en.wikipedia.org/wiki/Volume_testing)
-* [Smoke](https://en.wikipedia.org/wiki/Smoke_testing_(software))/[Sanity](https://en.wikipedia.org/wiki/Sanity_check) Testing]
+* [Smoke](https://en.wikipedia.org/wiki/Smoke_testing_(software))/[Sanity](https://en.wikipedia.org/wiki/Sanity_check) Testing
 
 Mongoose is able to sustain millions of concurrent connections and
 millions of operations per second.
@@ -125,15 +125,15 @@ java -jar mongoose.jar
 
 ## Documentation
 
-*[[Mongoose v3.5.0|v3.5 Overview]]*
+*[[Mongoose v3.5|v3.5 Overview]]*
 
-**[[Mongoose v3.4.0|v3.4/Overview]]**
+**[[Mongoose v3.4|v3.4/Overview]]**
 
-[[Mongoose v3.3.0|v3.3 Overview]]
+[[Mongoose v3.3|v3.3 Overview]]
 
-[[Mongoose v3.1.0|v3.1/Overview]]
+[[Mongoose v3.1|v3.1/Overview]]
 
-[[Mongoose v3.0.5|v3.0/Overview]]
+[[Mongoose v3.0|v3.0/Overview]]
 
 [Mongoose v2.x.x](http://emc-mongoose.github.io/mongoose)
 
