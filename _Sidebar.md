@@ -42,7 +42,6 @@
 * Reference
     * API
         * [[Custom Storage Driver|v3.5 Custom Storage Driver]]
-        * **[[Management|v3.5 Management API]]**
         * **[[Monitoring|v3.5 Monitoring API]]**
     * Input
         * [[CLI|v3.5 CLI]]

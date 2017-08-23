@@ -9,7 +9,7 @@ It is designed to be used for:
 * [Stress Testing](https://en.wikipedia.org/wiki/Stress_testing)
 * [Soak/Longevity/Endurance Testing](https://en.wikipedia.org/wiki/Soak_testing)
 * [Volume Testing](https://en.wikipedia.org/wiki/Volume_testing)
-* [Smoke](https://en.wikipedia.org/wiki/Smoke_testing_(software))/[Sanity](https://en.wikipedia.org/wiki/Sanity_check) Testing]
+* [Smoke](https://en.wikipedia.org/wiki/Smoke_testing_(software))/[Sanity](https://en.wikipedia.org/wiki/Sanity_check) Testing
 
 Mongoose is able to sustain millions of concurrent connections and
 millions of operations per second.
