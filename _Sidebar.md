@@ -60,7 +60,7 @@
     * **[[Recycle Mode|v3.5 Recycle Mode]]**
     * [[Data Reentrancy|v3.5 Data Reentrancy]]
     * [[Byte Ranges Read and Update|v3.5 Byte Ranges Read and Update]]
-    * [[Copy Mode|v3.5 Copy Mode]]
+    * **[[Copy Mode|v3.5 Copy Mode]]**
     * [[Multipart Upload|v3.5 Multipart Upload]]
 
 ### Future
