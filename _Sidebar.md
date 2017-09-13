@@ -54,6 +54,7 @@
     * **[[Components|v3.5 Components]]**
     * [[Dependencies|v3.5 Dependencies]]
     * **[[Docker|v3.5 Docker]]**
+    * **[[Performance|v3.5 Performance]]**
 * Design
     * [[Architecture|v3.5 Architecture]]
     * **[[Concurrency Model|v3.5 Concurrency Model]]**
