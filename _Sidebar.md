@@ -35,7 +35,7 @@
 
 ## Versions
 
-### Next
+### v3.5
 * **[[Overview|v3.5 Overview]]**
 * [[Quickstart|v3.5 Quickstart]]
 * **[[User Guide|v3.5 User Guide]]**
@@ -63,6 +63,36 @@
     * [[Byte Ranges Read and Update|v3.5 Byte Ranges Read and Update]]
     * **[[Copy Mode|v3.5 Copy Mode]]**
     * [[Multipart Upload|v3.5 Multipart Upload]]
+
+### Next
+
+* **[[Overview|v4.0 Overview]]**
+* [[Quickstart|v4.0 Quickstart]]
+* **[[User Guide|v4.0 User Guide]]**
+* [[Troubleshooting|v4.0 Troubleshooting]]
+* Reference
+    * API
+        * [[Custom Storage Driver|v4.0 Custom Storage Driver]]
+            * [[Monitoring|v4.0 Monitoring API]]
+        * Input
+            * [[CLI|v4.0 CLI]]
+            * **[[Configuration|v4.0 Configuration]]**
+            * **[[Scenarios|v4.0 Scenarios]]**
+        * Output
+            * [[General|v4.0 General Output]]
+            * [[Metrics|v4.0 Metrics Output]]
+        * **[[Components|v4.0 Components]]**
+        * [[Dependencies|v4.0 Dependencies]]
+        * [[Docker|v4.0 Docker]]
+        * **[[Performance|v4.0 Performance]]**
+    * Design
+        * [[Architecture|v4.0 Architecture]]
+        * [[Concurrency Model|v4.0 Concurrency Model]]
+        * [[Recycle Mode|v4.0 Recycle Mode]]
+        * [[Data Reentrancy|v4.0 Data Reentrancy]]
+        * [[Byte Ranges Read and Update|v4.0 Byte Ranges Read and Update]]
+        * [[Copy Mode|v4.0 Copy Mode]]
+        * [[Multipart Upload|v4.0 Multipart Upload]]
 
 ### Future
 * Design
