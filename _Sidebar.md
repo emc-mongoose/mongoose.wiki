@@ -72,8 +72,8 @@
 * [[Troubleshooting|v4.0 Troubleshooting]]
 * Reference
     * API
-        * [[Custom Storage Driver|v4.0 Custom Storage Driver]]
-            * [[Monitoring|v4.0 Monitoring API]]
+        * **[[Custom Extensions|v4.0 Custom Extensions]]
+        * [[Monitoring|v4.0 Monitoring API]]
         * Input
             * [[CLI|v4.0 CLI]]
             * **[[Configuration|v4.0 Configuration]]**
