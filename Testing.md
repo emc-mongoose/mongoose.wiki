@@ -14,7 +14,7 @@ The system tests use the [JUnit parameterization](https://github.com/junit-team/
 
 | Parameter Name | Acceptable Values                      | Values Meaning
 |----------------|----------------------------------------|----------------
-| STORAGE_TYPE   | amzs3, atmos, emcs3, fs, swift        | (the same)
+| STORAGE_TYPE   | s3, atmos, emcs3, fs, swift        | (the same)
 | DRIVER_COUNT   | local, distributed                     | 1, 2
 | CONCURRENCY    | unlimited, single, small, medium, high | 0, 1, 10, 100, 1000
 | ITEM_SIZE      | empty, small, medium, large, huge      | 0, 10KB, 1MB, 100MB, 10GB
@@ -23,7 +23,7 @@ To run the system tests for the particular case use the commands like
 below:
 
 ```bash
-export STORAGE_TYPE=amzs3
+export STORAGE_TYPE=s3
 export DRIVER_COUNT=distributed
 export CONCURRENCY=medium
 export ITEM_SIZE=large
