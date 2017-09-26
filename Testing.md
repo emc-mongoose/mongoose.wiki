@@ -64,8 +64,8 @@ docker build \
 ```bash
 docker build \
     --build-arg MONGOOSE_VERSION=next \
-    -f docker/Dockerfile.storage-scripting-jython \
-    -t emcmongoose/mongoose-storage-scripting-jython:next \
+    -f docker/Dockerfile.scripting-jython \
+    -t emcmongoose/mongoose-scripting-jython:next \
     .
 ```
 
