@@ -27,10 +27,60 @@ export STORAGE_TYPE=s3
 export DRIVER_COUNT=distributed
 export CONCURRENCY=medium
 export ITEM_SIZE=large
-./gradlew clean :tests:perf:test
+./gradlew -Dtest.single=ChainLoadStepTest clean :tests:system:test
 ```
 
 Note that some system tests will not run for some parameter values. The acceptable parameter values are declared explicitly in the `.travis.yml` file.
+
+#### Containerized Tests
+
+Since v4.0.0 there are the containerized system tests are introduced.
+To run such test locally it's necessary to prepare 4 testing Docker
+images manually:
+
+```bash
+docker build \
+    -f docker/Dockerfile \
+    -t emcmongoose/mongoose:next \
+    .
+```
+
+```bash
+docker build \
+    --build-arg MONGOOSE_VERSION=next \
+    -f docker/Dockerfile.storage-driver-service \
+    -t emcmongoose/mongoose-storage-driver-service:next \
+    .
+```
+
+```bash
+docker build \
+    --build-arg MONGOOSE_VERSION=next \
+    -f docker/Dockerfile.scripting-groovy \
+    -t emcmongoose/mongoose-scripting-groovy:next \
+    .
+```
+
+```bash
+docker build \
+    --build-arg MONGOOSE_VERSION=next \
+    -f docker/Dockerfile.storage-scripting-jython \
+    -t emcmongoose/mongoose-storage-scripting-jython:next \
+    .
+```
+
+Also it's necessary to supply the testing image version to the system
+test via environment variable `MONGOOSE_IMAGE_VERSION`:
+
+```bash
+export MONGOOSE_IMAGE_VERSION
+export STORAGE_TYPE=atmos
+export DRIVER_COUNT=distributed
+export CONCURRENCY=medium
+export ITEM_SIZE=small
+./gradlew -Dtest.single=CreateNoLimitTest clean :tests:system:test
+```
+
 
 ## Component Tests
 
