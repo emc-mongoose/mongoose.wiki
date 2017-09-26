@@ -73,7 +73,7 @@ Also it's necessary to supply the testing image version to the system
 test via environment variable `MONGOOSE_IMAGE_VERSION`:
 
 ```bash
-export MONGOOSE_IMAGE_VERSION
+export MONGOOSE_IMAGE_VERSION=next
 export STORAGE_TYPE=atmos
 export DRIVER_COUNT=distributed
 export CONCURRENCY=medium
