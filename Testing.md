@@ -70,10 +70,10 @@ docker build \
 ```
 
 Also it's necessary to supply the testing image version to the system
-test via environment variable `MONGOOSE_IMAGE_VERSION`:
+test via environment variable `MONGOOSE_VERSION`:
 
 ```bash
-export MONGOOSE_IMAGE_VERSION=next
+export MONGOOSE_VERSION=next
 export STORAGE_TYPE=atmos
 export DRIVER_COUNT=distributed
 export CONCURRENCY=medium
