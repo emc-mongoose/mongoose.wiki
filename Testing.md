@@ -48,7 +48,7 @@ docker push emcmongoose/mongoose:testing
 
 ```bash
 docker build \
-    --build-arg MONGOOSE_VERSION=next \
+    --build-arg MONGOOSE_VERSION=testing \
     -f docker/Dockerfile.storage-driver-service \
     -t emcmongoose/mongoose-storage-driver-service:testing \
     .
@@ -57,7 +57,7 @@ docker push emcmongoose/mongoose-storage-driver-service:testing
 
 ```bash
 docker build \
-    --build-arg MONGOOSE_VERSION=next \
+    --build-arg MONGOOSE_VERSION=testing \
     -f docker/Dockerfile.scripting-groovy \
     -t emcmongoose/mongoose-scripting-groovy:testing \
     .
@@ -66,7 +66,7 @@ docker push emcmongoose/mongoose-scripting-groovy:testing
 
 ```bash
 docker build \
-    --build-arg MONGOOSE_VERSION=next \
+    --build-arg MONGOOSE_VERSION=testing \
     -f docker/Dockerfile.scripting-jython \
     -t emcmongoose/mongoose-scripting-jython:testing \
     .
