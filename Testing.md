@@ -41,46 +41,49 @@ images manually:
 ```bash
 docker build \
     -f docker/Dockerfile \
-    -t emcmongoose/mongoose:next \
+    -t emcmongoose/mongoose:testing \
     .
+docker push emcmongoose/mongoose:testing
 ```
 
 ```bash
 docker build \
     --build-arg MONGOOSE_VERSION=next \
     -f docker/Dockerfile.storage-driver-service \
-    -t emcmongoose/mongoose-storage-driver-service:next \
+    -t emcmongoose/mongoose-storage-driver-service:testing \
     .
+docker push emcmongoose/mongoose-storage-driver-service:testing
 ```
 
 ```bash
 docker build \
     --build-arg MONGOOSE_VERSION=next \
     -f docker/Dockerfile.scripting-groovy \
-    -t emcmongoose/mongoose-scripting-groovy:next \
+    -t emcmongoose/mongoose-scripting-groovy:testing \
     .
+docker push emcmongoose/mongoose-scripting-groovy:testing
 ```
 
 ```bash
 docker build \
     --build-arg MONGOOSE_VERSION=next \
     -f docker/Dockerfile.scripting-jython \
-    -t emcmongoose/mongoose-scripting-jython:next \
+    -t emcmongoose/mongoose-scripting-jython:testing \
     .
+docker push emcmongoose/mongoose-scripting-jython:testing
 ```
 
 Also it's necessary to supply the testing image version to the system
 test via environment variable `MONGOOSE_VERSION`:
 
 ```bash
-export MONGOOSE_VERSION=next
+export MONGOOSE_VERSION=testing
 export STORAGE_TYPE=atmos
 export DRIVER_COUNT=distributed
 export CONCURRENCY=medium
 export ITEM_SIZE=small
 ./gradlew -Dtest.single=CreateNoLimitTest clean :tests:system:test
 ```
-
 
 ## Component Tests
 
