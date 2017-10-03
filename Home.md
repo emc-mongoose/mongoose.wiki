@@ -125,9 +125,11 @@ java -jar mongoose.jar
 
 ## Documentation
 
-*[[Mongoose v3.5|v3.5 Overview]]*
+*[[Mongoose v4.0|v4.0 Overview]]*
 
-**[[Mongoose v3.4|v3.4/Overview]]**
+**[[Mongoose v3.5|v3.5 Overview]]**
+
+[[Mongoose v3.4|v3.4/Overview]]
 
 [[Mongoose v3.3|v3.3 Overview]]
 

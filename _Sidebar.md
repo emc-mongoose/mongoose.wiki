@@ -3,39 +3,6 @@
 * [[License|License]]
 
 # Documentation
-* [[Overview|v3.4 Overview]] 
-* [[Quickstart|v3.4 Quickstart]]
-* [[User Guide|v3.4 User Guide]]
-* [[Troubleshooting|v3.4 Troubleshooting]]
-* Reference
-    * **[[Configuration|v3.4 Configuration]]**
-    * **[[Output|v3.4 Output]]**
-    * **[[Custom Storage Driver Plugin|v3.4 Custom Storage Driver]]**
-    * [[Dependencies|v3.4 Dependencies]]
-* Design
-    * **[[Architecture|v3.4 Architecture]]**
-    * [[CLI|v3.4 CLI]]
-    * [[Components|v3.4 Components]]
-    * [[Data Reentrancy|v3.4 Data Reentrancy]]
-    * [[Byte Ranges Read and Update|v3.4 Byte Ranges Read and Update]]
-    * [[Copy Mode|v3.4 Copy Mode]]
-    * **[[Multipart Upload|v3.4 Multipart Upload]]**
-    * [[Chain Operations|v3.4 Chain Operations]]
-    * **[[Intermediate Statistics|v3.4 Intermediate Statistics]]**
-    * [[Mixed and Weighted Load|v3.4 Mixed and Weighted Load]]
-    * **[[Multiuser Load Case|v3.4 Multiuser Load Case]]**
-    
-# Development
-
-## Notes 
-* [[Issue Reporting|Issue Reporting]]
-* [[Code Branches|Code Branches]]
-* [[Code Style|Code Style]]
-* [[Testing|Testing]]
-
-## Versions
-
-### v3.5
 * **[[Overview|v3.5 Overview]]**
 * [[Quickstart|v3.5 Quickstart]]
 * **[[User Guide|v3.5 User Guide]]**
@@ -63,6 +30,16 @@
     * [[Byte Ranges Read and Update|v3.5 Byte Ranges Read and Update]]
     * **[[Copy Mode|v3.5 Copy Mode]]**
     * [[Multipart Upload|v3.5 Multipart Upload]]
+
+# Development
+
+## Notes 
+* [[Issue Reporting|Issue Reporting]]
+* [[Code Branches|Code Branches]]
+* [[Code Style|Code Style]]
+* [[Testing|Testing]]
+
+## Versions
 
 ### Next
 
@@ -103,10 +80,11 @@
     * [[Distributed Mode|Future Distributed Mode]]
 
 ### Archive
+* [[v3.4|v3.4 Overview]] - Released
 * [[v3.3|v3.3 Overview]] - Cancelled
-* [[v3.2|v3.2/Overview]] - Released
-* [[v3.1|v3.1/Overview]] - Released
-* [[v3.0|v3.0/Overview]] - Released
+* [[v3.2|v3.2 Overview]] - Released
+* [[v3.1|v3.1 Overview]] - Released
+* [[v3.0|v3.0 Overview]] - Released
 * [v2.x](http://emc-mongoose.github.io/mongoose) - Discontinued
 * v1.x - Discontinued
     * [[Overview|v1.x/Overview]]
