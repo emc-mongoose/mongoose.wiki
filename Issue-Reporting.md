@@ -28,11 +28,13 @@ When reporting a bug make sure the ticket contains the following info:
 1. Introduction
 
    **Mandatory for a requester**
+
    Purpose. Which particular problem should be solved with Mongoose?
 
 2. Requirements
 
    **Mandatory for a requester**
+
    The list of the **functional** requirements. The list should be
    numbered in order to make it easy to refer to the particular
    requirements item.
@@ -40,6 +42,7 @@ When reporting a bug make sure the ticket contains the following info:
 3. Limitations
 
    *Optional for a requester*
+
    List of limitations.
 
 4. Proposal
@@ -47,6 +50,7 @@ When reporting a bug make sure the ticket contains the following info:
     1. Design
 
        *Optional for a requester*
+
        Describe the possible way to get the required functionality
        working.
 
@@ -55,11 +59,13 @@ When reporting a bug make sure the ticket contains the following info:
        1. Configuration
 
           **Mandatory for a requester**
+
           Describe the possible new configuration options involved.
 
        2. Other Input
 
           *Optional for a requester*
+
           Any other input required. Scenarios, external files, etc.
           Optional for a requester.
 
@@ -75,7 +81,7 @@ When reporting a bug make sure the ticket contains the following info:
 
        3. Other Output
 
-          Optional for a requester.
+          *Optional for a requester*
 
 ## Implementation Lifecycle
 
