@@ -13,7 +13,7 @@ compatibility:
 
 1. Ensure all tests are OK
 2. Ensure the new version documentation is ready
-3. Create the corresponding version branch `release-vX.Y.Z` and
+3. Create the corresponding version branch `release-v<X>.<Y>.<Z>` and
    set the version in the configuration to <X>.<Y>.<Z>
 4. Share the testing build with QE and repeat this step until the
    qualification is OK
