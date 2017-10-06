@@ -39,6 +39,18 @@ When reporting a bug make sure the ticket contains the following info:
    numbered in order to make it easy to refer to the particular
    requirements item.
 
+   1. Mandatory Requirements
+
+      **Mandatory for a requester**
+
+   2. Additional Requirements
+
+      *Optional for a requester*
+
+   3. Possible Enhancements
+
+      *Optional for a requester*
+
 3. Limitations
 
    *Optional for a requester*
