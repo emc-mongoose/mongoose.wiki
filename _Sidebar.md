@@ -38,6 +38,7 @@
 * [[Code Branches|Code Branches]]
 * [[Code Style|Code Style]]
 * [[Testing|Testing]]
+* [[Releasing|Releasing]]
 
 ## Versions
 

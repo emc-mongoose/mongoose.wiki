@@ -1,4 +1,4 @@
-# Bugs Reporting
+# Defect
 
 When reporting a bug make sure the ticket contains the following info:
 
@@ -21,7 +21,63 @@ When reporting a bug make sure the ticket contains the following info:
 
    *Error message, errors.log output file, etc.*
 
-# New Feature Implementation Lifecycle
+# Feature
+
+## Information Required
+
+1. Introduction
+
+   **Mandatory for a requester**
+   Purpose. Which particular problem should be solved with Mongoose?
+
+2. Requirements
+
+   **Mandatory for a requester**
+   The list of the **functional** requirements. The list should be
+   numbered in order to make it easy to refer to the particular
+   requirements item.
+
+3. Limitations
+
+   *Optional for a requester*
+   List of limitations.
+
+4. Proposal
+
+    1. Design
+
+       *Optional for a requester*
+       Describe the possible way to get the required functionality
+       working.
+
+    3. Input
+
+       1. Configuration
+
+          **Mandatory for a requester**
+          Describe the possible new configuration options involved.
+
+       2. Other Input
+
+          *Optional for a requester*
+          Any other input required. Scenarios, external files, etc.
+          Optional for a requester.
+
+    4. Output
+
+       1. Standard Output
+
+          **Mandatory for a requester**
+
+       2. Log Files
+
+          **Mandatory for a requester**
+
+       3. Other Output
+
+          Optional for a requester.
+
+## Implementation Lifecycle
 
 1. Requested
 2. Requirements Available
