@@ -25,13 +25,13 @@ When reporting a bug make sure the ticket contains the following info:
 
 ## Information Required
 
-1. Introduction
+1. ###Introduction###
 
    **Mandatory for a requester**
 
    Purpose. Which particular problem should be solved with Mongoose?
 
-2. Requirements
+2. ###Requirements###
 
    **Mandatory for a requester**
 
@@ -51,13 +51,13 @@ When reporting a bug make sure the ticket contains the following info:
 
       *Optional for a requester*
 
-3. Limitations
+3. ###Limitations###
 
    *Optional for a requester*
 
    List of limitations.
 
-4. Proposal
+4. ###Proposal###
 
     1. Design
 
