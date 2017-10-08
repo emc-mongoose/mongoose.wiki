@@ -34,6 +34,10 @@ functionality.
 
    Purpose. Which particular problem should be solved with Mongoose?
 
+   1. Links
+
+      The links to the related documents and literature.
+
 2. Requirements
 
    1. Functional
