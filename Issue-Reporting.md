@@ -34,25 +34,41 @@ functionality.
 
    Purpose. Which particular problem should be solved with Mongoose?
 
+   1. Links
+
+      The links to the related documents and literature.
+
 2. Requirements
 
-   **Mandatory for a requester**
-
-   The list of the **functional** requirements. The list should be
-   numbered in order to make it easy to refer to the particular
-   requirements item.
-
-   1. Mandatory Requirements
+   1. Functional
 
       **Mandatory for a requester**
 
-   2. Additional Requirements
+      The list of the **functional** requirements. The list should be
+      numbered in order to make it easy to refer to the particular
+      requirements item.
 
-      *Optional for a requester*
+      1. Mandatory Requirements
 
-   3. Possible Enhancements
+         **Mandatory for a requester**
 
-      *Optional for a requester*
+      2. Additional Requirements
+
+         *Optional for a requester*
+
+      3. Possible Enhancements
+
+         *Optional for a requester*
+
+   2. Performance
+
+      1. Mandatory Requirements
+
+         **Mandatory for a requester**
+
+      2. Additional Requirements
+
+         *Optional for a requester*
 
 3. Limitations
 
