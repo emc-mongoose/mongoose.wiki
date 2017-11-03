@@ -50,7 +50,7 @@
 * [[Troubleshooting|v4.0 Troubleshooting]]
 * Reference
     * API
-        * **[[Custom Extensions|v4.0 Custom Extensions]]**
+        * **[[Extensions|v4.0 Extensions]]**
         * [[Monitoring|v4.0 Monitoring API]]
         * Input
             * [[CLI|v4.0 CLI]]
