@@ -45,12 +45,12 @@
 ### Next
 
 * **[[Overview|v4.0 Overview]]**
-* [[Quickstart|v4.0 Quickstart]]
+* **[[Deployment|v4.0 Deployment]]**
 * **[[User Guide|v4.0 User Guide]]**
 * [[Troubleshooting|v4.0 Troubleshooting]]
 * Reference
     * API
-        * **[[Custom Extensions|v4.0 Custom Extensions]]**
+        * **[[Extensions|v4.0 Extensions]]**
         * [[Monitoring|v4.0 Monitoring API]]
         * Input
             * [[CLI|v4.0 CLI]]
@@ -61,7 +61,6 @@
             * [[Metrics|v4.0 Metrics Output]]
         * **[[Components|v4.0 Components]]**
         * [[Dependencies|v4.0 Dependencies]]
-        * [[Docker|v4.0 Docker]]
         * **[[Performance|v4.0 Performance]]**
     * Design
         * [[Architecture|v4.0 Architecture]]
@@ -81,6 +80,7 @@
     * [[Distributed Mode|Future Distributed Mode]]
 
 ### Archive
+* [[v3.5|v3.5 Overview]] - Released
 * [[v3.4|v3.4 Overview]] - Released
 * [[v3.3|v3.3 Overview]] - Cancelled
 * [[v3.2|v3.2 Overview]] - Released
