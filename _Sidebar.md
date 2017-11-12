@@ -44,34 +44,34 @@
 
 ### Next
 
-* **[[Overview|v4.0 Overview]]**
-* **[[Deployment|v4.0 Deployment]]**
-* **[[User Guide|v4.0 User Guide]]**
-* [[Troubleshooting|v4.0 Troubleshooting]]
+* **[[Overview|v3.6 Overview]]**
+* **[[Deployment|v3.6 Deployment]]**
+* **[[User Guide|v3.6 User Guide]]**
+* [[Troubleshooting|v3.6 Troubleshooting]]
 * Reference
     * API
-        * **[[Extensions|v4.0 Extensions]]**
-        * [[Monitoring|v4.0 Monitoring API]]
+        * **[[Extensions|v3.6 Extensions]]**
+        * [[Monitoring|v3.6 Monitoring API]]
         * Input
-            * [[CLI|v4.0 CLI]]
-            * **[[Configuration|v4.0 Configuration]]**
-            * **[[Scenarios|v4.0 Scenarios]]**
+            * [[CLI|v3.6 CLI]]
+            * **[[Configuration|v3.6 Configuration]]**
+            * **[[Scenarios|v3.6 Scenarios]]**
         * Output
-            * [[General|v4.0 General Output]]
-            * [[Metrics|v4.0 Metrics Output]]
-        * **[[Components|v4.0 Components]]**
-        * [[Dependencies|v4.0 Dependencies]]
-        * **[[Performance|v4.0 Performance]]**
+            * [[General|v3.6 General Output]]
+            * [[Metrics|v3.6 Metrics Output]]
+        * **[[Components|v3.6 Components]]**
+        * [[Dependencies|v3.6 Dependencies]]
+        * **[[Performance|v3.6 Performance]]**
     * Design
-        * [[Architecture|v4.0 Architecture]]
-        * [[Concurrency Model|v4.0 Concurrency Model]]
-        * [[Recycle Mode|v4.0 Recycle Mode]]
-        * [[Data Reentrancy|v4.0 Data Reentrancy]]
-        * [[Byte Ranges Read and Update|v4.0 Byte Ranges Read and Update]]
-        * [[Copy Mode|v4.0 Copy Mode]]
-        * [[Chain Load|v4.0 Chain Load]]
-        * [[Weighted Load|v4.0 Weighted Load]]
-        * [[Multipart Upload|v4.0 Multipart Upload]]
+        * [[Architecture|v3.6 Architecture]]
+        * [[Concurrency Model|v3.6 Concurrency Model]]
+        * [[Recycle Mode|v3.6 Recycle Mode]]
+        * [[Data Reentrancy|v3.6 Data Reentrancy]]
+        * [[Byte Ranges Read and Update|v3.6 Byte Ranges Read and Update]]
+        * [[Copy Mode|v3.6 Copy Mode]]
+        * [[Chain Load|v3.6 Chain Load]]
+        * [[Weighted Load|v3.6 Weighted Load]]
+        * [[Multipart Upload|v3.6 Multipart Upload]]
 
 ### Future
 * Design
