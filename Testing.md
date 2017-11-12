@@ -14,7 +14,7 @@ The system tests use the [JUnit parameterization](https://github.com/junit-team/
 
 | Parameter Name | Acceptable Values                      | Values Meaning
 |----------------|----------------------------------------|----------------
-| STORAGE_TYPE   | s3, atmos, emcs3, fs, swift        | (the same)
+| STORAGE_TYPE   | s3, atmos, emcs3, fs, swift            | (the same)
 | DRIVER_COUNT   | local, distributed                     | 1, 2
 | CONCURRENCY    | unlimited, single, small, medium, high | 0, 1, 10, 100, 1000
 | ITEM_SIZE      | empty, small, medium, large, huge      | 0, 10KB, 1MB, 100MB, 10GB
@@ -34,7 +34,7 @@ Note that some system tests will not run for some parameter values. The acceptab
 
 #### Containerized Tests
 
-Since v4.0.0 there are the containerized system tests are introduced.
+Since v3.6.0 there are the containerized system tests are introduced.
 To run such test locally it's necessary to prepare 4 testing Docker
 images manually:
 
