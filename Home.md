@@ -134,12 +134,12 @@ page for the details.
 
 ## Authors
 
-* Andrey Kurilov
+* [Andrey Kurilov](https://github.com/akurilov)
 
 ## Acknowledgements
 
 * Gennady Eremeev
-* Ilya Kisliakovsky
-* Kirill Gusakov
+* [Ilya Kisliakovsky](https://github.com/kisliakovsky)
+* [Kirill Gusakov](https://github.com/gusakk)
 * Mikhail Danilov
-* Olga Zhavzharova
+* [Olga Zhavzharova](https://github.com/Zhavzharova)
