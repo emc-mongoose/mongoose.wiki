@@ -93,6 +93,6 @@
 * v0.x - Discontinued
 
 # Links
-* [Downloads](https://github.com/emc-mongoose/mongoose/releases)
-* [Travis CI](https://travis-ci.org/emc-mongoose/mongoose)
+* [Downloads](https://github.com/emc-mongoose/mongoose-base/releases)
+* [Travis CI](https://travis-ci.org/emc-mongoose/mongoose-base)
 * [Docker Hub](https://hub.docker.com/r/emcmongoose/mongoose)
