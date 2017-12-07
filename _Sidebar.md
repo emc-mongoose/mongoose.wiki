@@ -54,7 +54,7 @@
         * [[Monitoring|v3.6 Monitoring API]]
         * Input
             * [[CLI|v3.6 CLI]]
-            * **[[Configuration|v3.6 Configuration]]**
+            * [[Configuration|v3.6 Configuration]]
             * **[[Scenarios|v3.6 Scenarios]]**
         * Output
             * [[General|v3.6 General Output]]
