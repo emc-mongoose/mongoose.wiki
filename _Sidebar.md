@@ -44,11 +44,18 @@
 
 ### Next
 
+* Reference
+    * API
+        * **[[Control|v4.0 Control API]]**
+        * **[[Monitoring|v4.0 Monitoring API]]**
+    * Design
+        * **[[Modular Configuration|v4.0 Modular Configuration]]**
+        * **[[Distributed Mode|v4.0 Distributed Mode]]**
+
 ### Future
 * Design
     * [[Web GUI|Future Web GUI]]
     * [[Query|Future Query]]
-    * [[Distributed Mode|Future Distributed Mode]]
 
 ### Archive
 * [[v3.6|v3.6 Overview]] - Released
