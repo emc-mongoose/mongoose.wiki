@@ -46,9 +46,14 @@
 
 * Reference
     * API
+        * **[[Extensions|v4.0 Extensions]]**
         * **[[Control|v4.0 Control API]]**
         * **[[Monitoring|v4.0 Monitoring API]]**
+        * Input
+            * **[[Scenarios|v4.0 Scenarios]]**
+        * **[[Components|v4.0 Components]]**
     * Design
+        * **[[Architecture|v4.0 Architecture]]**
         * **[[Modular Configuration|v4.0 Modular Configuration]]**
         * **[[Distributed Mode|v4.0 Distributed Mode]]**
 
