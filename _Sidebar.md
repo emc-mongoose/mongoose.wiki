@@ -44,18 +44,41 @@
 
 ### Next
 
+* **[[Overview|v4.0 Overview]]**
+* **[[Deployment|v4.0 Deployment]]**
+* **[[User Guide|v4.0 User Guide]]**
+* [[Troubleshooting|v4.0 Troubleshooting]]
 * Reference
     * API
+        * **[[Extensions|v4.0 Extensions]]**
+            * [[Storage Drivers|v4.0 Storage Drivers]]
+            * [[Load Steps|v4.0 Load Steps]]
         * **[[Control|v4.0 Control API]]**
         * **[[Monitoring|v4.0 Monitoring API]]**
+        * **[[Dependencies|v4.0 Dependencies]]**
+    * Input
+        * [[CLI|v4.0 CLI]]
+        * **[[Configuration|v4.0 Configuration]]**
+        * **[[Scenarios|v4.0 Scenarios]]**
+    * Output
+        * [[General|v4.0 General Output]]
+        * [[Metrics|v4.0 Metrics Output]]
     * Design
-        * **[[Modular Configuration|v4.0 Modular Configuration]]**
+        * **[[Architecture|v4.0 Architecture]]**
+        * **[[Concurrency Model|v4.0 Concurrency Model]]**
         * **[[Distributed Mode|v4.0 Distributed Mode]]**
+        * **[[Installer|v4.0 Installer]]**
+        * **[[Modular Configuration|v4.0 Modular Configuration]]**
+        * [[Recycle Mode|v4.0 Recycle Mode]]
+        * [[Data Reentrancy|v4.0 Data Reentrancy]]
+        * [[Byte Ranges Read and Update|v4.0 Byte Ranges Read and Update]]
+        * [[Copy Mode|v4.0 Copy Mode]]
 
 ### Future
 * Design
     * [[Web GUI|Future Web GUI]]
     * [[Query|Future Query]]
+    * [[Resume Support|Resume Support]]
 
 ### Archive
 * [[v3.6|v3.6 Overview]] - Released
