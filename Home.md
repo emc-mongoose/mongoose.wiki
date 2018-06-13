@@ -1,8 +1,8 @@
-:exclamation: **Mongoose documentation is located in the project root under the `doc` directory since v4.
+:heavy_exclamation_mark: **Mongoose documentation is located in the project root under the `doc` directory since v4.
 Use [README.md](https://github.com/emc-mongoose/mongoose-base/blob/feature-v4-doc/README.md)
 as new documentation entry. The wiki content will be deprecated and will remain suiteble for v3.x.x
 versions**
-
+---
 [![master](https://img.shields.io/travis/emc-mongoose/mongoose-base/master.svg)](https://travis-ci.org/emcmongoose/mongoose-base)
 [![downloads](https://img.shields.io/github/downloads/emc-mongoose/mongoose-base/total.svg)](https://github.com/emc-mongoose/mongoose-base/releases)
 [![release](https://img.shields.io/github/release/emc-mongoose/mongoose-base.svg)]()
