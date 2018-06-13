@@ -1,5 +1,4 @@
-:warning:
-**Mongoose documentation is located in the project root under the `doc` directory since v4.
+:exclamation: **Mongoose documentation is located in the project root under the `doc` directory since v4.
 Use [README.md](https://github.com/emc-mongoose/mongoose-base/blob/feature-v4-doc/README.md)
 as new documentation entry. The wiki content will be deprecated and will remain suiteble for v3.x.x
 versions**
